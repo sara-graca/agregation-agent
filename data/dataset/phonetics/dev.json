@@ -229,7 +229,7 @@
     "uncertain_steps": [],
     "notes": "",
     "transcription": "read from the page images of the jury report (not from the PDF text layer)",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2017_externe_phon_a",
@@ -495,7 +495,7 @@
     "uncertain_steps": [],
     "notes": "",
     "transcription": "read from the page images of the jury report (not from the PDF text layer)",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2018_externe_phon_a",
@@ -796,7 +796,7 @@
     ],
     "notes": "",
     "transcription": "read from the page images of the jury report (not from the PDF text layer)",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2019_externe_phon_a",
