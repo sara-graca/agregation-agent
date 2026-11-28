@@ -1,0 +1,392 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "year": 2024,
+    "concours": "externe",
+    "question": "Retracer l’évolution, du latin au français moderne, de *MA(N)SIONEM > maison (v. 217).",
+    "etymon": "*ma(n)sionem",
+    "target": "maison",
+    "latin_form": "[mansĭṓnem]",
+    "final_form": "[męzǫ̃́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "II-Ier s. avt",
+        "form": "[ma(n)sĭṓnem]",
+        "phenomenon": "Amuïssement de [n] implosif devant [s], en latin vulgaire, dès l’époque archaïque"
+      },
+      {
+        "step": 2,
+        "date": "I² avt",
+        "form": "[masyṓne(m)]",
+        "phenomenon": "Amuïssement de la consonne finale [m] ; consonification de [ĭ] en hiatus en semi-consonne [y]"
+      },
+      {
+        "step": 3,
+        "date": "IIe s.",
+        "form": "[masyọ́ne]",
+        "phenomenon": "Bouleversement vocalique : opposition d’aperture au lieu de la quantité, [ō] > [ọ]"
+      },
+      {
+        "step": 4,
+        "date": "IIe s.",
+        "form": "[masyọ́ne]",
+        "phenomenon": "Bouleversement quantitatif : [ọ́], tonique et libre, devient longue ; les atones [a] et [e] deviennent brèves"
+      },
+      {
+        "step": 5,
+        "date": "IIe s.",
+        "form": "[maⁱs’ọ́ne]",
+        "phenomenon": "Palatalisation de [s] suivi de yod : semi-palatale [s’] ; un [i] de transition se développe à l’avant"
+      },
+      {
+        "step": 6,
+        "date": "IV² s.",
+        "form": "[mai̯z’ọ́ne]",
+        "phenomenon": "Le [i] forme avec la voyelle précédente une diphtongue par coalescence [ai̯] ; sonorisation de la semi-palatale intervocalique [s’] > [z’]"
+      },
+      {
+        "step": 7,
+        "date": "VIe s.",
+        "form": "[mai̯z’ọ́ọne]",
+        "phenomenon": "Début de la diphtongaison spontanée française : [ọ́], longue, s’allonge jusqu’à se segmenter"
+      },
+      {
+        "step": 8,
+        "date": "VIe s.",
+        "form": "[mai̯z’ọ́une]",
+        "phenomenon": "Différenciation : le second segment se ferme d’un degré, [ọ] > [u]"
+      },
+      {
+        "step": 9,
+        "date": "VIIe s.",
+        "form": "[mai̯zọ́un]",
+        "phenomenon": "Dépalatalisation de la constrictive alvéolaire sonore ; chute de la voyelle finale atone"
+      },
+      {
+        "step": 10,
+        "date": "Xe s.",
+        "form": "[mai̯zọ́ũn]",
+        "phenomenon": "Nasalisation du second segment de la diphtongue sous l’influence de [n]"
+      },
+      {
+        "step": 11,
+        "date": "XI² s.",
+        "form": "[męi̯zọ́ũn]",
+        "phenomenon": "Diphtongue par coalescence : sous l’influence du second segment, le premier se ferme d’un degré"
+      },
+      {
+        "step": 12,
+        "date": "XIIe s.",
+        "form": "[męzọ̃́ũn]",
+        "phenomenon": "Monophtongaison de la diphtongue par coalescence ; nasalisation du premier segment de la diphtongue issue de [ọ]"
+      },
+      {
+        "step": 13,
+        "date": "XII² s.",
+        "form": "[męzọ̃́ọ̃n]",
+        "phenomenon": "Monophtongaison de la diphtongue nasalisée : le second segment s’ouvre d’un degré"
+      },
+      {
+        "step": 14,
+        "date": "XII² s.",
+        "form": "[męzọ̃́n]",
+        "phenomenon": "Puis le second segment est assimilé par le premier"
+      },
+      {
+        "step": 15,
+        "date": "XIIIe s.",
+        "form": "[męzǫ̃́n]",
+        "phenomenon": "Effet ouvrant de la nasalisation : [ọ̃́] > [ǫ̃́]"
+      },
+      {
+        "step": 16,
+        "date": "XVI²-XVII¹",
+        "form": "[męzǫ̃́]",
+        "phenomenon": "Dénasalisation partielle : la voyelle garde son timbre nasal ; la consonne finale s’amuït"
+      }
+    ],
+    "source": {
+      "report": "2024_rapport_seconde.pdf",
+      "pages": "35-36"
+    },
+    "uncertain_steps": [
+      11
+    ],
+    "notes": "",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "year": 2025,
+    "concours": "externe",
+    "question": "Retracer l’évolution, du latin au français moderne, de INGENIUM > engien (l. 6).",
+    "etymon": "ingenium",
+    "target": "engien (FM engin)",
+    "latin_form": "[ĭngĕ́nĭŭm]",
+    "final_form": "[ãžę̃́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "I² avt",
+        "form": "[ĭngĕ́nyŭ(m)]",
+        "phenomenon": "Amuïssement de la consonne finale [m] ; consonification de la voyelle [ĭ] en hiatus en semi-consonne [y]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "form": "[ĭngę́nyŭ]",
+        "phenomenon": "Bouleversement vocalique : opposition d’aperture au lieu de la quantité, [ĕ] > [ę]"
+      },
+      {
+        "step": 3,
+        "date": "IIe s.",
+        "form": "[ĭngę́n̮ŭ]",
+        "phenomenon": "Palatalisation de [n] au contact de [y] ; ce [n̮] fait entrave : pas de diphtongaison spontanée au IIIe siècle"
+      },
+      {
+        "step": 4,
+        "date": "IIIe s.",
+        "form": "[ẹngę́n̮ŭ]",
+        "phenomenon": "Suite du bouleversement vocalique : [ĭ] > [ẹ]"
+      },
+      {
+        "step": 5,
+        "date": "IIIe s.",
+        "form": "[ẹng̮ę́n̮ŭ]",
+        "phenomenon": "Palatalisation de [g] suivi de la voyelle palatale [ẹ] : en position appuyée, la vélaire avance jusqu’à la zone médio-palatale [g̮]"
+      },
+      {
+        "step": 6,
+        "date": "IIIe s.",
+        "form": "[ẹnd̮ę́n̮ŭ]",
+        "phenomenon": "Puis elle se dentalise : [d̮]"
+      },
+      {
+        "step": 7,
+        "date": "IIIe s.",
+        "form": "[ẹn̮d̮ž̮ę́n̮ŭ]",
+        "phenomenon": "Et s’assibile : constrictive postalvéolaire sonore [d̮ž̮]"
+      },
+      {
+        "step": 8,
+        "date": "IV²",
+        "form": "[ẹnd̮ž̮ę́n̮ọ]",
+        "phenomenon": "Dernière étape du bouleversement vocalique : [ŭ] > [ọ]"
+      },
+      {
+        "step": 9,
+        "date": "IV²",
+        "form": "[ẹnd̮ž̮ę́ęn̮ọ]",
+        "phenomenon": "Début de la diphtongaison conditionnée : au contact de [n̮], la voyelle tonique s’allonge et se segmente, [ę́] > [ę́ę]"
+      },
+      {
+        "step": 10,
+        "date": "IV²",
+        "form": "[ẹnd̮ž̮ę́ęn̮ọ]",
+        "phenomenon": "Puis le premier segment se différencie par fermeture de deux degrés successifs, d’abord en [ẹ́]"
+      },
+      {
+        "step": 11,
+        "date": "IV²",
+        "form": "[ẹnd̮ž̮íęn̮ọ]",
+        "phenomenon": "Puis en [í]"
+      },
+      {
+        "step": 12,
+        "date": "VIIe s.",
+        "form": "[ẹnǆíęn̮ọ]",
+        "phenomenon": "Dépalatalisation de l’affriquée : [d̮ž̮] > [ǆ]"
+      },
+      {
+        "step": 13,
+        "date": "VIIe s.",
+        "form": "[ẹnǆíẹn̮ọ]",
+        "phenomenon": "Rapprochement des apertures : le second segment se ferme d’un degré, [íę] > [íẹ]"
+      },
+      {
+        "step": 14,
+        "date": "VIIe s.",
+        "form": "[ẹnǆíẹn̮(ọ)]",
+        "phenomenon": "Chute de la voyelle finale atone"
+      },
+      {
+        "step": 15,
+        "date": "VIIe s.",
+        "form": "[ẹnǆíẹi̯n̮]",
+        "phenomenon": "[n̮] désormais implosif développe un [i̯] de transition, qui forme avec la diphtongue une triphtongue par coalescence [íẹi̯]"
+      },
+      {
+        "step": 16,
+        "date": "VIIe s.",
+        "form": "[ẹnǆín̮]",
+        "phenomenon": "Réduction de la triphtongue : assimilation de l’élément médian [íẹi̯] > [íii̯], puis monophtongaison [íii̯] > [í]"
+      },
+      {
+        "step": 17,
+        "date": "XIe s.",
+        "form": "[ẹ̃nǆín̮]",
+        "phenomenon": "Nasalisation de la voyelle [ẹ] sous l’influence de la consonne nasale qui suit"
+      },
+      {
+        "step": 18,
+        "date": "XI²-XII",
+        "form": "[ę̃nǆín̮]",
+        "phenomenon": "Influence ouvrante de la consonne nasale : en syllabe fermée, [ẹ̃] > [ę̃]"
+      },
+      {
+        "step": 19,
+        "date": "XI²-XII",
+        "form": "[ãnǆín̮]",
+        "phenomenon": "Puis [ę̃] > [ã]"
+      },
+      {
+        "step": 20,
+        "date": "XIIe s.",
+        "form": "[ãnǆín]",
+        "phenomenon": "Dépalatalisation de [n̮] en position implosive"
+      },
+      {
+        "step": 21,
+        "date": "XIIIe s.",
+        "form": "[ãnžín]",
+        "phenomenon": "Réduction des affriquées, par perte du segment occlusif dental"
+      },
+      {
+        "step": 22,
+        "date": "XIVe s.",
+        "form": "[ãnžĩ́n]",
+        "phenomenon": "Nasalisation de [i] en syllabe fermée, sous l’influence de la consonne nasale (après la date de composition du Bestiaire)"
+      },
+      {
+        "step": 23,
+        "date": "XIVe s.",
+        "form": "[ãnžẹ̃́n]",
+        "phenomenon": "À nouveau, influence ouvrante de la consonne nasale : [ĩ́] > [ẹ̃́]"
+      },
+      {
+        "step": 24,
+        "date": "XIVe s.",
+        "form": "[ãnžę̃́n]",
+        "phenomenon": "Puis [ẹ̃́] > [ę̃́]"
+      },
+      {
+        "step": 25,
+        "date": "XVI²-XVII¹",
+        "form": "[ãžę̃́]",
+        "phenomenon": "Dénasalisation partielle : la voyelle garde son timbre nasal et la consonne nasale implosive s’amuït"
+      }
+    ],
+    "source": {
+      "report": "2025_rapport_seconde.pdf",
+      "pages": "34-35"
+    },
+    "uncertain_steps": [
+      10
+    ],
+    "notes": "Step 10: the report prints the same form as step 9, although the explanation describes a closure to [ẹ́]; it may be a typo in the report ([ẹnd̮ž̮ẹ́ęn̮ọ] expected).",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "year": 2026,
+    "concours": "externe",
+    "question": "Retracer l’évolution, du latin au français moderne, de canes > chiens (v. 2773).",
+    "etymon": "canes",
+    "target": "chiens",
+    "latin_form": "[kánes]",
+    "final_form": "[šyę̃́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe-IVe",
+        "form": "[kánes]",
+        "phenomenon": "Bouleversement vocalique d’aperture ([a], bref ou long, ne modifie pas son timbre)"
+      },
+      {
+        "step": 2,
+        "date": "Ve",
+        "form": "[t̮͜šánes]",
+        "phenomenon": "Palatalisation de [k] en position forte (initiale) + [a] tonique et libre : renforcement [k] > [k̮], dentalisation [k̮] > [t̮], assibilation en chuintante [t̮] > [t̮͜š]"
+      },
+      {
+        "step": 3,
+        "date": "V²",
+        "form": "[t̮͜šẹ́nes]",
+        "phenomenon": "Loi de Bartsch : fermeture de deux degrés du [á] tonique libre précédé d’une consonne palatalisée (évolution conditionnée)"
+      },
+      {
+        "step": 4,
+        "date": "VIe",
+        "form": "[t̮͜šíẹnes]",
+        "phenomenon": "Suite de la loi de Bartsch : [ẹ́] se diphtongue en [íẹ]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe",
+        "form": "[t̮͜šíẹns]",
+        "phenomenon": "Amuïssement de la voyelle finale atone"
+      },
+      {
+        "step": 6,
+        "date": "VIIe",
+        "form": "[tšíẹns]",
+        "phenomenon": "Dépalatalisation"
+      },
+      {
+        "step": 7,
+        "date": "Xe",
+        "form": "[tšíẹ̃ns]",
+        "phenomenon": "Nasalisation du second élément de la diphtongue devant [n], par abaissement anticipé du voile du palais"
+      },
+      {
+        "step": 8,
+        "date": "XII²-XIII¹",
+        "form": "[tšiẹ̃́ns]",
+        "phenomenon": "Réduction de la diphtongue : le second élément, plus ouvert, appelle une articulation plus énergique et attire l’accent"
+      },
+      {
+        "step": 9,
+        "date": "XII²-XIII¹",
+        "form": "[tšyẹ̃́ns]",
+        "phenomenon": "Le premier élément devenu atone se ferme jusqu’à la semi-consonne [y]"
+      },
+      {
+        "step": 10,
+        "date": "XIIIe",
+        "form": "[tšyę̃́ns]",
+        "phenomenon": "Action ouvrante de la nasalisation : [ẹ̃n] > [ę̃n]"
+      },
+      {
+        "step": 11,
+        "date": "XIIIe",
+        "form": "[šyę̃́ns]",
+        "phenomenon": "Réduction de l’affriquée par effacement du premier élément, la dentale [t]"
+      },
+      {
+        "step": 12,
+        "date": "XIIIe",
+        "form": "[šyę̃́n]",
+        "phenomenon": "Amuïssement de la consonne finale [s] ; [y] ne s’amuït pas ici, probablement pour des raisons lexicales"
+      },
+      {
+        "step": 13,
+        "date": "XVI²",
+        "form": "[šyę̃́]",
+        "phenomenon": "Dénasalisation partielle : en syllabe fermée, la consonne (implosive) s’amuït et la voyelle reste nasalisée"
+      }
+    ],
+    "source": {
+      "report": "2026_rapport_seconde.pdf",
+      "pages": "46"
+    },
+    "uncertain_steps": [
+      2
+    ],
+    "notes": "The table is an embedded image in the report (no text layer). Step 1: the form cell is empty in the report (no change); [kánes] is repeated here. The jury notes that the second element of the diphthong should carry an inverted breve, which it could not print.",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  }
+]

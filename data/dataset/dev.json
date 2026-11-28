@@ -1,0 +1,889 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "year": 2016,
+    "concours": "externe",
+    "question": "Retracer l’évolution du latin au français moderne de cantare > chanter (v. 1407).",
+    "etymon": "cantare",
+    "target": "chanter",
+    "latin_form": "[kantáre]",
+    "final_form": "[šãtẹ́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Latin classique",
+        "form": "[kantáre]",
+        "phenomenon": "Accent sur le [a]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "form": "[kantáre]",
+        "phenomenon": "Bouleversement vocalique : le [a] s’allonge"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "form": "[k̮antáre]",
+        "phenomenon": "Palatalisation de [k] : ka > k’a > k̮a"
+      },
+      {
+        "step": 4,
+        "date": "—",
+        "form": "[t̮antáre]",
+        "phenomenon": "Dentalisation de la consonne initiale : k̮a > t̮a"
+      },
+      {
+        "step": 5,
+        "date": "—",
+        "form": "[t͜šantáre]",
+        "phenomenon": "Assibilation de la consonne initiale : t̮ > t͜š"
+      },
+      {
+        "step": 6,
+        "date": "VIe s.",
+        "form": "[t͜šantáęre]",
+        "phenomenon": "Diphtongaison spontanée de [á] : [á] > [áę]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "form": "[t͜šantę̄́re]",
+        "phenomenon": "Monophtongaison : [áę] > [ę̄́]"
+      },
+      {
+        "step": 8,
+        "date": "—",
+        "form": "[tšantę̄́re]",
+        "phenomenon": "Dépalatalisation de [t͜š] > [tš]"
+      },
+      {
+        "step": 9,
+        "date": "—",
+        "form": "[tšantę̄́r]",
+        "phenomenon": "Amuïssement de la voyelle finale"
+      },
+      {
+        "step": 10,
+        "date": "XIe s.",
+        "form": "[tšãntę̄́r]",
+        "phenomenon": "Nasalisation de [a] au contact de [n]"
+      },
+      {
+        "step": 11,
+        "date": "—",
+        "form": "[tšãntẹ̄́r]",
+        "phenomenon": "Fermeture de [ę̄] > [ẹ̄]. Le [ẹ̄] reste long à date ancienne"
+      },
+      {
+        "step": 12,
+        "date": "XIIIe s.",
+        "form": "[šãntẹ́r]",
+        "phenomenon": "Simplification de l’affriquée : [tš] > [š]"
+      },
+      {
+        "step": 13,
+        "date": "—",
+        "form": "[šãntẹ́]",
+        "phenomenon": "Effacement de la consonne finale"
+      },
+      {
+        "step": 14,
+        "date": "XVIe s.",
+        "form": "[šãtẹ́]",
+        "phenomenon": "Dénasalisation partielle : en syllabe fermée, la consonne nasale implosive s’efface, la voyelle est momentanément marquée par un allongement"
+      }
+    ],
+    "source": {
+      "report": "2016_rapport_seconde.pdf",
+      "pages": "41"
+    },
+    "uncertain_steps": [],
+    "notes": "",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "year": 2017,
+    "concours": "externe",
+    "question": "Retracer l'évolution de bonitate > bonté (v. 2376) du latin au français moderne.",
+    "etymon": "bonitate",
+    "target": "bonté",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "final_form": "[bǫ̃tẹ́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe-IIIe",
+        "form": "[bǫnĭtátę]",
+        "phenomenon": "Bouleversement vocalique (mutation vocalique d’aperture)"
+      },
+      {
+        "step": 2,
+        "date": "III²",
+        "form": "[bǫnẹtā́tę]",
+        "phenomenon": "Bouleversement quantitatif : en syllabe ouverte, la voyelle tonique s’allonge"
+      },
+      {
+        "step": 3,
+        "date": "Avant IVe",
+        "form": "[bǫntā́tę]",
+        "phenomenon": "Amuïssement de la voyelle prétonique interne en syllabe ouverte"
+      },
+      {
+        "step": 4,
+        "date": "IVe",
+        "form": "[bọntā́tę]",
+        "phenomenon": "En position initiale, hors de l’accent, la voyelle (atone) [ǫ] se ferme d’un degré en [ọ]"
+      },
+      {
+        "step": 5,
+        "date": "IV²",
+        "form": "[bọntā́dę]",
+        "phenomenon": "Sonorisation de la consonne sourde intervocalique : [t] > [d]"
+      },
+      {
+        "step": 6,
+        "date": "VIe",
+        "form": "[bọntā́δę]",
+        "phenomenon": "Spirantisation de la consonne dentale intervocalique : [d] > [δ]"
+      },
+      {
+        "step": 7,
+        "date": "VIe",
+        "form": "[bọntáęδę]",
+        "phenomenon": "Diphtongaison française (supposée) : segmentation puis différenciation d’aperture [aę]"
+      },
+      {
+        "step": 8,
+        "date": "VIIe",
+        "form": "[bọntę̄́δę]",
+        "phenomenon": "Monophtongaison précoce par assimilation régressive : [aę] > [ę̄]"
+      },
+      {
+        "step": 9,
+        "date": "VII²",
+        "form": "[bọntę̄́δ]",
+        "phenomenon": "Amuïssement de la voyelle atone finale"
+      },
+      {
+        "step": 10,
+        "date": "VII²",
+        "form": "[bọntę̄́θ]",
+        "phenomenon": "La consonne sonore [δ] devenue finale s’assourdit en [θ]"
+      },
+      {
+        "step": 11,
+        "date": "IXe-XIe",
+        "form": "[bọntę̄́]",
+        "phenomenon": "Amuïssement de la consonne implosive finale après voyelle simple"
+      },
+      {
+        "step": 12,
+        "date": "XIe",
+        "form": "[bọntẹ̄́]",
+        "phenomenon": "Fermeture d’un degré de la voyelle tonique : [ę̄́] > [ẹ̄́]"
+      },
+      {
+        "step": 13,
+        "date": "XII²",
+        "form": "[bọ̃ntẹ̄́]",
+        "phenomenon": "Nasalisation de la voyelle orale [ọ], initiale atone, devant la consonne nasale [n]"
+      },
+      {
+        "step": 14,
+        "date": "XIII¹",
+        "form": "[bǫ̃ntẹ̄́]",
+        "phenomenon": "Action ouvrante de la nasalisation : [ọ̃n] > [ǫ̃n]"
+      },
+      {
+        "step": 15,
+        "date": "XVI²",
+        "form": "[bǫ̃tẹ́]",
+        "phenomenon": "Dénasalisation partielle : en syllabe fermée, la consonne implosive s’amuït et la voyelle reste nasalisée"
+      }
+    ],
+    "source": {
+      "report": "2017_rapport_seconde.pdf",
+      "pages": "41-42"
+    },
+    "uncertain_steps": [],
+    "notes": "",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "year": 2018,
+    "concours": "externe",
+    "question": "Expliquer l’évolution depuis le latin jusqu’au français moderne de pugnos > poinz (v. 346).",
+    "etymon": "pugnos",
+    "target": "poinz (FM poings)",
+    "latin_form": "[pŭ́ṅnōs]",
+    "final_form": "[pwę̃́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe",
+        "form": "[pŭ́ṅnọs]",
+        "phenomenon": "Première étape du bouleversement vocalique : les anciennes voyelles brèves s’ouvrent, les longues se ferment : [ō] > [ọ]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe",
+        "form": "[pŭ́yn̮n̮ọs]",
+        "phenomenon": "Assimilation réciproque : [ṅ] vélaire avançant, [n] dental reculant, formation d’une géminée médiopalatale [n̮n̮] ; apparition d’un [y] de transition à l’avant"
+      },
+      {
+        "step": 3,
+        "date": "IVe",
+        "form": "[pọ́yn̮n̮ọs]",
+        "phenomenon": "Suite du bouleversement vocalique : [ŭ] > [ọ]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe",
+        "form": "[pọ́yn̮ọs]",
+        "phenomenon": "Réduction de la consonne géminée"
+      },
+      {
+        "step": 5,
+        "date": "VIIe",
+        "form": "[pọ́yn̮s]",
+        "phenomenon": "Amuïssement de la voyelle finale"
+      },
+      {
+        "step": 6,
+        "date": "VIIe",
+        "form": "[pọ́yn̮ts]",
+        "phenomenon": "Développement d’un [t] épenthétique de transition ; [t] et [s] forment l’affriquée [ts]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe",
+        "form": "[pọ́i̯nts]",
+        "phenomenon": "En position implosive : dépalatalisation totale du [n̮], vocalisation du [y] et formation d’une diphtongue de coalescence"
+      },
+      {
+        "step": 8,
+        "date": "Xe",
+        "form": "[pọ́ĩnts]",
+        "phenomenon": "Nasalisation du second élément de la diphtongue devant consonne nasale [n]"
+      },
+      {
+        "step": 9,
+        "date": "XIe",
+        "form": "[pọ̃́ĩnts]",
+        "phenomenon": "Nasalisation du premier élément de la diphtongue au contact de la voyelle nasale"
+      },
+      {
+        "step": 10,
+        "date": "XIIe",
+        "form": "[pọ̃́ẹ̃nts]",
+        "phenomenon": "Assimilation progressive d’aperture : au contact de [ọ̃], le second élément s’ouvre d’un degré [ọ̃ẹ̃]"
+      },
+      {
+        "step": 11,
+        "date": "XIIe",
+        "form": "[pṹẹ̃nts]",
+        "phenomenon": "Assimilation régressive d’aperture : au contact de [ẹ̃], le premier élément se ferme d’un degré > [ũ]"
+      },
+      {
+        "step": 12,
+        "date": "Vers 1200",
+        "form": "[pũẹ̃́nts]",
+        "phenomenon": "Réduction de la diphtongue : l’accent bascule sur le second élément, plus ouvert"
+      },
+      {
+        "step": 13,
+        "date": "Vers 1200",
+        "form": "[pwẹ̃́nts]",
+        "phenomenon": "Le premier élément devenu atone se ferme et passe à la semi-consonne [w]"
+      },
+      {
+        "step": 14,
+        "date": "XIIIe",
+        "form": "[pwẹ̃́ns]",
+        "phenomenon": "Réduction de l’affriquée par amuïssement de la consonne dentale"
+      },
+      {
+        "step": 15,
+        "date": "XIIIe",
+        "form": "[pwę̃́ns]",
+        "phenomenon": "Ouverture d’un degré du [ẹ̃] sous l’influence du [w]"
+      },
+      {
+        "step": 16,
+        "date": "XIIIe",
+        "form": "[pwę̃́n(s)]",
+        "phenomenon": "Amuïssement progressif du [s] final"
+      },
+      {
+        "step": 17,
+        "date": "XVII²",
+        "form": "[pwę̃́]",
+        "phenomenon": "Dénasalisation partielle : en syllabe fermée, la consonne (implosive) s’amuït et la voyelle reste nasalisée"
+      }
+    ],
+    "source": {
+      "report": "2018_rapport_seconde.pdf",
+      "pages": "44"
+    },
+    "uncertain_steps": [
+      9
+    ],
+    "notes": "",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "year": 2019,
+    "concours": "externe",
+    "question": "Expliquer l’évolution depuis le latin jusqu’au français moderne de regem > roi (rei, v. 191).",
+    "etymon": "regem",
+    "target": "roi (rei)",
+    "latin_form": "[rḗgem]",
+    "final_form": "[Rwá]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. a. C.",
+        "form": "[rḗge]",
+        "phenomenon": "Amuïssement de la consonne finale au plus tard à l’époque classique"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "form": "[rẹ́ge]",
+        "phenomenon": "Bouleversement vocalique : la voyelle tonique libre longue devient une voyelle fermée"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s.",
+        "form": "[rẹ́yye]",
+        "phenomenon": "Entre voyelles palatales, [g] s’affaiblit et se spirantise en [y], géminé à l’intervocalique ; la voyelle tonique est entravée et ne connaîtra pas de diphtongaison spontanée"
+      },
+      {
+        "step": 4,
+        "date": "ca VIIe s.",
+        "form": "[rẹ́y]",
+        "phenomenon": "Réduction de la géminée ; amuïssement de la voyelle finale autre que [a]"
+      },
+      {
+        "step": 5,
+        "date": "ca IXe s.",
+        "form": "[rẹ́i̯]",
+        "phenomenon": "Vocalisation de [y] en [i̯], qui forme avec la voyelle précédente une diphtongue par coalescence"
+      },
+      {
+        "step": 6,
+        "date": "XII¹",
+        "form": "[rǫ́i̯]",
+        "phenomenon": "Évolution de la diphtongue par différenciation : le premier élément recule dans la zone vélaire et s’ouvre"
+      },
+      {
+        "step": 7,
+        "date": "XIIe s.",
+        "form": "[rúẹ̯]",
+        "phenomenon": "Évolution de la diphtongue par assimilation (rapprochement des apertures)"
+      },
+      {
+        "step": 8,
+        "date": "XII²",
+        "form": "[rwẹ́]",
+        "phenomenon": "Réduction de la diphtongue : le second élément, plus ouvert, attire l’accent ; le premier, devenu atone, se ferme en semi-consonne"
+      },
+      {
+        "step": 9,
+        "date": "XIIIe s.",
+        "form": "[rwę́]",
+        "phenomenon": "Sous l’influence de la semi-consonne, la voyelle tonique s’ouvre d’un degré (dès la fin du siècle dans la langue populaire parisienne : [rwá])"
+      },
+      {
+        "step": 10,
+        "date": "XVII²",
+        "form": "[Rwę́]",
+        "phenomenon": "Le [r] latin, apical, est remplacé par un [R] uvulaire (aujourd’hui dorso-vélaire)"
+      },
+      {
+        "step": 11,
+        "date": "XVIII²",
+        "form": "[Rwá]",
+        "phenomenon": "Généralisation, après la Révolution française, de l’ouverture plus grande de la voyelle tonique, sans effet sur la graphie"
+      }
+    ],
+    "source": {
+      "report": "2019_rapport_seconde.pdf",
+      "pages": "30"
+    },
+    "uncertain_steps": [],
+    "notes": "",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "year": 2020,
+    "concours": "externe",
+    "question": "Expliquer l’évolution depuis le latin jusqu’au français moderne de PECCATOS > pechiez (v. 1253).",
+    "etymon": "peccatos",
+    "target": "pechiez (FM péchés)",
+    "latin_form": "[pekkā́tos]",
+    "final_form": "[pẹšẹ́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IVe",
+        "form": "[pẹkkā́tos]",
+        "phenomenon": "Fermeture de tout [e] initial atone (bref ou long, libre ou entravé)"
+      },
+      {
+        "step": 2,
+        "date": "IV²",
+        "form": "[pẹkkā́dos]",
+        "phenomenon": "Sonorisation de la consonne sourde intervocalique"
+      },
+      {
+        "step": 3,
+        "date": "Ve",
+        "form": "[pẹkk̮ā́dos]",
+        "phenomenon": "Palatalisation de [k] + [a] en position forte : renforcement de l’articulation, [k] > [k̮] ; [k] implosif ne se palatalise pas"
+      },
+      {
+        "step": 4,
+        "date": "Ve",
+        "form": "[pẹtt̮ā́dos]",
+        "phenomenon": "Dentalisation : [k̮] > [t̮] ; par assimilation, [k] implosif se dentalise en [t]"
+      },
+      {
+        "step": 5,
+        "date": "Ve",
+        "form": "[pẹtt̮͜šā́dos]",
+        "phenomenon": "Assibilation : [t̮] > [t̮͜š] ; le [t] implosif ne se palatalise pas"
+      },
+      {
+        "step": 6,
+        "date": "VIe",
+        "form": "[pẹtt̮͜šáędos]",
+        "phenomenon": "Loi de Bartsch : [á] subit la diphtongaison française habituelle > [áę]"
+      },
+      {
+        "step": 7,
+        "date": "VIe",
+        "form": "[pẹtt̮͜šíaędos]",
+        "phenomenon": "Apparition d’un son fermé à l’avant sous l’action de la consonne palatalisée, qui attire l’accent > [íaę]"
+      },
+      {
+        "step": 8,
+        "date": "VIe",
+        "form": "[pẹtt̮͜šíęędos]",
+        "phenomenon": "Fermeture de l’élément central de la triphtongue > [íęę]"
+      },
+      {
+        "step": 9,
+        "date": "VIe",
+        "form": "[pẹtt̮͜šíędos]",
+        "phenomenon": "Absorption de l’élément médian > [íę]"
+      },
+      {
+        "step": 10,
+        "date": "VIe",
+        "form": "[pẹtt̮͜šíẹdos]",
+        "phenomenon": "Réduction des apertures > [íẹ]"
+      },
+      {
+        "step": 11,
+        "date": "VIe",
+        "form": "[pẹtt̮͜šiẹ́δos]",
+        "phenomenon": "Spirantisation de la consonne dentale intervocalique"
+      },
+      {
+        "step": 12,
+        "date": "VIIe",
+        "form": "[pẹtt̮͜šíẹδs]",
+        "phenomenon": "Amuïssement de la voyelle finale"
+      },
+      {
+        "step": 13,
+        "date": "VIIe",
+        "form": "[pẹtt̮͜šíẹθs]",
+        "phenomenon": "La consonne sonore [δ] devenue finale s’assourdit en [θ]"
+      },
+      {
+        "step": 14,
+        "date": "VIIe",
+        "form": "[pẹtt̮͜šíẹts]",
+        "phenomenon": "[θ] se renforce et forme avec [s] une consonne affriquée [ts]"
+      },
+      {
+        "step": 15,
+        "date": "VIIe",
+        "form": "[pẹttšíẹts]",
+        "phenomenon": "Dépalatalisation de l’affriquée intérieure"
+      },
+      {
+        "step": 16,
+        "date": "VIIe",
+        "form": "[pẹtšíẹts]",
+        "phenomenon": "Simplification du groupe consonantique"
+      },
+      {
+        "step": 17,
+        "date": "XIe",
+        "form": "[pe̥tšíẹts] / [pẹtšíẹts]",
+        "phenomenon": "Deux traitements acceptés : pour G. Zink, la voyelle initiale atone libre passe à [e̥] central ; pour P. Fouché, [ẹ] se conserve inchangé"
+      },
+      {
+        "step": 18,
+        "date": "XII²-XIII¹",
+        "form": "[pe̥tšiẹ́ts] / [pẹtšiẹ́ts]",
+        "phenomenon": "Réduction de la diphtongue : le second élément, plus ouvert, attire l’accent"
+      },
+      {
+        "step": 19,
+        "date": "XII²-XIII¹",
+        "form": "[pe̥tšyẹ́ts] / [pẹtšyẹ́ts]",
+        "phenomenon": "Le premier élément devenu atone se ferme et passe à la semi-consonne [y]"
+      },
+      {
+        "step": 20,
+        "date": "XIIIe",
+        "form": "[pe̥šyẹ́s] / [pẹšyẹ́s]",
+        "phenomenon": "Réduction des affriquées par amuïssement des consonnes dentales (éléments occlusifs)"
+      },
+      {
+        "step": 21,
+        "date": "XIIIe",
+        "form": "[pe̥šyẹ́(z)] / [pẹšyẹ́(z)]",
+        "phenomenon": "Amuïssement progressif de la consonne finale : sourde à la pause, sonorisée devant voyelle, effacée devant consonne"
+      },
+      {
+        "step": 22,
+        "date": "XIIIe",
+        "form": "[pe̥š(y)ẹ́(z)] / [pẹš(y)ẹ́(z)]",
+        "phenomenon": "Le [y] tend à s’amuïr au contact de la consonne palatale"
+      },
+      {
+        "step": 23,
+        "date": "XVe",
+        "form": "[pœšẹ́(z)] / [pẹšẹ́(z)]",
+        "phenomenon": "Labialisation du [e̥] central en [œ]"
+      },
+      {
+        "step": 24,
+        "date": "XVIe",
+        "form": "[pẹšẹ́(z)]",
+        "phenomenon": "Réforme érasmienne : modification artificielle de [œ] en [ẹ]"
+      }
+    ],
+    "source": {
+      "report": "2020_rapport_seconde.pdf",
+      "pages": "31-32"
+    },
+    "uncertain_steps": [
+      11,
+      21
+    ],
+    "notes": "The table ends with [pẹšẹ́(z)] (final s pronounced in liaison); the summary line of the report gives [pẹšẹ́] as the modern form. Forms with ' / ' give the two accepted treatments (Zink / Fouché).",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "year": 2021,
+    "concours": "externe",
+    "question": "Retracer l’évolution, du latin au français moderne, de cendre (v. 691) < CINEREM.",
+    "etymon": "cinerem",
+    "target": "cendre",
+    "latin_form": "[kĭ́nĕre(m)]",
+    "final_form": "[sã́dR]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe-IIIe",
+        "form": "[kẹ́nęrę]",
+        "phenomenon": "Bouleversement vocalique (mutation vocalique d’aperture) : [ĭ] s’ouvre en [ẹ] et [ĕ] en [ę] ; bouleversement accentuel parallèle"
+      },
+      {
+        "step": 2,
+        "date": "IIIe",
+        "form": "[t͜sẹ́ndrę]",
+        "phenomenon": "Palatalisation de [k] + [e] en position forte (renforcement [k] > [k̮], dentalisation [k̮] > [t̮], assibilation [t̮] > [t͜s]) ; amuïssement de la pénultième atone et apparition d’une consonne épenthétique [d] entre [n] et [r] ; la tonique entravée ne se diphtongue pas"
+      },
+      {
+        "step": 3,
+        "date": "VIIe",
+        "form": "[tsẹ́ndrę]",
+        "phenomenon": "Dépalatalisation de l’affriquée initiale"
+      },
+      {
+        "step": 4,
+        "date": "VIIe",
+        "form": "[tsẹ́ndre̥]",
+        "phenomenon": "La voyelle finale autre que [a] ne s’amuït pas mais s’affaiblit en [e̥] de soutien au groupe consonantique conjoint [dr]"
+      },
+      {
+        "step": 5,
+        "date": "XIe",
+        "form": "[tsẹ̃́ndre̥]",
+        "phenomenon": "Nasalisation de la voyelle orale [ẹ] devant la consonne nasale [n] par abaissement anticipé du voile du palais"
+      },
+      {
+        "step": 6,
+        "date": "XIe",
+        "form": "[tsã́ndre̥]",
+        "phenomenon": "Vers la fin du siècle, ouverture de la voyelle nasalisée : [ẹ̃n] > [ãn]"
+      },
+      {
+        "step": 7,
+        "date": "XIIIe",
+        "form": "[sã́ndre̥]",
+        "phenomenon": "Réduction de l’affriquée par amuïssement de son élément occlusif"
+      },
+      {
+        "step": 8,
+        "date": "XVe",
+        "form": "[sã́ndrœ]",
+        "phenomenon": "Labialisation de [e̥] central en [œ]"
+      },
+      {
+        "step": 9,
+        "date": "vers 1600",
+        "form": "[sã́drœ]",
+        "phenomenon": "Dénasalisation partielle : en syllabe fermée, la consonne (implosive) s’amuït et la voyelle reste nasalisée"
+      },
+      {
+        "step": 10,
+        "date": "XVIIIe",
+        "form": "[sã́dR]",
+        "phenomenon": "Le [r] apico-alvéolaire devient un [R] dorso-uvulaire ; la voyelle finale devient caduque"
+      }
+    ],
+    "source": {
+      "report": "2021_rapport_seconde.pdf",
+      "pages": "25-26"
+    },
+    "uncertain_steps": [
+      1
+    ],
+    "notes": "",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "year": 2022,
+    "concours": "externe",
+    "question": "Retracer l’évolution, du latin au français moderne, de MELIOREM > meillor (l. 7).",
+    "etymon": "meliorem",
+    "target": "meillor",
+    "latin_form": "[melĭṓre(m)]",
+    "final_form": "[męyœ̨́R]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "-I² s.",
+        "form": "[melyṓre]",
+        "phenomenon": "À la fin du Ier s. av. J.-C., [ĭ] bref en hiatus se ferme en semi-consonne [y] ; la consonne finale [m] s’amuït"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "form": "[meyl̮yọ́re] / [mel̮ọ́re]",
+        "phenomenon": "Palatalisation de [l] en [l̮] au contact de [y] (Zink : yod de transition ; Joly : disparition de [y]) ; bouleversement vocalique [ō] > [ọ]"
+      },
+      {
+        "step": 3,
+        "date": "IVe s.",
+        "form": "[mẹyl̮yọ́re] / [mẹl̮ọ́re]",
+        "phenomenon": "Tout [e] initial atone a, à cette époque, un timbre fermé"
+      },
+      {
+        "step": 4,
+        "date": "VIe s.",
+        "form": "[mẹyl̮yọ́ure] / [mẹl̮ọ́ure]",
+        "phenomenon": "Diphtongaison française spontanée de la voyelle tonique libre : [ọ́] > [ọ́ọ] > [ọ́u]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe s.",
+        "form": "[mẹl̮ọ́ur]",
+        "phenomenon": "Selon Zink, dépalatalisation partielle et amuïssement des deux [y] d’encadrement ; amuïssement de la voyelle finale autre que [a]"
+      },
+      {
+        "step": 6,
+        "date": "fin XIe s.",
+        "form": "[mẹl̮ẹ́ur]",
+        "phenomenon": "Différenciation : le premier élément de la diphtongue, de vélaire, devient palatal et passe à [ẹ́]"
+      },
+      {
+        "step": 7,
+        "date": "début XIIe s.",
+        "form": "[męl̮œ̣́ur]",
+        "phenomenon": "Assimilation : [ẹ́] se labialise en [œ̣́] au contact de [u] ; [ẹ] initial atone entravé par [l̮] s’ouvre en [ę]"
+      },
+      {
+        "step": 8,
+        "date": "fin XIIe s.",
+        "form": "[męl̮œ̣́r]",
+        "phenomenon": "Monophtongaison : le second élément, trop fermé pour attirer l’accent, s’efface"
+      },
+      {
+        "step": 9,
+        "date": "XIIIe s.",
+        "form": "[męl̮œ̣́r] / [męyœ̣́r]",
+        "phenomenon": "[l̮] se relâche progressivement en [y] dans la langue populaire (évolution achevée après la Révolution)"
+      },
+      {
+        "step": 10,
+        "date": "MF",
+        "form": "[męl̮œ̣́]",
+        "phenomenon": "Amuïssement de la consonne finale [r]"
+      },
+      {
+        "step": 11,
+        "date": "XVIIe s.",
+        "form": "[męl̮œ̨́R]",
+        "phenomenon": "Rétablissement de la consonne finale sous l’influence des grammairiens ; [r] devient dorso-vélaire ; [œ̣́] entravé s’ouvre en [œ̨́] (loi de position)"
+      },
+      {
+        "step": 12,
+        "date": "fin XVIIIe s.",
+        "form": "[męyœ̨́R]",
+        "phenomenon": "[y] remplace définitivement [l̮] dans la prononciation"
+      }
+    ],
+    "source": {
+      "report": "2022_rapport_seconde.pdf",
+      "pages": "30-31"
+    },
+    "uncertain_steps": [],
+    "notes": "Forms with ' / ' give the two treatments shown in the report (Zink / Joly, then [l̮] / [y]).",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "year": 2023,
+    "concours": "externe",
+    "question": "Retracer l’évolution, du latin au français moderne, de CALIDUM > chaud.",
+    "etymon": "calidum",
+    "target": "chaud",
+    "latin_form": "[kálĭdŭm]",
+    "final_form": "[šọ́]",
+    "steps": [
+      {
+        "step": 1,
+        "date": "I² avt",
+        "form": "[kálĭdŭ(m)]",
+        "phenomenon": "Amuïssement de la consonne finale -m"
+      },
+      {
+        "step": 2,
+        "date": "I-IIIe s.",
+        "form": "[kál(ĭ)dŭ]",
+        "phenomenon": "Chute de la voyelle pénultième atone ; le mot devient paroxyton"
+      },
+      {
+        "step": 3,
+        "date": "I-IIIe s.",
+        "form": "[káłdŭ]",
+        "phenomenon": "[l] devient implosif : son point d’articulation glisse vers l’arrière, d’où un [ł] apico-alvéodental dit vélaire ; [a] est désormais entravé (pas de loi de Bartsch)"
+      },
+      {
+        "step": 4,
+        "date": "II-IIIe s.",
+        "form": "[káłdŭ]",
+        "phenomenon": "Bouleversement vocalique : [ā] et [ă] se confondent en un seul [a] ; en position tonique entravée, abrègement qui rend impossible la diphtongaison"
+      },
+      {
+        "step": 5,
+        "date": "Ve s.",
+        "form": "[k̮áłdŭ]",
+        "phenomenon": "Palatalisation de k + a : avancée du point d’articulation de [k] jusque dans la zone médiopalatale"
+      },
+      {
+        "step": 6,
+        "date": "Ve s.",
+        "form": "[t̮áłdŭ]",
+        "phenomenon": "Dentalisation : nouvelle avancée du point d’articulation jusque dans la zone prépalatale"
+      },
+      {
+        "step": 7,
+        "date": "Ve s.",
+        "form": "[t͜šáłdŭ]",
+        "phenomenon": "Assibilation en chuintante"
+      },
+      {
+        "step": 8,
+        "date": "Ve s.",
+        "form": "[t͜šáłdọ]",
+        "phenomenon": "Bouleversement vocalique, dernière étape : u bref devient o fermé"
+      },
+      {
+        "step": 9,
+        "date": "VIIe s.",
+        "form": "[tšáłdọ]",
+        "phenomenon": "Dépalatalisation"
+      },
+      {
+        "step": 10,
+        "date": "VIIe s.",
+        "form": "[tšáłd]",
+        "phenomenon": "Chute de la voyelle finale atone"
+      },
+      {
+        "step": 11,
+        "date": "VIIe s.",
+        "form": "[tšáłt]",
+        "phenomenon": "Assourdissement de la dentale désormais en position finale"
+      },
+      {
+        "step": 12,
+        "date": "XIe s.",
+        "form": "[tšáu̯t]",
+        "phenomenon": "Vocalisation de [ł] antéconsonantique ; [u̯] forme une diphtongue par coalescence avec la voyelle précédente"
+      },
+      {
+        "step": 13,
+        "date": "XIIIe s.",
+        "form": "[šáu̯t]",
+        "phenomenon": "Réduction de l’affriquée [tš], par perte du segment dental (occlusif)"
+      },
+      {
+        "step": 14,
+        "date": "XIIIe s.",
+        "form": "[šáu̯(t)]",
+        "phenomenon": "Effacement de la consonne finale [t], maintenue jusque-là car en position appuyée"
+      },
+      {
+        "step": 15,
+        "date": "XVe-XVIe s.",
+        "form": "[šáọ]",
+        "phenomenon": "Assimilation réciproque des deux segments de la diphtongue : sous l’influence du premier, le second s’ouvre d’un degré"
+      },
+      {
+        "step": 16,
+        "date": "XVe-XVIe s.",
+        "form": "[šấọ]",
+        "phenomenon": "Variante Zink : sous l’influence du second segment, [a] se vélarise [áọ] > [ấọ] (variante Joly : [áọ] > [ǫ́ọ] > [ọ́ọ])"
+      },
+      {
+        "step": 17,
+        "date": "XVIe s.",
+        "form": "[šọ́]",
+        "phenomenon": "Monophtongaison, après assimilation complète du premier segment par le second"
+      }
+    ],
+    "source": {
+      "report": "2023_rapport_seconde.pdf",
+      "pages": "31-33"
+    },
+    "uncertain_steps": [],
+    "notes": "",
+    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "reviewed": false
+  }
+]
