@@ -5,107 +5,279 @@
     "concours": "externe",
     "question": "Retracer l’évolution, du latin au français moderne, de *MA(N)SIONEM > maison (v. 217).",
     "etymon": "*ma(n)sionem",
-    "target": "maison",
+    "text_form": "maison",
+    "modern_form": "maison",
     "latin_form": "[mansĭṓnem]",
     "final_form": "[męzǫ̃́]",
+    "accent_justification": "Accent : l’accentuation de l’aboutissement français sur la dernière voyelle prononcée [ǫ̃́] permet de placer l’accent sur la pénultième latine [o]. Comme cette dernière est en syllabe ouverte, elle est forcément longue par nature. Quantités étymologiques : la voyelle [i], en hiatus, est nécessairement brève. m- initial, en position forte, se maintient sans changement du latin au français moderne.",
     "steps": [
       {
         "step": 1,
         "date": "II-Ier s. avt",
-        "form": "[ma(n)sĭṓnem]",
-        "phenomenon": "Amuïssement de [n] implosif devant [s], en latin vulgaire, dès l’époque archaïque"
+        "period": {
+          "start": -200,
+          "end": -1,
+          "approx": false
+        },
+        "forms": [
+          "[ma(n)sĭṓnem]"
+        ],
+        "phenomenon_tags": [
+          "amuïssement de la consonne implosive"
+        ],
+        "jury_explanation": "Amuïssement de [n] implosif devant [s], en latin vulgaire et dès l’époque archaïque. La langue savante tente de rétablir la prononciation de ce [n], mais n’y réussit que pour les préfixes in- et con- : il ne sera pas restitué dans ma(n)sionem."
       },
       {
         "step": 2,
         "date": "I² avt",
-        "form": "[masyṓne(m)]",
-        "phenomenon": "Amuïssement de la consonne finale [m] ; consonification de [ĭ] en hiatus en semi-consonne [y]"
+        "period": {
+          "start": -50,
+          "end": -1,
+          "approx": false
+        },
+        "forms": [
+          "[masyṓne(m)]"
+        ],
+        "phenomenon_tags": [
+          "amuïssement de la consonne finale",
+          "consonification"
+        ],
+        "jury_explanation": "Amuïssement de la consonne finale [m]. Consonification de la voyelle en hiatus : [ĭ] en hiatus passe à la semi-consonne [y]."
       },
       {
         "step": 3,
         "date": "IIe s.",
-        "form": "[masyọ́ne]",
-        "phenomenon": "Bouleversement vocalique : opposition d’aperture au lieu de la quantité, [ō] > [ọ]"
+        "period": {
+          "start": 100,
+          "end": 199,
+          "approx": false
+        },
+        "forms": [
+          "[masyọ́ne]"
+        ],
+        "phenomenon_tags": [
+          "bouleversement vocalique"
+        ],
+        "jury_explanation": "Bouleversement vocalique : l’opposition des voyelles selon leur quantité (voyelle longue vs voyelle brève) n’est plus pertinente. Elle est remplacée par une opposition d’aperture (voyelle ouverte vs voyelle fermée) : [ō] > [ọ]."
       },
       {
         "step": 4,
         "date": "IIe s.",
-        "form": "[masyọ́ne]",
-        "phenomenon": "Bouleversement quantitatif : [ọ́], tonique et libre, devient longue ; les atones [a] et [e] deviennent brèves"
+        "period": {
+          "start": 100,
+          "end": 199,
+          "approx": false
+        },
+        "forms": [
+          "[masyọ́ne]"
+        ],
+        "phenomenon_tags": [
+          "bouleversement quantitatif"
+        ],
+        "jury_explanation": "Bouleversement quantitatif : [ọ́], voyelle tonique et libre, devient longue. À l’inverse, les voyelles atones [a] et [e] deviennent brèves."
       },
       {
         "step": 5,
         "date": "IIe s.",
-        "form": "[maⁱs’ọ́ne]",
-        "phenomenon": "Palatalisation de [s] suivi de yod : semi-palatale [s’] ; un [i] de transition se développe à l’avant"
+        "period": {
+          "start": 100,
+          "end": 199,
+          "approx": false
+        },
+        "forms": [
+          "[maⁱs’ọ́ne]"
+        ],
+        "phenomenon_tags": [
+          "yod de transition",
+          "palatalisation"
+        ],
+        "jury_explanation": "Palatalisation de [s] suivi de yod : la constrictive alvéolaire sourde recule son point d’articulation jusque dans la zone médiopalatale. La palatalisation de ce phonème se fait difficilement : on aboutit à une semi-palatale notée [s’]. Afin de faciliter l’articulation de ce phonème, un [i] de transition se développe à l’avant de la consonne palatalisée."
       },
       {
         "step": 6,
         "date": "IV² s.",
-        "form": "[mai̯z’ọ́ne]",
-        "phenomenon": "Le [i] forme avec la voyelle précédente une diphtongue par coalescence [ai̯] ; sonorisation de la semi-palatale intervocalique [s’] > [z’]"
+        "period": {
+          "start": 350,
+          "end": 399,
+          "approx": false
+        },
+        "forms": [
+          "[mai̯z’ọ́ne]"
+        ],
+        "phenomenon_tags": [
+          "sonorisation",
+          "diphtongue par coalescence"
+        ],
+        "jury_explanation": "Ce [i] forme avec la voyelle qui précède une diphtongue par coalescence [ai̯]. Sonorisation de la semi-palatale sifflante, sourde, qui se trouve en position intervocalique : [s’] > [z’]."
       },
       {
         "step": 7,
         "date": "VIe s.",
-        "form": "[mai̯z’ọ́ọne]",
-        "phenomenon": "Début de la diphtongaison spontanée française : [ọ́], longue, s’allonge jusqu’à se segmenter"
+        "period": {
+          "start": 500,
+          "end": 599,
+          "approx": false
+        },
+        "forms": [
+          "[mai̯z’ọ́ọne]"
+        ],
+        "phenomenon_tags": [
+          "diphtongaison spontanée"
+        ],
+        "jury_explanation": "Début de la diphtongaison spontanée française : la voyelle [ọ́], longue depuis le bouleversement quantitatif, s’allonge jusqu’à se segmenter."
       },
       {
         "step": 8,
         "date": "VIe s.",
-        "form": "[mai̯z’ọ́une]",
-        "phenomenon": "Différenciation : le second segment se ferme d’un degré, [ọ] > [u]"
+        "period": {
+          "start": 500,
+          "end": 599,
+          "approx": false
+        },
+        "forms": [
+          "[mai̯z’ọ́une]"
+        ],
+        "phenomenon_tags": [
+          "différenciation"
+        ],
+        "jury_explanation": "Différenciation : le second segment se ferme d’un degré : [ọ] > [u]."
       },
       {
         "step": 9,
         "date": "VIIe s.",
-        "form": "[mai̯zọ́un]",
-        "phenomenon": "Dépalatalisation de la constrictive alvéolaire sonore ; chute de la voyelle finale atone"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[mai̯zọ́un]"
+        ],
+        "phenomenon_tags": [
+          "amuïssement de la voyelle finale",
+          "dépalatalisation"
+        ],
+        "jury_explanation": "Dépalatalisation de la constrictive alvéolaire sonore. Chute de la voyelle finale atone."
       },
       {
         "step": 10,
         "date": "Xe s.",
-        "form": "[mai̯zọ́ũn]",
-        "phenomenon": "Nasalisation du second segment de la diphtongue sous l’influence de [n]"
+        "period": {
+          "start": 900,
+          "end": 999,
+          "approx": false
+        },
+        "forms": [
+          "[mai̯zọ́ũn]"
+        ],
+        "phenomenon_tags": [
+          "nasalisation"
+        ],
+        "jury_explanation": "Nasalisation du second segment de la diphtongue, sous l’influence de la consonne nasale [n]."
       },
       {
         "step": 11,
         "date": "XI² s.",
-        "form": "[męi̯zọ́ũn]",
-        "phenomenon": "Diphtongue par coalescence : sous l’influence du second segment, le premier se ferme d’un degré"
+        "period": {
+          "start": 1050,
+          "end": 1099,
+          "approx": false
+        },
+        "forms": [
+          "[męi̯zọ́ũn]"
+        ],
+        "phenomenon_tags": [
+          "diphtongue par coalescence",
+          "fermeture"
+        ],
+        "jury_explanation": "Diphtongue par coalescence : sous l’influence du second segment, très fermé, le premier segment se ferme d’un degré."
       },
       {
         "step": 12,
         "date": "XIIe s.",
-        "form": "[męzọ̃́ũn]",
-        "phenomenon": "Monophtongaison de la diphtongue par coalescence ; nasalisation du premier segment de la diphtongue issue de [ọ]"
+        "period": {
+          "start": 1100,
+          "end": 1199,
+          "approx": false
+        },
+        "forms": [
+          "[męzọ̃́ũn]"
+        ],
+        "phenomenon_tags": [
+          "monophtongaison",
+          "assimilation",
+          "nasalisation"
+        ],
+        "jury_explanation": "Monophtongaison, par assimilation du second segment au premier, de la diphtongue par coalescence. Nasalisation du premier segment de la diphtongue issue de la diphtongaison française de [o] fermé."
       },
       {
         "step": 13,
         "date": "XII² s.",
-        "form": "[męzọ̃́ọ̃n]",
-        "phenomenon": "Monophtongaison de la diphtongue nasalisée : le second segment s’ouvre d’un degré"
+        "period": {
+          "start": 1150,
+          "end": 1199,
+          "approx": false
+        },
+        "forms": [
+          "[męzọ̃́ọ̃n]"
+        ],
+        "phenomenon_tags": [
+          "monophtongaison",
+          "ouverture"
+        ],
+        "jury_explanation": "Monophtongaison de la diphtongue nasalisée : sous l’influence du premier segment de la diphtongue, le second segment s’ouvre d’un degré."
       },
       {
         "step": 14,
         "date": "XII² s.",
-        "form": "[męzọ̃́n]",
-        "phenomenon": "Puis le second segment est assimilé par le premier"
+        "period": {
+          "start": 1150,
+          "end": 1199,
+          "approx": false
+        },
+        "forms": [
+          "[męzọ̃́n]"
+        ],
+        "phenomenon_tags": [
+          "assimilation"
+        ],
+        "jury_explanation": "Puis le second segment est assimilé par le premier."
       },
       {
         "step": 15,
         "date": "XIIIe s.",
-        "form": "[męzǫ̃́n]",
-        "phenomenon": "Effet ouvrant de la nasalisation : [ọ̃́] > [ǫ̃́]"
+        "period": {
+          "start": 1200,
+          "end": 1299,
+          "approx": false
+        },
+        "forms": [
+          "[męzǫ̃́n]"
+        ],
+        "phenomenon_tags": [
+          "action ouvrante de la nasalisation"
+        ],
+        "jury_explanation": "Effet ouvrant de la nasalisation : [ọ̃́] > [ǫ̃́]."
       },
       {
         "step": 16,
         "date": "XVI²-XVII¹",
-        "form": "[męzǫ̃́]",
-        "phenomenon": "Dénasalisation partielle : la voyelle garde son timbre nasal ; la consonne finale s’amuït"
+        "period": {
+          "start": 1550,
+          "end": 1649,
+          "approx": false
+        },
+        "forms": [
+          "[męzǫ̃́]"
+        ],
+        "phenomenon_tags": [
+          "dénasalisation partielle"
+        ],
+        "jury_explanation": "Dénasalisation partielle : en syllabe fermée, la voyelle garde son timbre nasal ; la consonne, en finale absolue (position fragilisante), s’amuït."
       }
     ],
+    "spelling_remarks": "Remarques sur la graphie : le digramme -on transcrit la voyelle nasalisée [ǫ̃], tandis que le digramme -ai-, graphie conservatrice, transcrit e ouvert [ę]. Enfin, en position intervocalique, s correspond à la sifflante sonore [z].",
+    "jury_commentary": null,
     "source": {
       "report": "2024_rapport_seconde.pdf",
       "pages": "35-36"
@@ -123,161 +295,420 @@
     "concours": "externe",
     "question": "Retracer l’évolution, du latin au français moderne, de INGENIUM > engien (l. 6).",
     "etymon": "ingenium",
-    "target": "engien (FM engin)",
+    "text_form": "engien",
+    "modern_form": "engin",
     "latin_form": "[ĭngĕ́nĭŭm]",
     "final_form": "[ãžę̃́]",
+    "accent_justification": "Accent : la pénultième [i] étant en hiatus, elle est brève, et l’accent remonte à l’antépénultième [e]. Les quantités étymologiques peuvent être déduites de la suite de l’évolution vers le français moderne : ainsi, [i] initial est une voyelle brève, puisque la graphie du français moderne montre qu’elle a changé de timbre au moment du bouleversement du système vocalique (à la différence de [ī] qui conserve son timbre) ; le déclenchement de la diphtongaison conditionnée indique que la voyelle tonique est un e bref [ĕ] devenu [ę] (à la différence d’un [ẹ] qui n’aurait pas subi de segmentation) ; enfin, tout [u] final est bref.",
     "steps": [
       {
         "step": 1,
         "date": "I² avt",
-        "form": "[ĭngĕ́nyŭ(m)]",
-        "phenomenon": "Amuïssement de la consonne finale [m] ; consonification de la voyelle [ĭ] en hiatus en semi-consonne [y]"
+        "period": {
+          "start": -50,
+          "end": -1,
+          "approx": false
+        },
+        "forms": [
+          "[ĭngĕ́nyŭ(m)]"
+        ],
+        "phenomenon_tags": [
+          "amuïssement de la consonne finale",
+          "consonification"
+        ],
+        "jury_explanation": "Amuïssement de la consonne finale [m]. Consonification de la voyelle [ĭ] en hiatus : elle se ferme en semi-consonne [y]."
       },
       {
         "step": 2,
         "date": "IIe s.",
-        "form": "[ĭngę́nyŭ]",
-        "phenomenon": "Bouleversement vocalique : opposition d’aperture au lieu de la quantité, [ĕ] > [ę]"
+        "period": {
+          "start": 100,
+          "end": 199,
+          "approx": false
+        },
+        "forms": [
+          "[ĭngę́nyŭ]"
+        ],
+        "phenomenon_tags": [
+          "bouleversement vocalique"
+        ],
+        "jury_explanation": "Bouleversement vocalique : l’opposition des voyelles selon leur quantité (voyelle longue vs voyelle brève) n’est plus pertinente. Elle est remplacée par une opposition d’aperture (voyelle ouverte vs voyelle fermée) : [ĕ] > [ę]."
       },
       {
         "step": 3,
         "date": "IIe s.",
-        "form": "[ĭngę́n̮ŭ]",
-        "phenomenon": "Palatalisation de [n] au contact de [y] ; ce [n̮] fait entrave : pas de diphtongaison spontanée au IIIe siècle"
+        "period": {
+          "start": 100,
+          "end": 199,
+          "approx": false
+        },
+        "forms": [
+          "[ĭngę́n̮ŭ]"
+        ],
+        "phenomenon_tags": [
+          "palatalisation"
+        ],
+        "jury_explanation": "Palatalisation de [n] au contact de [y] : recul du point d’articulation (de la zone alvéo-dentale à la zone médio-palatale) et renforcement articulatoire. Ce [n̮] fortement articulé fait entrave : la voyelle tonique ne peut donc subir de diphtongaison spontanée au IIIe siècle."
       },
       {
         "step": 4,
         "date": "IIIe s.",
-        "form": "[ẹngę́n̮ŭ]",
-        "phenomenon": "Suite du bouleversement vocalique : [ĭ] > [ẹ]"
+        "period": {
+          "start": 200,
+          "end": 299,
+          "approx": false
+        },
+        "forms": [
+          "[ẹngę́n̮ŭ]"
+        ],
+        "phenomenon_tags": [
+          "bouleversement vocalique"
+        ],
+        "jury_explanation": "Suite du bouleversement vocalique : [ĭ] > [ẹ]."
       },
       {
         "step": 5,
         "date": "IIIe s.",
-        "form": "[ẹng̮ę́n̮ŭ]",
-        "phenomenon": "Palatalisation de [g] suivi de la voyelle palatale [ẹ] : en position appuyée, la vélaire avance jusqu’à la zone médio-palatale [g̮]"
+        "period": {
+          "start": 200,
+          "end": 299,
+          "approx": false
+        },
+        "forms": [
+          "[ẹng̮ę́n̮ŭ]"
+        ],
+        "phenomenon_tags": [
+          "palatalisation"
+        ],
+        "jury_explanation": "Palatalisation de [g] suivi de la voyelle palatale [ẹ] : en position appuyée, la consonne vélaire avance son point d’articulation jusque dans la zone médio-palatale : [g̮]."
       },
       {
         "step": 6,
         "date": "IIIe s.",
-        "form": "[ẹnd̮ę́n̮ŭ]",
-        "phenomenon": "Puis elle se dentalise : [d̮]"
+        "period": {
+          "start": 200,
+          "end": 299,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnd̮ę́n̮ŭ]"
+        ],
+        "phenomenon_tags": [
+          "dentalisation"
+        ],
+        "jury_explanation": "Puis se dentalise : [d̮]."
       },
       {
         "step": 7,
         "date": "IIIe s.",
-        "form": "[ẹn̮d̮ž̮ę́n̮ŭ]",
-        "phenomenon": "Et s’assibile : constrictive postalvéolaire sonore [d̮ž̮]"
+        "period": {
+          "start": 200,
+          "end": 299,
+          "approx": false
+        },
+        "forms": [
+          "[ẹn̮d̮ž̮ę́n̮ŭ]"
+        ],
+        "phenomenon_tags": [
+          "assibilation"
+        ],
+        "jury_explanation": "Et s’assibile, c’est-à-dire que se développe lors de la détente, à l’avant de la dentale palatalisée, un son chuintant, la constrictive postalvéolaire sonore [d̮ž̮]."
       },
       {
         "step": 8,
         "date": "IV²",
-        "form": "[ẹnd̮ž̮ę́n̮ọ]",
-        "phenomenon": "Dernière étape du bouleversement vocalique : [ŭ] > [ọ]"
+        "period": {
+          "start": 350,
+          "end": 399,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnd̮ž̮ę́n̮ọ]"
+        ],
+        "phenomenon_tags": [
+          "bouleversement vocalique"
+        ],
+        "jury_explanation": "Dernière étape du bouleversement vocalique : [ŭ] > [ọ]."
       },
       {
         "step": 9,
         "date": "IV²",
-        "form": "[ẹnd̮ž̮ę́ęn̮ọ]",
-        "phenomenon": "Début de la diphtongaison conditionnée : au contact de [n̮], la voyelle tonique s’allonge et se segmente, [ę́] > [ę́ę]"
+        "period": {
+          "start": 350,
+          "end": 399,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnd̮ž̮ę́ęn̮ọ]"
+        ],
+        "phenomenon_tags": [
+          "diphtongaison conditionnée"
+        ],
+        "jury_explanation": "Début de la diphtongaison conditionnée : [ę́] se diphtongue au contact d’une consonne palatalisée subséquente. Au contact de [n̮], la voyelle tonique s’allonge et se segmente : [ę́] > [ę́ę]."
       },
       {
         "step": 10,
         "date": "IV²",
-        "form": "[ẹnd̮ž̮ę́ęn̮ọ]",
-        "phenomenon": "Puis le premier segment se différencie par fermeture de deux degrés successifs, d’abord en [ẹ́]"
+        "period": {
+          "start": 350,
+          "end": 399,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnd̮ž̮ę́ęn̮ọ]"
+        ],
+        "phenomenon_tags": [
+          "différenciation",
+          "fermeture"
+        ],
+        "jury_explanation": "Puis le premier segment se différencie par fermeture de deux degrés successifs, d’abord en [ẹ́],"
       },
       {
         "step": 11,
         "date": "IV²",
-        "form": "[ẹnd̮ž̮íęn̮ọ]",
-        "phenomenon": "Puis en [í]"
+        "period": {
+          "start": 350,
+          "end": 399,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnd̮ž̮íęn̮ọ]"
+        ],
+        "phenomenon_tags": [
+          "différenciation",
+          "fermeture"
+        ],
+        "jury_explanation": "puis en [í]."
       },
       {
         "step": 12,
         "date": "VIIe s.",
-        "form": "[ẹnǆíęn̮ọ]",
-        "phenomenon": "Dépalatalisation de l’affriquée : [d̮ž̮] > [ǆ]"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnǆíęn̮ọ]"
+        ],
+        "phenomenon_tags": [
+          "dépalatalisation"
+        ],
+        "jury_explanation": "Dépalatalisation de l’affriquée : [d̮ž̮] > [ǆ]."
       },
       {
         "step": 13,
         "date": "VIIe s.",
-        "form": "[ẹnǆíẹn̮ọ]",
-        "phenomenon": "Rapprochement des apertures : le second segment se ferme d’un degré, [íę] > [íẹ]"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnǆíẹn̮ọ]"
+        ],
+        "phenomenon_tags": [
+          "assimilation"
+        ],
+        "jury_explanation": "Rapprochement des apertures : le second segment de la diphtongue se ferme d’un degré : [íę] > [íẹ]."
       },
       {
         "step": 14,
         "date": "VIIe s.",
-        "form": "[ẹnǆíẹn̮(ọ)]",
-        "phenomenon": "Chute de la voyelle finale atone"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnǆíẹn̮(ọ)]"
+        ],
+        "phenomenon_tags": [
+          "amuïssement de la voyelle finale"
+        ],
+        "jury_explanation": "Chute de la voyelle finale atone."
       },
       {
         "step": 15,
         "date": "VIIe s.",
-        "form": "[ẹnǆíẹi̯n̮]",
-        "phenomenon": "[n̮] désormais implosif développe un [i̯] de transition, qui forme avec la diphtongue une triphtongue par coalescence [íẹi̯]"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnǆíẹi̯n̮]"
+        ],
+        "phenomenon_tags": [
+          "yod de transition",
+          "triphtongue par coalescence"
+        ],
+        "jury_explanation": "Désormais implosif (ce qui exige un effort articulatoire supplémentaire), [n̮] développe à l’avant un [i̯] de transition, ce qui facilite la prononciation. Ce [i̯] forme avec la diphtongue une triphtongue par coalescence [íẹi̯]."
       },
       {
         "step": 16,
         "date": "VIIe s.",
-        "form": "[ẹnǆín̮]",
-        "phenomenon": "Réduction de la triphtongue : assimilation de l’élément médian [íẹi̯] > [íii̯], puis monophtongaison [íii̯] > [í]"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[ẹnǆín̮]"
+        ],
+        "phenomenon_tags": [
+          "assimilation",
+          "monophtongaison"
+        ],
+        "jury_explanation": "Réduction de la triphtongue par coalescence, formée de trois voyelles palatales d’aperture fermée, en deux temps : assimilation de l’élément médian : [íẹi̯] > [íii̯] ; monophtongaison : [íii̯] > [í]. La forme du texte, engien, est une forme dialectale. Selon P. Fouché, elle s’explique par le fait que [n̮], devenu final, « s’est simplement dépalatalisé : il n’y a pas eu formation d’une triphtongue iey ni par conséquent de i »."
       },
       {
         "step": 17,
         "date": "XIe s.",
-        "form": "[ẹ̃nǆín̮]",
-        "phenomenon": "Nasalisation de la voyelle [ẹ] sous l’influence de la consonne nasale qui suit"
+        "period": {
+          "start": 1000,
+          "end": 1099,
+          "approx": false
+        },
+        "forms": [
+          "[ẹ̃nǆín̮]"
+        ],
+        "phenomenon_tags": [
+          "nasalisation"
+        ],
+        "jury_explanation": "Nasalisation de la voyelle [ẹ], sous l’influence de la consonne nasale qui suit."
       },
       {
         "step": 18,
         "date": "XI²-XII",
-        "form": "[ę̃nǆín̮]",
-        "phenomenon": "Influence ouvrante de la consonne nasale : en syllabe fermée, [ẹ̃] > [ę̃]"
+        "period": {
+          "start": 1050,
+          "end": 1199,
+          "approx": false
+        },
+        "forms": [
+          "[ę̃nǆín̮]"
+        ],
+        "phenomenon_tags": [
+          "action ouvrante de la nasalisation"
+        ],
+        "jury_explanation": "Influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle [ẹ̃] s’ouvre de deux degrés : [ẹ̃] > [ę̃] > [ã]."
       },
       {
         "step": 19,
         "date": "XI²-XII",
-        "form": "[ãnǆín̮]",
-        "phenomenon": "Puis [ę̃] > [ã]"
+        "period": {
+          "start": 1050,
+          "end": 1199,
+          "approx": false
+        },
+        "forms": [
+          "[ãnǆín̮]"
+        ],
+        "phenomenon_tags": [
+          "action ouvrante de la nasalisation"
+        ],
+        "jury_explanation": "Influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle [ẹ̃] s’ouvre de deux degrés : [ẹ̃] > [ę̃] > [ã]."
       },
       {
         "step": 20,
         "date": "XIIe s.",
-        "form": "[ãnǆín]",
-        "phenomenon": "Dépalatalisation de [n̮] en position implosive"
+        "period": {
+          "start": 1100,
+          "end": 1199,
+          "approx": false
+        },
+        "forms": [
+          "[ãnǆín]"
+        ],
+        "phenomenon_tags": [
+          "dépalatalisation"
+        ],
+        "jury_explanation": "Dépalatalisation de [n̮] en position implosive."
       },
       {
         "step": 21,
         "date": "XIIIe s.",
-        "form": "[ãnžín]",
-        "phenomenon": "Réduction des affriquées, par perte du segment occlusif dental"
+        "period": {
+          "start": 1200,
+          "end": 1299,
+          "approx": false
+        },
+        "forms": [
+          "[ãnžín]"
+        ],
+        "phenomenon_tags": [
+          "réduction de l’affriquée"
+        ],
+        "jury_explanation": "Réduction des affriquées, par perte du segment occlusif dental."
       },
       {
         "step": 22,
         "date": "XIVe s.",
-        "form": "[ãnžĩ́n]",
-        "phenomenon": "Nasalisation de [i] en syllabe fermée, sous l’influence de la consonne nasale (après la date de composition du Bestiaire)"
+        "period": {
+          "start": 1300,
+          "end": 1399,
+          "approx": false
+        },
+        "forms": [
+          "[ãnžĩ́n]"
+        ],
+        "phenomenon_tags": [
+          "nasalisation"
+        ],
+        "jury_explanation": "Nasalisation de [i] en syllabe fermée, sous l’influence de la consonne nasale. Cette nasalisation, tardive, a lieu après la date de composition du Bestiaire."
       },
       {
         "step": 23,
         "date": "XIVe s.",
-        "form": "[ãnžẹ̃́n]",
-        "phenomenon": "À nouveau, influence ouvrante de la consonne nasale : [ĩ́] > [ẹ̃́]"
+        "period": {
+          "start": 1300,
+          "end": 1399,
+          "approx": false
+        },
+        "forms": [
+          "[ãnžẹ̃́n]"
+        ],
+        "phenomenon_tags": [
+          "action ouvrante de la nasalisation"
+        ],
+        "jury_explanation": "À nouveau, influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle i s’ouvre d’un degré, puis d’un deuxième : [ĩ́] > [ẹ̃́] > [ę̃́]."
       },
       {
         "step": 24,
         "date": "XIVe s.",
-        "form": "[ãnžę̃́n]",
-        "phenomenon": "Puis [ẹ̃́] > [ę̃́]"
+        "period": {
+          "start": 1300,
+          "end": 1399,
+          "approx": false
+        },
+        "forms": [
+          "[ãnžę̃́n]"
+        ],
+        "phenomenon_tags": [
+          "action ouvrante de la nasalisation"
+        ],
+        "jury_explanation": "À nouveau, influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle i s’ouvre d’un degré, puis d’un deuxième : [ĩ́] > [ẹ̃́] > [ę̃́]."
       },
       {
         "step": 25,
         "date": "XVI²-XVII¹",
-        "form": "[ãžę̃́]",
-        "phenomenon": "Dénasalisation partielle : la voyelle garde son timbre nasal et la consonne nasale implosive s’amuït"
+        "period": {
+          "start": 1550,
+          "end": 1649,
+          "approx": false
+        },
+        "forms": [
+          "[ãžę̃́]"
+        ],
+        "phenomenon_tags": [
+          "dénasalisation partielle"
+        ],
+        "jury_explanation": "Dénasalisation partielle : en syllabe fermée, la voyelle garde son timbre nasal et la consonne nasale en position implosive s’amuït."
       }
     ],
+    "spelling_remarks": "Remarques sur la graphie : en français moderne, les digrammes en et in transcrivent respectivement les voyelles nasalisées [ã] et [ę̃].",
+    "jury_commentary": null,
     "source": {
       "report": "2025_rapport_seconde.pdf",
       "pages": "34-35"
@@ -295,89 +726,225 @@
     "concours": "externe",
     "question": "Retracer l’évolution, du latin au français moderne, de canes > chiens (v. 2773).",
     "etymon": "canes",
-    "target": "chiens",
+    "text_form": "chiens",
+    "modern_form": "chiens",
     "latin_form": "[kánes]",
     "final_form": "[šyę̃́]",
+    "accent_justification": "Mot de deux syllabes, nécessairement paroxyton.",
     "steps": [
       {
         "step": 1,
         "date": "IIe-IVe",
-        "form": "[kánes]",
-        "phenomenon": "Bouleversement vocalique d’aperture ([a], bref ou long, ne modifie pas son timbre)"
+        "period": {
+          "start": 100,
+          "end": 399,
+          "approx": false
+        },
+        "forms": [
+          "[kánes]"
+        ],
+        "phenomenon_tags": [
+          "bouleversement vocalique"
+        ],
+        "jury_explanation": "Bouleversement vocalique d’aperture ([a], bref ou long, ne modifie pas son timbre)."
       },
       {
         "step": 2,
         "date": "Ve",
-        "form": "[t̮͜šánes]",
-        "phenomenon": "Palatalisation de [k] en position forte (initiale) + [a] tonique et libre : renforcement [k] > [k̮], dentalisation [k̮] > [t̮], assibilation en chuintante [t̮] > [t̮͜š]"
+        "period": {
+          "start": 400,
+          "end": 499,
+          "approx": false
+        },
+        "forms": [
+          "[t̮͜šánes]"
+        ],
+        "phenomenon_tags": [
+          "palatalisation",
+          "dentalisation",
+          "assibilation"
+        ],
+        "jury_explanation": "Palatalisation de [k] en position forte (ici : position initiale) + [a] tonique et libre. - Palatalisation (renforcement de l’articulation) : [k] > [k̮]. - Dentalisation (déplacement du point d’articulation) : [k̮] > [t̮]. - Assibilation en chuintante : [t̮] > [t̮͜š] (formation d’une affriquée palatalisée). NB : Cette palatalisation est plus tardive (Ve siècle), mais elle a lieu avant que [au] > [ọ] (on le sait par chronologie relative car il faut [k] + [a] pour qu’il y ait palatalisation, car [k] et [g] ne se palatalisent pas devant [o]). Par ailleurs, l’évolution s’arrête dans la zone post-alvéolaire (production d’une chuintante [š]) car [a] est un phonème moins palatalisant que [y] ou les voyelles palatales [i], [e] (car plus central)."
       },
       {
         "step": 3,
         "date": "V²",
-        "form": "[t̮͜šẹ́nes]",
-        "phenomenon": "Loi de Bartsch : fermeture de deux degrés du [á] tonique libre précédé d’une consonne palatalisée (évolution conditionnée)"
+        "period": {
+          "start": 450,
+          "end": 499,
+          "approx": false
+        },
+        "forms": [
+          "[t̮͜šẹ́nes]"
+        ],
+        "phenomenon_tags": [
+          "loi de Bartsch"
+        ],
+        "jury_explanation": "Loi de Bartsch : fermeture de deux degrés du [á] tonique libre précédé d’une consonne palatalisée (évolution conditionnée)."
       },
       {
         "step": 4,
         "date": "VIe",
-        "form": "[t̮͜šíẹnes]",
-        "phenomenon": "Suite de la loi de Bartsch : [ẹ́] se diphtongue en [íẹ]"
+        "period": {
+          "start": 500,
+          "end": 599,
+          "approx": false
+        },
+        "forms": [
+          "[t̮͜šíẹnes]"
+        ],
+        "phenomenon_tags": [
+          "loi de Bartsch"
+        ],
+        "jury_explanation": "Suite de la loi de Bartsch : [ẹ́] se diphtongue en [íẹ]."
       },
       {
         "step": 5,
         "date": "VIIe",
-        "form": "[t̮͜šíẹns]",
-        "phenomenon": "Amuïssement de la voyelle finale atone"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[t̮͜šíẹns]"
+        ],
+        "phenomenon_tags": [
+          "amuïssement de la voyelle finale"
+        ],
+        "jury_explanation": "Amuïssement de la voyelle finale atone."
       },
       {
         "step": 6,
         "date": "VIIe",
-        "form": "[tšíẹns]",
-        "phenomenon": "Dépalatalisation"
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[tšíẹns]"
+        ],
+        "phenomenon_tags": [
+          "dépalatalisation"
+        ],
+        "jury_explanation": "Dépalatalisation."
       },
       {
         "step": 7,
         "date": "Xe",
-        "form": "[tšíẹ̃ns]",
-        "phenomenon": "Nasalisation du second élément de la diphtongue devant [n], par abaissement anticipé du voile du palais"
+        "period": {
+          "start": 900,
+          "end": 999,
+          "approx": false
+        },
+        "forms": [
+          "[tšíẹ̃ns]"
+        ],
+        "phenomenon_tags": [
+          "nasalisation"
+        ],
+        "jury_explanation": "Nasalisation du second élément de la diphtongue devant [n], par abaissement anticipé du voile du palais (anticipation de l’articulation consonantique)."
       },
       {
         "step": 8,
         "date": "XII²-XIII¹",
-        "form": "[tšiẹ̃́ns]",
-        "phenomenon": "Réduction de la diphtongue : le second élément, plus ouvert, appelle une articulation plus énergique et attire l’accent"
+        "period": {
+          "start": 1150,
+          "end": 1249,
+          "approx": false
+        },
+        "forms": [
+          "[tšiẹ̃́ns]"
+        ],
+        "phenomenon_tags": [
+          "monophtongaison"
+        ],
+        "jury_explanation": "Réduction de la diphtongue (monophtongaison) : le second élément plus ouvert appelle une articulation plus énergique et attire l’accent (= normalisation)."
       },
       {
         "step": 9,
         "date": "XII²-XIII¹",
-        "form": "[tšyẹ̃́ns]",
-        "phenomenon": "Le premier élément devenu atone se ferme jusqu’à la semi-consonne [y]"
+        "period": {
+          "start": 1150,
+          "end": 1249,
+          "approx": false
+        },
+        "forms": [
+          "[tšyẹ̃́ns]"
+        ],
+        "phenomenon_tags": [
+          "consonification"
+        ],
+        "jury_explanation": "Le premier élément devenu atone se ferme jusqu’à la semi-consonne correspondante [y] (= consonnification). (NB : la graphie chiens correspond à la prononciation supposée à l’époque du texte.)"
       },
       {
         "step": 10,
         "date": "XIIIe",
-        "form": "[tšyę̃́ns]",
-        "phenomenon": "Action ouvrante de la nasalisation : [ẹ̃n] > [ę̃n]"
+        "period": {
+          "start": 1200,
+          "end": 1299,
+          "approx": false
+        },
+        "forms": [
+          "[tšyę̃́ns]"
+        ],
+        "phenomenon_tags": [
+          "action ouvrante de la nasalisation"
+        ],
+        "jury_explanation": "Action ouvrante de la nasalisation : [ẹ̃n] > [ę̃n]."
       },
       {
         "step": 11,
         "date": "XIIIe",
-        "form": "[šyę̃́ns]",
-        "phenomenon": "Réduction de l’affriquée par effacement du premier élément, la dentale [t]"
+        "period": {
+          "start": 1200,
+          "end": 1299,
+          "approx": false
+        },
+        "forms": [
+          "[šyę̃́ns]"
+        ],
+        "phenomenon_tags": [
+          "réduction de l’affriquée"
+        ],
+        "jury_explanation": "Réduction de l’affriquée par effacement du premier élément, la dentale [t]."
       },
       {
         "step": 12,
         "date": "XIIIe",
-        "form": "[šyę̃́n]",
-        "phenomenon": "Amuïssement de la consonne finale [s] ; [y] ne s’amuït pas ici, probablement pour des raisons lexicales"
+        "period": {
+          "start": 1200,
+          "end": 1299,
+          "approx": false
+        },
+        "forms": [
+          "[šyę̃́n]"
+        ],
+        "phenomenon_tags": [
+          "amuïssement de la consonne finale"
+        ],
+        "jury_explanation": "Amuïssement de la consonne finale [s]. (NB : [y] s’amuït normalement au XIIIe s. dans *propeanum > prochien > prochain ; ce n’est pas le cas pour chien, probablement pour des raisons lexicales (afin d’éviter probablement l’homophonie entre ch(i)enne et chaîne) ; cf. Zink, p. 236 ; Joly, p. 186.)"
       },
       {
         "step": 13,
         "date": "XVI²",
-        "form": "[šyę̃́]",
-        "phenomenon": "Dénasalisation partielle : en syllabe fermée, la consonne (implosive) s’amuït et la voyelle reste nasalisée"
+        "period": {
+          "start": 1550,
+          "end": 1599,
+          "approx": false
+        },
+        "forms": [
+          "[šyę̃́]"
+        ],
+        "phenomenon_tags": [
+          "dénasalisation partielle"
+        ],
+        "jury_explanation": "Dénasalisation partielle (= différenciation des nasales/allègement de la nasalité) : en syllabe fermée, la consonne (implosive) s’amuït et la voyelle reste nasalisée."
       }
     ],
+    "spelling_remarks": "Remarques sur la graphie : en français moderne, le digramme ch, nouveau par rapport au latin, note le son [š] issu de la palatalisation, et le trigramme ien note le son [yę̃]. Par ailleurs, après la dénasalisation partielle, l’ancienne consonne nasale [n] n’est plus prononcée, mais n reste dans la graphie comme partie du digramme nasal (en FM, n indique le caractère nasal de la voyelle au contact). Le -s final, morphogramme, est conservé dans la graphie comme marque du pluriel. En cas de liaison (des chiens écrasés), la consonne finale est prononcée en tant que sonore [z].",
+    "jury_commentary": "On suit ici l’évolution d’après G. Zink, Phonétique historique du français, Paris, PUF, 1986 (p. 115-119, p. 236). On acceptera également l’explication donnée par G. Joly, Précis de phonétique historique du français, Paris, Armand Colin, 1995, ch. XI, p. 182-186 : [á] subit la diphtongaison française habituelle > [áę] (au VIe), puis a lieu une fermeture à l’avant sous l’action de la consonne palatalisée > [íaę] ; fermeture de l’élément central de la triphtongue, plus ouvert, sous l’action des deux autres, plus fermés > [íęę] ; absorption de l’élément médian > [íę] ; réduction des apertures > [íẹ] (NB : dans ce cas, il faut aussi que le bouleversement vocalique d’aperture et de quantité soit évoqué). Au moment de transcrire la diphtongue (loi de Bartsch), on devait normalement noter le deuxième élément de la diphtongue avec un croissant inversé, comme le veut la notation phonétique, ce que le jury n’a pu rendre pour des raisons techniques.",
     "source": {
       "report": "2026_rapport_seconde.pdf",
       "pages": "46"
