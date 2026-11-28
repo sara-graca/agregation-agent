@@ -1,0 +1,104 @@
+id: 2021_externe_phon_b
+pages: 25-27
+flags: 
+reviewed: no
+
+=== QUESTION ===
+Étudier du point de vue phonétique et graphique l’origine et l’évolution de l dans les mots français - doulces (v. 669) < *DULCIAS, - fol (v. 670) < FOLLEM, - maulx (v. 675) < MALOS, - chappel (v. 692) < *CAPPELLUM, - viel (v. 693) < *VECLUM.
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+b. Outre des connaissances historiques précises (dates des évolutions, explications sur les
+changements phonétiques et graphiques), on attend des candidats, lorsqu’ils traitent cette partie de l’épreuve,
+qu’ils manifestent leur esprit de synthèse pour mettre en relation des phénomènes divers en tenant compte de la
+cohérence de la question posée, en regroupant les cas de manière opportune et en présentant les différentes
+évolutions selon un plan justifié. Une brève introduction et un plan clairement articulé sont donc indispensables.
+Les candidats ont souvent pensé à commenter, avec plus ou moins de netteté, les graphies étymologisantes et
+redondantes du moyen français dans doulces et maulx. Les remarques pertinentes sur la graphie moderne vieil
+ou sur la réfection de la forme chappel en chapeau et la concurrence de fol et fou, encore présente en français
+moderne, ont été plus rares. Dans quelques très bonnes copies, les candidats ont su montrer à la fois leur
+excellente connaissance des évolutions phonétiques et leur capacité, de très bon augure pour de futurs
+professeurs, à utiliser ces connaissances pour éclairer des particularités graphiques et morphologiques du
+français. Nous proposons ici un exemple de traitement possible de la question.
+Le graphème l noté dans les cinq mots du texte proposés à l’étude correspond à l’évolution depuis le
+latin d’une consonne [l], géminée dans le cas des mots follem et *capellum. L’articulation de cette consonne a
+subi des modifications liées à sa position implosive dans les mots doulces et maulx, ou à sa palatalisation dans
+le mot viel. On distinguera les cas où le graphème l se prononce en moyen français, soit [l] soit [l], et les cas où il
+s’agit d’une lettre qui n’est pas prononcée. L’évolution phonétique et graphique du moyen français au français
+moderne sera envisagée selon la même distribution : du maintien phonétique et graphique dans le seul cas de
+fol à la disparition de la graphie étymologisante dans les cas de doulces et maulx, en passant par l’évolution
+phonétique et graphique de viel à vieil.
+I. Le graphème l a une valeur phonétique en moyen français
+a. La lettre l note le son [l] (fol et chappel)
+- Du latin au moyen français : maintien du [l]
+Dans les mots latins follem et *capellum, la géminée -ll- note l’allongement de la prononciation du [l]. Au VIIe
+siècle, alors que les voyelles finales -e et -u s’amuïssent, la géminée notée ll se simplifie et la consonne simple
+[l] demeure en fin de mot, où elle restera inchangée jusqu’en moyen français.
+- Du moyen français au français moderne : la concurrence des formes chapeau et fou
+On attendait que les candidats évoquent le changement de finale pour des raisons morphologiques, en
+particulier pour chapeau, puisque la forme chappel n’existe plus en français moderne, alors que la forme fol
+subsiste, même si elle a été largement supplantée par la forme fou qui témoigne de la vocalisation de [l] en
+position implosive.
+On ne peut pas suivre au-delà l’évolution de [l] dans chappel car cette forme a disparu en français moderne.
+En effet, la forme chapeau s’est imposée et a remplacé chapel. Cette substitution peut s’expliquer de deux
+manières :
+
+
+
+
+La forme chapeau correspond à une réfection de la forme de cas régime singulier sur le modèle des
+formes fléchies en -s : chapeau est formé par analogie, en retirant la marque de flexion à chapeaus.
+L’évolution de chappel à chapeau n’est donc pas phonétique mais morphologique.
+
+
+La forme chapeau a pu se développer aussi pour des raisons phonétiques lorsque le mot était placé
+devant un mot à initiale consonantique, ce qui a pu favoriser dans la chaîne parlée la vocalisation du [l] et la
+formation d’une triphtongue à partir du XIe siècle.
+La forme fol s’est en revanche maintenue en français, mais dans un usage fort restreint. Déjà considérée
+comme vieillie au XVIIe siècle (TLFi), elle n’est guère employée aujourd’hui que comme adjectif antéposé devant
+un nom commençant par une voyelle ou un h muet, en général dans des expressions lexicalisées employées
+par plaisanterie (ex : « un fol espoir », « un fol enthousiasme », « un fol élan ») ou dont l’archaïsme est sensible
+(ex : le proverbe « Fol est qui s’y fie »). Fol a subi, comme chapel face à chapeau, la concurrence de la forme
+fou qui témoigne d’une vocalisation de [l] devant consonne et de la formation d’une diphtongue par coalescence
+[u ] qui s’est simplifiée en [u].
+b. La lettre l note le son [l ] dans viel (vieil en FM)
+- Du latin au moyen français : palatalisation de [l]
+En ce qui concerne l’évolution de *veclum à viel, dans le groupe consonantique conjoint [kl] en position
+intervocalique, le premier élément évolue en yod au IIIe siècle. Cette semi-consonne palatalise alors le second
+élément : [yl]. Vers le IXe siècle, [y] s’amuït devant [l] (voir Gaston Zink, Phonétique historique du français, PUF,
+p. 140). En moyen français, le mot issu de *veclum devait donc se prononcer ainsi : [vyl].
+Pourtant, la graphie viel ne note nullement le phonème [l], dans une œuvre où existent des digrammes
+spécifiques pour noter ce son (-il ; -ll-). Le cas de viel fait partie des nombreuses graphies avec l simple que l’on
+relève chez Villon pour noter une consonne que nous supposons palatalisée. Selon Christiane Marchello-Nizia,
+ces graphies témoigneraient d’une dépalatalisation dialectale : « […] il semble bien que l palatal n’était pas très
+nettement mouillé, si l’on en juge par la fréquence élevée des rimes mixtes et des graphies sans marque de
+palatalisation » (C. Marchello-Nizia, La Langue français aux XIVe et XVe siècles, Nathan Université, p. 112). La
+graphie qui s’imposera en français moderne et qui note la palatalisation par le digramme -il était déjà courante
+en ancien et moyen français.
+
+
+- Du moyen français au français moderne : relâchement de [l] en [y] dans la seconde moitié du XVIIIe siècle, ce
+qui donne [vi y] noté vieil.
+II. Le graphème l est une lettre muette et étymologisante : doulces, maulx
+a. Du latin à l’ancien français : vocalisation de [l] en position implosive
+Dans le mot latin *dulcias, l est d’emblée en position implosive. Dans malos, la consonne l arrive en position
+implosive au moment de la chute de la voyelle finale o, vers le VIIe siècle. Son articulation se modifie alors pour
+passer à [!] vélaire.
+Au XIe siècle, cet [[!]] implosif se vocalise en [u] et cette dernière voyelle forme une diphtongue par
+coalescence avec la voyelle précédente : [áu ] ou [u ].
+b. Une graphie redondante en moyen français
+Les copistes du Moyen Âge utilisent d’abord soit l soit u dans les mots qui présentent un ancien l implosif
+(mals, dolces / maus, douces) : les deux graphèmes notent alors également le second élément de diphtongue
+[u ]. À partir du moyen français, on rehausse le prestige du français à l’écrit en imitant les graphies latines. On
+interprète donc la présence de la lettre l dans doulces et maulx comme une graphie étymologisante (destinée à
+rappeler l’origine latine).
+Si l’on se réfère aux usages de l’ancien français, cette lettre peut apparaître comme redondante : on note à
+la fois la présence de cet l dans le mot et l’évolution phonétique du même [l] latin avec le graphème u. Dans
+maulx, la lettre l est doublement redondante si l’on tient compte du fait que la marque de pluriel -x est en fin de
+mot une abréviation de -us.
+Les clercs du XVe siècle multipliaient les surcharges graphiques de ce type, comme on peut l’observer dans
+le texte de Villon. Ces lettres surnuméraires, dont la présence rappelait la forme latine du mot, disparaîtront
+progressivement de l’usage graphique à partir du XVIe siècle, ce qui aboutit à l’orthographe moderne : douces et
+maux.

@@ -1,0 +1,161 @@
+id: 2023_externe_phon_b
+pages: 31-36
+flags: garbled_text
+reviewed: no
+
+=== QUESTION ===
+Étudier du point de vue phonétique et graphique l’origine et l’évolution jusqu’au français moderne de e dans les mots français : estes (v. 4) < ESTIS tendre (v. 12, v. 15) < TENDERE muer (v. 22) < MUTARE oreille (v. 27) < AURICULAM
+
+=== JURY REMARKS ===
+B. Généralités
+On remarque une amélioration globale dans le traitement de la question de graphie : même si de
+nombreuses copies font l’impasse sur cette partie, beaucoup de réponses développées montrent que les
+candidats ont compris la visée propre à la question et ont appris à en utiliser les outils et la terminologie.
+On constate toutefois, même dans des copies qui étudient correctement la relation entre phonie et
+graphie depuis l’ancien français jusqu’au français moderne, la tendance à traiter chaque mot isolément, sans
+plan conducteur. Le jury a donc choisi de valoriser les copies qui classent les formes selon un critère explicite
+de classement, et qui regroupent les formes qui relèvent du même commentaire. Rappelons enfin que, pour
+qu’une analyse de graphie puisse être menée à bien, on ne saurait se passer de placer correctement l’accent
+tonique sur l’étymon latin, sans quoi les explications pour justifier la graphie de la forme française peuvent
+devenir tout à fait aberrantes.
+
+=== GOLD ANSWER ===
+Proposition de corrigé
+
+Du latin au français : altération de la correspondance biunivoque entre graphie et phonie
+
+En latin classique, dont l’écriture est globalement phonétique, la lettre e représente [ē] ou [ĕ].
+En latin parlé, dès les premiers siècles de notre ère, à l’intérieur de ce qu’il est convenu d’appeler le
+« bouleversement vocalique », à une opposition de quantité (voyelle brève vs. longue) se substitue une
+opposition de timbre (voyelle ouverte vs. fermée). La lettre e devient désormais la notation de deux phonèmes
+distincts, l’un ouvert [ę] et l’autre fermé [ẹ].
+Dans le passage du latin au français, des phonèmes nouveaux apparaissent, inconnus du latin, et
+pour la représentation desquels les scribes de l’ancien français n’ont pas fait le choix d’inventer des caractères
+nouveaux. La lettre e voit sa valeur phonique se diversifier dès les plus anciens textes pour représenter trois
+phonèmes différents : [ę] (e ouvert), [ẹ] (e fermé), [e̥] (e central).
+La distinction entre les différentes valeurs phoniques de e se déduit donc du contexte (place dans le
+mot, caractère tonique ou atone, syllabe libre ou entravée).
+
+Plan et classement
+Le corpus présentait 7 occurrences de la lettre e en français7 : 5 comme graphème simple, 2 comme
+élément de digraphe.
+
+
+7 La question porte sur la graphie du français : il est donc inutile de bâtir un plan à partir du sort des e latins qui ne se sont
+pas conservés.
+
+
+On note un effort louable de proposer un plan, qui s’avère plus ou moins efficace, à partir de critères
+de classement différents :
+
+opposition entre e graphème simple et e élément de digraphe ;
+
+présence ou absence du e dans l’étymon latin ;
+
+valeur phonétique du e dans la forme du français moderne ;
+
+opposition entre e en position finale atone et e en syllabe tonique8…
+
+L’important était de regrouper les formes qui relevaient du même commentaire. Nous présenterons ici
+une étude de la lettre e selon sa position dans le mot.
+1. La lettre e en position finale atone : estes, tendre, oreille
+Au XIVe siècle, à l’époque de Deschamps, la lettre e note [e̥] (e central). Elle a en effet paru adaptée
+aux scripteurs de l’AF pour représenter ce phonème que le latin normé ne connaissait pas.
+
+Dans oreille, le e final continue le [a] latin final de AURÍCULA. Alors que les autres voyelles finales se
+sont effacées entre le VIe et le VIIIe siècle, le [a] s’est maintenu sous la forme affaiblie de [e̥].
+
+Dans tendre, le e final continue le [e] final du latin TÉNDERE. Dans ce proparoxyton, la syncope de la
+voyelle post-tonique [e] avant le IVe siècle crée le groupe occlusive + liquide [dR] qui nécessite que la voyelle
+finale se maintienne comme voyelle d’appui sous la forme de [e̥].
+
+On remarquera que l’évolution de la voyelle finale du latin ÉSTIS présente une anomalie. Dans estes,
+le e final issu de [ĭ] aurait dû en effet s’amuïr ; on attendait ez, attesté en occitan. Le jury a admis l’explication
+de son maintien comme voyelle d’appui, et a valorisé les copies ayant identifié le fait de système (préservation
+de la désinence de P5). Si e s’est conservé, c’est, d’après François de La Chaussée9, par analogie avec
+FACITIS > faites, DICITIS > dites, où la conservation de la voyelle finale en [e̥] est tout à fait régulière dans ces
+formes de proparoxytons.
+
+Évolution ultérieure : au XVe siècle, [e̥] est en train de se labialiser en [œ], avant de s’effacer de la
+prononciation entre le XVIIe et le XVIIIe siècle. Appelé couramment e muet, la phonologie contemporaine lui
+préfère la dénomination de schwa et la représentation par [ə] dans l’API : il s’agit d’un e évanescent, qui peut
+réapparaître en poésie ou dans certains parlers.
+
+
+2. e dans la syllabe tonique
+a. e continue un [a] latin : muer
+Dans muer, le e représente [ẹ́], produit par la diphtongaison supposée de [á] latin dans MUTÁRE au VIe-VIIe
+siècle, et dont le résultat s’est monophtongué et fermé avant les premiers textes10.
+À l’époque de Deschamps, le [R] final s’efface de la prononciation, et dans les infinitifs du premier groupe
+il ne sera pas réintroduit comme cela se passe dans les autres infinitifs au XVIIe siècle, avec changement
+d’articulation11. Le [ẹ́] tonique noté par le graphème e reste fermé en français moderne, car il est en position
+finale absolue (loi de position), le r étant purement graphique. On peut également considérer la finale er comme
+un digraphe où r fonctionne comme diacritique, indiquant que le [e] est fermé.
+
+8 Il ne suffisait pas, et il était couteux en termes de rédaction, d’étudier l’évolution de la correspondance entre phonie et
+graphie à chaque étape du mot (du latin à l’ancien français, de l’ancien français au moyen français de Deschamps, puis
+en français moderne).
+9 Initiation à la morphologie historique de l’ancien français, Paris, Klincksieck, 1977, p. 179.
+10 ue ne peut pas être le résultat de la diphtongaison de [u], comme cela s’est lu dans certaines copies, puisque, d’une
+part, ce n’est pas cette voyelle qui porte l’accent dans le mot latin, et d’autre part, [u] et [e] sont en hiatus dans le résultat
+français.
+11 [R] apical roulé est remplacé par un [r] uvulaire au cours du XVIIe siècle, mais Zink (p. 29) distingue trois r qu’il note à
+l’inverse [r] apical, [R] uvulaire encore vibrant et [R] dorso-vélaire du français moderne (= API [ʁ]).
+
+
+Cette fonction diacritique n’est pas exclusive de la fonction de morphogramme : muer s’oppose à muez
+(de même valeur phonique), à mues (où e est muet) et à mué(s) quand les accents suscrits auront été adoptés.
+
+b. e continue un [e] latin : tendre, oreille, estes
+i.
+e est suivi d’une nasale : tendre
+Dans le latin TENDERE, mot proparoxytonique, le premier [e] est tonique et entravé : il ne diphtongue
+pas, mais l’entrave étant constituée d’une consonne nasale, il se nasalise au XIe s. en [ẹ̃], qui s’ouvre en [ę̃],
+puis [ã] dès la fin du XIe s. Á noter que le [n] reste prononcé jusqu’au XVIe-XVIIe s., où il s’amuït en raison de sa
+position implosive.
+Dans l’AF tendre, en représente donc la voyelle nasalisée [ã] + la nasale [n], alors qu’en FM en est un
+digraphe, où le n marque la nasalité de la voyelle mais ne se prononce pas.
+Le choix entre les deux digraphes an et en, de valeur phonique semblable, s’est fait ici sur un critère
+étymologique (mais cf. ardent vs. existant).
+
+ii.
+e est suivi de [l̮] palatal : oreille
+Dans oreille, le premier e a pour origine [ĭ > ẹ] du latin qui, quoique tonique, n’a pas diphtongué, en
+raison de l’entrave formée par [l̮] palatal, issu de l’évolution au IIIe s. du groupe [k+l] qui s’était constitué après
+la syncope de la voyelle posttonique [ŭ] de AURÍCULA. Comme tous les [ẹ] entravés, il s’ouvre d’un degré à
+partir du XIe s.
+À noter que le i de la forme française ne constitue pas un digraphe avec le e, mais fait partie du trigraphe
+ill, représentation du [l̮] palatal dont la prononciation se conserve en langue savante jusqu’au XIXe s., alors
+qu’elle se relâche en la semi-voyelle [y] dès la fin du XIIIe siècle (et donc à l’époque de Deschamps) en langue
+populaire. Dans la prononciation actuelle, eill représente la séquence [ę́y] (que certains peuvent considérer
+comme une diphtongue).
+
+iii.
+e est suivi de [s] implosif : estes
+Dans le latin ESTIS, le [e] tonique est entravé et ne peut donc pas diphtonguer.
+Après l’amuïssement du [s] implosif au XIIe siècle et l’allongement compensatoire de la voyelle qui le
+précède, le e note désormais un [ę́] ouvert long.
+Dans le Dictionnaire de l’Académie de 1740, la forme s’écrit avec un accent grave : ètes, qui sera
+remplacé par un accent circonflexe dans l’édition de 176212.
+
+
+Conclusion : Deschamps, avant l’apparition des signes diacritiques13.
+L’étude du graphème e à partir des quatre mots du corpus montre que cette lettre a acquis une grande
+polyvalence phonique, que les artisans du code graphique se sont efforcés d’organiser. Le FM a mis en place
+à cet effet l’emploi de lettres diacritiques (n pour en marquer la nasalité, r en position finale pour en marquer
+le caractère tonique et fermé) et de signes diacritiques (l’accent circonflexe pour indiquer le caractère tonique
+et ouvert du e de êtes, là où l’AF conservait la lettre s pour marquer l’allongement de la voyelle).
+e est la seule lettre à admettre tous les signes diacritiques (accents : é, è, ê, ë) qui font leur apparition
+dans les imprimés du XVIe siècle. À cette époque on propose aussi d’autres signes pour distinguer les différents
+types de [e], mais qui n’ont pas remporté de franc succès.
+Une des difficultés de l’écriture du français vient de ce que les signes diacritiques que sont les accents
+sur le e se sont ajoutés, sans le remplacer, au système précédent de la lettre diacritique14. Le problème reste
+d’actualité, comme le montrent les tentatives régulières de réforme et de simplification de l’orthographe de
+notre langue.
+
+12 Peu de candidats ont mentionné l’apparition de ce signe diacritique dans la graphie du français moderne, et la valeur
+qui lui est attribuée, qui n’est pas seulement celle de rappeler la disparition du s graphique.
+13 L’éditrice de Deschamps utilise é pour distinguer des homographes (ex. pié vs. pie, mulés vs. mules), et ë pour identifier
+les diérèses, mais nous n’en avons pas d’occurrences dans notre corpus.
+14 On peut trouver une bonne synthèse sur la question dans Yvonne Cazal, Gabriella Parussa, Introduction à l’histoire de
+l’orthographe, Paris, A. Colin, 2015 (2e éd. 2022), p. 143.

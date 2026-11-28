@@ -1,0 +1,189 @@
+id: 2017_externe_phon_b
+pages: 40-46
+flags: 
+reviewed: no
+
+=== QUESTION ===
+Étudier du point de vue phonétique et graphique l'origine et l'évolution jusqu'en français moderne de i et y dans joye < gaudia (v. 2380), main < manus (v. 2380), mercy < mercedem (v. 2382), moy < me (v. 2384) et chier < carum (v. 2385).
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+Question B
+Origine et évolution de i et y dans un corpus de cinq mots.
+
+Conseils de méthode sur l’exercice : La question de graphie a pour objectif d’amener les
+candidats à réfléchir sur le code écrit du français et sur les rapports de concordance ou de
+discordance qu’il entretient avec le code oral. Cette année encore, la question se présentait
+comme une question de synthèse portant sur deux unités du code graphique, les lettres i et y
+dont il fallait étudier « d’un point de vue phonétique et graphique, l’origine et l’évolution » à
+partir d’un corpus de cinq mots empruntés au texte au programme : joye (v. 2380, de
+gaudia), main (v. 2380, de manus), mercy (v. 2382, de mercedem), moy (v. 2384, de me) et
+chier (v. 2385, < carum).
+Cette formulation n’est pas toujours bien comprise et trop de candidats traitent encore la
+question comme une question de phonétique-bis. Répétons-le : il est inutile de retracer
+l’histoire phonétique complète, du latin au français moderne, de chacun des mots du corpus !
+Ceux qui l’ont entrepris ont perdu un temps précieux sans répondre à la question. On attend,
+en revanche, que les candidats fassent appel à leurs connaissances de phonétique
+historique pour identifier les phénomènes phonétiques qui ont fait apparaître dans le mot
+français le phonème du français dont i ou y sont la transcription. Pour ne prendre qu’un
+exemple, qui sera développé plus bas, ils devaient être capables de rattacher l’apparition du
+phonème [i] à la diphtongaison au VIe s. de [a] de carum, diphtongaison conditionnée par la
+consonne palatale [k] puis [t̮š]) qui aboutit à la diphtongue [íe] dont le premier élément est
+transcrit i.
+Cette année, deux lettres étaient proposées à l’analyse : i et y, ce qui imposait comme un
+préalable de s’interroger dès l’introduction sur les raisons de cette association. Des savoirs
+élémentaires sur le système graphique médiéval et l’observation des données permettaient
+d’établir que la relation qui unit y à i est une relation de variance. Y est une variante de i car y
+peut se substituer à i sans que cette substitution sur le plan graphique n’entraine aucun
+changement sur le plan phonique ou sémique. On pouvait évoquer à l’appui la présence
+dans le texte des formes attendoie/tendoye (2379-2380) qui riment ensemble et sont donc
+homophones. La relation, cependant, n’est pas symétrique pour deux raisons principales :
+a. y est une variante tardive de i : alors que la lettre i est présente dès les plus anciens
+textes, y reste rare avant le XIIIe siècle. Si l’on considère les mots provenant du fonds
+ancien de la langue les formes graphiques présentant un y ont toujours pour antécédent
+une forme avec i et les formes avec y (par ex : auoye, pouoye (2391-2392) n’éliminent
+jamais complètement les formes avec i (souloie, vouloie, 2402-2403). Plus tardives, les
+variantes en y sont moins durables et ne survivent pas, le plus souvent, au-delà du XVIIe
+s. On écrit en français moderne joie, merci et moi.
+b. Quels que soient les contextes, i peut toujours remplacer y, que celui-ci réfère au son-
+voyelle [i] ou à la semi-consonne [y] (yere, v. 2393) mais l’inverse n’est pas vrai et y est
+inapte à se substituer à i quand ce dernier réfère au son-consonne [ž] comme dans les
+mots ie, ia, iurer (que les éditeurs modernes écrivent je, ja, jurer).
+Plusieurs plans étaient possibles, dont on attendait cependant qu’ils éclairent le choix de y
+ou le maintien de i et qu’ils explicitent les contraintes pesant sur leur distribution. Pour des
+raisons de clarté, on a choisi ici de traiter i et y successivement. A l’intérieur de ce cadre,
+chacun des mots du corpus est soumis au même questionnement visant à établir (a) son
+statut en moyen français (b) l’origine de i, de la variante y (c) l’évolution de la
+correspondance graphie/phonie jusqu’en français moderne.
+I.
+LA LETTRE OU LE GRAPHEME I
+Dans les mots main et chier, i n’a pas le même statut. Si l’on définit le graphème comme « la
+plus petite unité distinctive et/ou significative de la chaine écrite ayant une référence
+phonique et/ou sémique dans la chaine parlée » (Catach, L’orthographe, 1978), i est un
+graphème dans la forme chier (2385, < carum) mais non dans le mot main, où il a perdu son
+autonomie de phonogramme pour n’être plus qu’un élément du trigraphe ain de valeur
+phonique [ẽ].
+A.  i est un graphème (v. 2385) chier < carum)
+Il est essentiel d’établir en alphabet phonétique (API ou alphabet des romanistes, au choix)
+la contrepartie phonique des mots proposés (leur prononciation à l’époque du texte) afin de
+déterminer le rapport que le graphème i entretient avec la phonie : ici, on voit à partir de la
+forme [šyęr] que le signe écrit i a comme valeur phonique le son yod.
+Origine
+Même si i pouvait dès le latin noter [y] quand il était devant voyelle, la lettre i n’est pas
+originaire mais le fruit de l’évolution de la langue. En ancien français, i est d’abord la notation
+de [i], premier élément de la diphtongue [íe], produite par la diphtongaison (VIe s.) de [a]
+(carum), diphtongaison conditionnée par la consonne palatale [k] puis [t̮š]. C’est au début du
+XIIIe s. que, par suite du déplacement de l’accent tonique sur le [e] ([íe]>[ié]), [i] se ferme en
+[y], mais reste graphié i.
+La prononciation a évolué mais, comme souvent, la graphie n’a pas enregistré la
+modification et c’est le signe écrit qui assume une nouvelle valeur phonique (celle de [y])
+qu’on appelle contextuelle parce qu’elle est déterminée par l’entourage de la lettre, ici devant
+la voyelle e. Remarquons ce contexte (où i est devant voyelle mais après consonne) n’est
+pas favorable à l’allographe y : la forme *chyer n’est pas attestée dans le texte au
+programme.
+Évolution
+Le graphème i a disparu de l’orthographe du mot en français moderne et le son [y] de la
+prononciation (cher, chère) mais, alors que la réduction de [yé] à [é] est attestée depuis la fin
+du XIIIe s., les deux graphies chier et cher coexistent jusqu’au début du XVIIe siècle. Notre
+copiste n’emploie que la forme avec i, sans qu’on puisse en déduire que le i est muet
+(conservatisme de la graphie) ou encore articulé (conservatisme de la prononciation).
+B. i est une lettre, élément du trigraphe ain (mains, v. 2380, < manus)
+Dans le mot mains, i ne transcrit plus, de façon autonome, aucun son. Il est un élément du
+trigraphe ou combinaison de lettres ain, de valeur phonique [ẽ̜].
+Origine
+Ce trigraphe ain est la graphie conservatrice d’une prononciation révolue du produit de la
+diphtongaison spontanée de [a] tonique libre devant une consonne nasale. A un stade
+précoce (VIIe s.) de la segmentation, le second élément de la diphtongue s’est fermé en [i]
+sous l’influence de la nasale ([ae]>[ai]). Cet [i] diphtongal se nasalise le premier (au XVe s.
+[ai] > [aĩ]), le premier élément de la diphtongue se nasalise à son tour (XIe s. : [aĩ] > [ãĩ]). La
+graphie rend compte de cette prononciation diphtonguée du XIe s. hormis le trait de nasalité
+qui n’est signifié que par la présence de la consonne nasale, n.
+Évolution
+La forme écrite demeure inchangée alors même qu’au XIIe s. [ã] se ferme de deux degrés
+sous l’influence de [ĩ] très fermé ([ãĩ]> [ẹ̃ĩ]). La monophtongaison en [ẽ̜] du début du XIIIe s.
+ne modifie pas la graphie, pas plus que la désarticulation du n implosif au XVIIe s. : i n’est
+plus un graphème mais un élément du trigraphe nasal ain. Dans cet emploi de graphie
+conservatrice d’une ancienne diphtongue nasalisée, i n’est pas concurrencé par y. Comme
+on le verra plus bas, il en va autrement lorsque i est élément d’un digraphe, souvenir d’une
+ancienne diphtongue non nasale (dont il était le second élément). Dans ce cas, il est en
+moyen français très souvent remplacé par y.
+II.
+LE SIGNE GRAPHIQUE Y
+La présence de y est fortement dépendante de sa place dans le mot et de son entourage.
+Jusqu’au XIIIe siècle, la variante y reste circonscrite à des contextes précis : à l’initiale du
+mot, au contact avec u/v et avec les lettres-consonnes à jambages n et m, où il fonctionne
+comme un i plus visible (fonction distinctive) en raison de sa hampe descendante. On le
+trouve aussi dans les noms propres et étrangers, en tant que lettre étymologique (grecque),
+voire indice d’extranéité. C’est en moyen français, aux XIVe et XVe siècle, que son usage se
+développe jusqu’à devenir une caractéristique de l’écriture ornée, voire exubérante, de cette
+période. À cet égard l’écriture du texte de Christine de Pizan est conforme à l’usage de son
+époque. On pouvait, là encore, distinguer les emplois où y est un graphème de ceux où il est
+un élément de digraphe.
+
+A. Dans le mot mercy (v. 2382, < mercedem) y est un graphème, de valeur phonique [i],
+en position de finale absolue, après consonne.
+Origine
+Dans le mot mercy, le son [i] est produit par la fermeture de la voyelle tonique [ẹ́] sous
+l’influence de la consonne palatale précédente k palatalisée en t̮š̮ à haute époque (IIIe s.).
+Tout au long de l’ancien français, il s’écrit merci.
+La forme mercy est majoritaire dans l’œuvre au programme où sur treize occurrences du
+mot, on trouve douze fois mercy et une seule fois merci. Cette substitution de y à i s’explique
+par sa position en finale absolue, position qu’il conquiert en moyen français (en ancien
+français, y apparaissait surtout à l’initiale) et qui est sa position préférentielle. À cette place, y
+avec sa hampe descendante a une fonction distinctive de marque de la borne droite du mot.
+Dans le passage proposé, l’occurrence du vers 2374 (cil s’en part et la mercie) montrait que,
+lorsque y n’est plus final, i réapparait.
+Évolution
+Y final, à valeur distinctive, a disparu de l’usage graphique du français moderne, rendu
+moins nécessaire par l’imprimé et critiqué pour la disparate qu’il introduisait entre, par
+exemple, le singulier mercy et le pluriel merciz. Mais il faut attendre l’édition de 1740 pour
+que le Dictionnaire de l’Académie française le supprime, y compris dans les monosyllabes.
+B. y est un élément de digraphe, il remplace i en finale absolue ou entre voyelles.
+a. En finale absolue : moy (v. 2384, < me
+Origine
+La graphie moy entre dans l’usage en moyen français. Avant le XIVe s., le produit de la
+diphtongaison de ẹ́ fermé, tonique, libre, était écrit ei jusqu’au début du XIIe s., oi par la suite.
+La suite oi correspond à la prononciation de la diphtongue au XIIe s. : [ọ́i̯]. Après cette date, la
+diphtongue a continué d’évoluer ([ọ́i̯] > [uẹ] (XIIe) > [uẹ́] > [wẹ́] (XIIIe) mais ces changements
+ne sont plus enregistrés dans l’écrit : la graphie moi puis moy est dite, pour cette raison,
+graphie conservatrice (parfois rétrograde ou historique). Ni i ni y n’ont plus de valeur
+phonique propre, ils sont désormais le deuxième élément d’un digraphe notant [wẹ́] puis
+[wę́].
+La graphie moy offre un contexte doublement favorable à l’emploi de y : le mot est un
+monosyllabe, comme ay (2387) je croy (2388), quoy (2394) ; et y est particulièrement
+fréquent dans les monosyllabes qu’il étoffe visuellement. Mais, le digraphe oy étant en finale
+absolue, on retrouve aussi la fonction distinctive de y, marque de fin de mot.
+Évolution
+Le digraphe oy suit la même évolution que le digraphe oi quant à sa valeur phonique : la
+prononciation [wa] se généralise à la Révolution. Lettre distinctive, y résiste mieux dans les
+monosyllabes et ne sort pas entièrement de l’usage avant le XVIIIe siècle.
+b. y est élément de digraphe et placé entre voyelles : joye v. 2380, < gaudia)
+Origine
+Pour établir l’origine de la lettre y dans le mot joye, il suffisait de dire que y était un élément
+du digraphe oy (écrit oi pendant toute la période de l’ancien français) qui est la graphie
+conservatrice de la diphtongaison /oį/, formée par coalescence au IXe s. et qui évolue à la fin
+du XIIe siècle comme la diphtongue issue de ẹ́[. À l’époque de notre texte, on peut supposer
+que joye se prononçait [žwę́œ], parfois [žwaœ].
+Remarque : Plusieurs copies, confondant le plan de la phonie et celui de la graphie, ont cru
+pouvoir rattacher directement le son yod, [y], issu de l’assimilation dans le groupe [dy] du [d]
+par [y] au Ier s.), à la lettre y qui apparaît dans le mot écrit! au XIVe s. C’était oublier que la
+lettre y est une variante de i et qu’il fallait « passer » par la graphie oi. Cette dernière note la
+prononciation du IXe s., après la monophtongaison de [au] latin en [o] (Ve s.) et la vocalisation
+de [y] intervocalique en [i] (IXe s.) : [gaudia]>[džǫ́ie̥]. [ǫ́] et [i] forment alors une diphtongue
+par coalescence qui évolue comme la diphtongue issue de ẹ́ fermé, tonique, libre, jusqu’à
+[wę́] puis [wa].
+
+La forme joye est en accord avec la régularité forte qui veut qu’à l’intérieur du mot, oy
+n’apparaisse que s’il est suivi d’une voyelle (on ne trouve que deux occurrences qui
+contreviennent à cette règle dans le texte au programme (foys, moys). Placé à
+l’intervocalique – ce qui est très fréquent en moyen français, y acquerrait là l’une de ses
+fonctions modernes : à la fois variante de i comme second élément de digraphe et notation
+de yod. Il serait une variante de ii, plus lisible, la succession d’un i court et d’un i long (j).
+Évolution
+La graphie joye est encore mentionnée pour être condamnée à la fin du XVIIIe siècle. En
+revanche dans joyeux, y a remplacé totalement ii (joi-ieux) et conservé sa double fonction :
+diacritique pour indiquer que la voyelle qui précède est altérée (oi, ai, ui), phonographique
+pour la notation de yod intervocalique. En français moderne, cet y intervocalique est
+remplacé par i si la voyelle qui le suit est un e caduc (voie/voyage).

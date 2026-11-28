@@ -1,0 +1,132 @@
+id: 2018_special_phon_single
+pages: 39-43
+flags: garbled_text
+reviewed: no
+
+=== QUESTION ===
+Phonétique et graphie [6 points] Étudier, des points de vue phonétique et graphique, l’origine et l’évolution jusqu’en français moderne de -u- dans : – sauvage (français moderne) < salvages (v. 278) < *salvaticos – uns (v. 277) < unus – qui (v. 279) < qui – nule (v. 284) < nulla
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+
+
+
+
+
+
+
+
+
+u servait donc aussi à noter la consonne [v], apparue au IIIe siècle de notre ère. C’est ce que l’on
+observe notamment dans *salvaticos > salvages (v. 278) > sauvage (français moderne). Dans
+ce mot, le renforcement de [w] en [v] (IIIe s.) intervient après le passage par une prononciation
+[β] (Ie s.), sans qu’aucune modification graphique ne s’ensuive, le basculement de u à v
+n’intervenant qu’au cours du XVIe s.
+Le sujet proposé invitait à expliquer les modes d’apparition et de disparition des
+phonèmes notés par la lettre u en latin et en français. Lorsqu’elle est présente dès l’étymon latin,
+la voyelle [u] notée par u est vélaire et fermée, ce qui l’amène à disparaître ou à changer de
+timbre dans plusieurs cas de figure : dès lors qu’elle est brève, elle se dénature au moment du
+bouleversement du système vocalique ; et en position faible (finale ou prétonique interne), elle
+a tendance à s’effacer aux VIIe-VIIIe s. Si toutefois elle se maintient au-delà du bouleversement
+du système vocalique, sa très faible aperture l’empêche aussi bien de se segmenter sous l’accent
+à l’époque des diphtongaisons spontanées, même en position libre, que, plus tard, de se nasaliser
+en syllabe ouverte. L’autre question que posait le sujet était celle de l’apparition de la lettre u
+lorsqu’elle est absente de l’étymon, mais présente en français moderne, soit dans le cadre de
+digrammes comme ou où, même absente de l’étymon, elle est conventionnelle aux côtés de o
+pour noter la vélaire [u], et ce dès le XIIIe siècle ; soit parce qu’elle note, en concurrence avec la
+graphie conservatrice l, la vocalisation de [ł] vélaire en position implosive.
+Dans le détail, plusieurs manières d’organiser la réflexion s’offraient : on pouvait
+proposer le plan suivant, mais d’autres structurations étaient possibles et tout aussi pertinentes.
+
+I. Disparition du phonème noté par u en latin
+A) En position finale ou prétonique interne
+Comme unus > uns (v. 277) est clitique, la voyelle finale de l’article se trouve dans le
+syntagme nominal en position de prétonique interne. Elle y subit le bouleversement du système
+vocalique et s’ouvre en [ọ] autour du IVe siècle, avant de s’amuïr au tournant des VIIe et VIIIe
+siècles. Elle est ainsi absente des graphies attestées dans les premiers textes en français.
+
+B) Derrière q-
+qui > qui (v. 279)
+En latin, la lettre u sert là à noter la semi-consonne [w], le mot se prononçant [kwi].
+Cette semi-consonne se désarticule progressivement devant [i] à partir du Ve siècle ; mais la
+date de son effacement, qui peut ne pas intervenir avant le XIe siècle, est difficile à préciser du
+fait de la stabilité graphique de qui. On trouve toutefois, dans les textes du XIIe siècle, des
+
+
+
+
+graphies ki ou qi attestant la réduction de la semi-consonne en français médiéval. Ces graphies
+sans u restent toutefois minoritaires, et ne s’imposent pas en diachronie, le digramme qu-
+demeurant usuel pour noter le phonème [k], notamment à l’initiale de mots grammaticaux
+subordonnants (que, quant, etc.).
+
+II. Maintien graphique de u latin avec évolution phonétique du phonème correspondant
+A) Emploi autonome de -u
+Dans l’étymon latin nulla, la lettre u note un [] long tonique et entravé. C’est son
+évolution ultérieure qui nous permet de le savoir, la voyelle latine ayant conservé son timbre au
+cours du bouleversement du système vocalique. Elle s’antériorise au VIIIe s. en [ü], à partir de
+quoi elle reste stable, tant dans sa notation que dans sa graphie.
+
+B) Emploi de u en digramme
+La voyelle initiale de l’article unus > uns (v. 277), clitique, suit d’abord la même
+évolution que la voyelle accentuée de nule. Dans les deux cas, la voyelle est longue en latin et
+a donc conservé son timbre au cours du bouleversement du système vocalique, avant de
+s’antérioriser en [ü] au VIIIe siècle. Sa nasalisation, effective parce que la voyelle est entravée
+par la nasale dentale [n] (et ce, depuis la chute de la prétonique interne au tournant des VIIe et
+VIIIe siècles, voir I.A), se produit au XIIIe siècle. C’est une nasalisation tardive du fait de
+l’extrême fermeture de la voyelle : [ü] > []. Une fois nasalisée, la voyelle s’ouvre en [] au
+cours du XIIIe siècle. Cette ouverture atteste la véritable nasalisation de la voyelle. Dès lors que
+la voyelle initiale est nasalisée, les deux lettres u et n forment un digramme, la présence de la
+lettre n étant nécessaire à la bonne lecture de la lettre u qui précède. La prononciation de ce
+digramme évolue jusqu’au XVIe siècle, moment où la dénasalisation partielle aboutit à la
+désarticulation de la consonne nasale, en position implosive, donc faible : l’ensemble un note
+alors []. On pouvait observer pour finir que, dans la moitié nord du domaine d’oïl, cette
+voyelle nasalisée n’est pas toujours clairement distinguée de la voyelle [] (notée in, ein ou
+encore ain).
+
+III. Apparition en français d’un u absent de l’étymon latin
+La vocalisation d’un [ł] vélaire fait régulièrement apparaître un [] diphtongual. Tel est
+le cas dans *salváticos > salváges (v. 278) > sauváge (français moderne). La vocalisation du
+[ł] vélaire, ainsi prononcé en position implosive, a eu lieu au cours du XIe siècle au plus tard.
+D’où la formation d’une diphtongue de coalescence [a], notée soit al, par conservatisme
+
+
+
+
+
+
+
+
+
+(graphie encore possible à l’époque du copiste Guiot), soit au, qui n’est pas encore un
+digramme, puisque chacune des deux voyelles de cette diphtongue est notée par la lettre qui lui
+correspond lorsqu’elle est seule. C’est au cours du moyen français, lorsque la diphtongue tendra
+à se réduire par vélarisation de [a] en [ǫ], puis amuïssement de [u], que l’on pourra parler pour
+au de digramme. Cette réduction, progressive, a lieu entre le moyen français et le français de la
+Renaissance. Au cours de cette période, deux graphies sont encore possibles pour noter ce ou
+ces phonèmes : soit au, soit la graphie surchargée aul, qui disparaîtra progressivement au cours
+de l’Ancien Régime.
+
+
+La lettre u sert le plus souvent à noter la voyelle vélaire la plus fermée en latin ou bien
+la semi-consonne correspondante [w]. Du fait de leur aperture minimale, ces deux phonèmes
+sont sujets à l’amuïssement, notamment, pour les voyelles, en position faible (finale ou
+prétonique interne par exemple) ; et pour la semi-consonne, derrière la consonne vélaire [k].
+Même lorsque la lettre u est demeurée en continu depuis le latin jusqu’au français moderne
+(unu(m) > un ou nulla > nulle), le phonème correspondant s’est modifié, soit par antériorisation,
+soit par nasalisation. En conséquence, en emploi autonome, la lettre u ne sert plus à noter [u],
+mais [ü] ou [] (nuit). On note toutefois que la voyelle [u] tout aussi bien que la semi-consonne
+[w] demeurent assez fréquentes en français moderne. Elles peuvent être notées, seules ou
+combinées à d’autres phonèmes, par divers digrammes ou trigrammes : en français moderne,
+ou est le plus fréquent pour [u] (fou, amour), mais ol était possible aussi en ancien français, et
+oul en moyen français ; [w] étant noté, avec d’autres phonèmes, par oi (roi) ou oin (poing). On
+le voit, la lettre u n’est même pas toujours présente dans les digrammes ou trigrammes notant
+[u] ou [w]. C’est que le lien originel entre la lettre u et les phonèmes [u]/[w] s’est rompu. En
+français, la lettre u apparaît désormais le plus souvent au sein de digrammes ou de trigrammes
+(eau, au, qu, un, um, etc.). Cet usage était peu représenté dans le corpus proposé par le sujet,
+hors du cas de voyelle simple nasalisée.
+
+
+

@@ -1,0 +1,143 @@
+id: 2022_externe_phon_a
+pages: 29-33
+flags: 
+reviewed: no
+
+=== QUESTION ===
+Retracer l’évolution, du latin au français moderne, de MELIOREM > meillor (l. 7).
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+A. Cette question classique invitait les candidats à retracer deux points importants de l’évolution
+phonétique du français : la diphtongaison spontanée de [ọ] tonique libre, qui a eu une très grande
+productivité en français, et la palatalisation de [l] sous l’influence d’un yod subséquent. Le jury a
+évidemment accepté plusieurs hypothèses concernant la palatalisation, notamment celles dont font part
+les manuels de Geneviève Joly et de Gaston Zink12. Le jury a valorisé les copies qui développaient avec
+
+12 Respectivement le Précis de phonétique historique du français et la Phonétique historique du français.
+
+
+pertinence les explications des différents phénomènes et s’intéressaient précisément à l’évolution de la
+consonne finale française.
+
+On rappellera la nécessité de placer correctement l’accent après avoir transcrit en caractères
+phonétiques le mot latin et son aboutissement en français moderne. Sans cette étape, aucune analyse n’est
+possible.
+
+L’accent ne se déplaçant pas dans l’évolution du latin au français, on déduit ici de sa place sur la
+voyelle finale en français, entre [y] et [R], sa place sur la voyelle pénultième latine ; cette dernière étant
+libre, elle est nécessairement longue pour pouvoir recevoir l’accent. La voyelle antépénultième latine, en
+hiatus, est brève. Il n’était pas attendu des candidats qu’ils connaissent la quantité des autres voyelles (on
+sait que la voyelle initiale est brève si l’on se réfère à l’évolution de melius à mieux).
+
+meliorem > meillor
+[melĭṓre(m)] > [męyœ̨́R]
+
+-I2 s.
+[melyṓre]
+À la fin du premier siècle avant J.-C., [ĭ] bref en hiatus
+se ferme jusqu’à la semi-consonne correspondante [y].
+À la même époque, la consonne finale [m], affaiblie dès
+l’époque archaïque, s’amuït.
+IIe s.
+[meyl̮yọ́re] (Zink)
+[mel̮ọ́re] (Joly)
+
+En contact avec la liquide antécédente, [y] communique
+à cette consonne sa palatalité : [l] se palatalise en [l̮], ce
+qui provoque selon Zink le développement d’un yod de
+transition devant la consonne palatalisée ; selon Joly, la
+palatalisation de [l] entraîne la disparition de [y] et ne
+provoque pas de développement d’un yod de transition.
+Vers la même époque, le bouleversement du système
+vocalique, qui remplace les oppositions de quantité par
+des oppositions d’aperture, entraîne la transformation
+de [ō] en [ọ] ; cette voyelle étant tonique et libre, elle
+est aussi longue, ce qui explique la diphtongaison
+qu’elle connaîtra plus tard.
+IVe s.
+[mẹyl̮yọ́re] (Zink)
+[mẹl̮ọ́re] (Joly)
+Tout [e] initial atone a, à cette époque, un timbre fermé.
+VIe s.
+[mẹyl̮yọ́ure] (Zink)
+[mẹl̮ọ́ure] (Joly)
+La voyelle tonique libre, qui est longue, se diphtongue
+spontanément
+(diphtongaison
+française) :
+elle
+s’allonge, se segmente, et le second élément se ferme
+d’un degré : [ọ́] > [ọ́ọ] > [ọ́u].
+VIIe s.
+[mẹl̮ọ́ur]
+Selon l’hypothèse de Zink, une dépalatalisation
+partielle fait s’amuïr les deux [y] d’encadrement.
+Vers la même époque, la voyelle finale autre que [a]
+s’amuït.
+fin XIe s.
+[mẹl̮ẹ́ur]
+Menacée de monophtongaison en [u] (ses deux
+éléments ne différant que d’un degré d’aperture), la
+diphtongue évolue par différenciation au Nord et au
+Centre : le premier élément, de vélaire qu’il était,
+devient palatal et passe à [ẹ́].
+début XIIe s.
+[męl̮œ̣́ur]
+Très
+rapidement,
+la
+diphtongue
+évolue
+par
+assimilation : [ẹ́] se labialise en [œ̣́] au contact du
+second élément [u].
+En outre, au cours du XIIe s., [ẹ] initial atone entravé par
+[l̮] s’ouvre en [ę].
+fin XIIe s.
+[męl̮œ̣́r]
+Trop fermé pour attirer l’accent (phénomène de bascule
+habituel pour les diphtongues à second élément plus
+
+
+ouvert que le premier), le second élément de la
+diphtongue s’efface (monophtongaison).
+XIIIe s.
+[męl̮œ̣́r]
+ou
+[męyœ̣́r]
+À partir du XIIIe s., la consonne [l̮] se relâche
+progressivement en [y] dans la langue populaire, mais
+cette évolution lente ne s’achève qu’après la Révolution
+(dans la suite de cette étude, nous choisissons de
+conserver [l̮] dans les transcriptions jusqu’à la fin du
+XVIIIe s.).
+MF
+[męl̮œ̣́]
+Amuïssement de la consonne finale [r].
+XVIIe s.
+[męl̮œ̨́R]
+Rétablissement de la consonne finale sous l’influence
+des grammairiens (ce rétablissement phonétique ne
+touche pas les infinitifs en -er et les substantifs et
+adjectifs en -er et -ier) ; à la même époque,
+généralisation du changement d’articulation de cette
+consonne, antérieurement apico-alvéolaire, qui devient
+dorso-vélaire.
+En outre, entravée par la consonne finale à nouveau
+articulée, la voyelle tonique [œ̣́] s’ouvre en [œ̨́] (loi de
+position).
+fin XVIIIe s.
+[męyœ̨́R]
+[y] remplace définitivement [l̮] dans la prononciation.
+Dans la graphie, le trigramme ill, après avoir noté [l̮],
+note désormais [y].
+
+
+Au Moyen Âge, la graphie du phonème issu de [ọ́] libre est souvent conservatrice. Après les
+premiers textes qui présentent une graphie phonétique ou (bellezour dans la Séquence de sainte Eulalie,
+datée de la fin du IXe s.), les scribes adoptent souvent la graphie étymologique o : meillor l. 7 (voir aussi
+anoiose l. 4). Mais, à partir du XIIIe siècle, ils utilisent aussi le digramme eu, qui s’est conservé (voir ici
+seigneur l. 1, preu l. 12).

@@ -1,0 +1,145 @@
+id: 2016_externe_phon_a
+pages: 39-43
+flags: garbled_text
+reviewed: no
+
+=== QUESTION ===
+Retracer l’évolution du latin au français moderne de cantare > chanter (v. 1407).
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+2. a) Retracer l’évolution du latin au français moderne de cantare > chanter (v. 1407).
+La question de phonétique posée aux candidats en 2. a) se caractérisait cette année par sa simplicité.
+Pour retracer l’évolution phonétique de cantare > chanter, il fallait savoir décrire trois phénomènes clas-
+siques : la palatalisation de k + a, la diphtongaison française de a et la nasalisation a + n. L’ensemble du
+mot ne fait apparaître que des points d’évolution tout à fait banals.
+Le jury répète que cette question de phonétique ne recèle aucun piège et qu’elle permet tout au contraire
+à des candidats studieux d’obtenir des points, pour peu qu’ils se soient entraînés régulièrement à partir
+de mots types – dont cantare > chanter, fait d’ailleurs partie. En règle générale, la question de phonétique
+ne produit pas des résultats plus faibles que les autres, car elle repose sur des attentes extrêmement pré-
+cises que la plupart des candidats connaissent même s’ils ne réussissent pas tous à y répondre.
+Il s’agit donc de retracer en diachronie, étape après étape, l’évolution phonétique d’un mot pris dans le
+texte traduit. Les confusions classiques consistent à mélanger la transcription phonétique avec la graphie
+ordinaire du mot en latin ou en français (quelle que soit l’époque considérée), et plus rarement à intro-
+duire dans l’étude des commentaires hors sujet empruntés à la morphologie ou même à la lexicologie.
+L’examen des graphies successives du mot peut néanmoins fournir des éléments d’appréciation intéres-
+sants, ou même quelques commentaires à placer entre parenthèses, ou dans une brève conclusion.
+Une bonne étude phonétique commence par une transcription correcte de l’étymon latin, comportant
+l’accent en bonne place, et s’achevant sur la transcription du mot tel qu’il se prononce aujourd’hui – il est
+particulièrement décevant de constater que certains candidats sont incapables de transcrire un mot de
+français contemporain correctement. L’usage des romanistes étant d’utiliser l’alphabet dit de Bourciez,
+nous partons donc de [kantáre], pour arriver à >ãmWҽғ ]. L’utilisation de l’API n’est cependant pas interdite.
+Une fois la transcription faite, il s’agit de décrire, dans l’ordre chronologique, les évolutions touchant la
+prononciation du mot, en fournissant de chaque phénomène une explication minimale.
+On regrette que pour cette question, comme pour les autres d’ailleurs, la qualité intrinsèque de la rédac-
+tion laisse parfois à désirer : ponctuation inexistante, orthographe défaillante, mélange abscons de signes
+linguistiques, de flèches et de mots épars, etc. On attend assurément plus de tenue de la part de futurs
+professeurs de français. Pour le compte rendu de phonétique, il faut simplement organiser la réponse
+de façon à ce que soit clairement présentée l’évolution phonétique étape après étape, sans oublier de
+donner des explications éclairantes pour chaque évolution – il est inutile de faire long en la matière, car
+le candidat risque de manquer de temps par la suite pour boucler d’autres questions, notamment celle
+de vocabulaire.
+L’évolution phonétique s’inscrit dans l’histoire d’une langue, et plus généralement dans l’histoire tout
+court. On rappelle qu’un certain nombre de phénomènes touchant toute la Romania concernent la la-
+tinité tardive, d’autres voient le jour durant le haut Moyen Âge au moment où émergent les différentes
+langues romanes ; à partir du XIe siècle, nous sortons de la reconstitution pour voir apparaître des usages
+écrits des langues romanes, et les outils d’analyse deviennent de plus en plus nombreux au fur et à me-
+sure que nous avançons dans l’histoire de la langue française. Il est toujours étonnant de constater que
+certains candidats avancent des dates sans voir à quoi elles peuvent correspondre dans l’usage réel d’une
+langue (voir à ce sujet, Michel Banniard, Du latin aux langues romanes, Paris, Nathan, 1997).
+Ainsi donc, parmi les phénomènes qui affectent le latin parlé sous l’Empire, l’on doit connaître les deux
+questions classiques que sont les diphtongaisons et les palatalisations.
+
+
+1°)  Toute évolution phonétique se doit de prendre en compte un phénomène qui a touché le latin parlé
+dans tout l’Empire, et qu’on appelle bouleversement (attention à l’orthographe de ce mot, qui ne
+s’écrit pas, contrairement à ce qu’un nombre étonnamment important de copies pourrait laisser croire
+*boulversement) vocalique. Au cours des IIIe-IVe siècles, l’accent latin est devenu un accent d’intensi-
+té. Il s’ensuit une modification du système vocalique qui glisse d’un système d’opposition fondé sur
+la longueur des voyelles à un système d’opposition d’apertures ; il en découle également une forte
+différenciation des voyelles toniques et des voyelles atones, les unes tendant à être plus faiblement
+prononcées, les autres à évoluer rapidement sous la pression de l’accent.
+Pour le mot cantare, le bouleversement en question a des effets limités : le [a] est sous l’accent, c’est une
+terminaison d’infinitif ; il s’allonge mais n’évolue que tardivement, et seulement dans la partie de la Gaule
+qui deviendra plus tard la zone d’Oïl. La diphtongaison française qui se produit au Ve siècle est donc spon-
+tanée (le [a] est tonique et libre) et aboutit à la segmentation en >iĊ@. Cette diphtongue n’est pas attestée
+et a dû se reduire immédiatement : monophtongaison en >Ċࡃғ ]. Cette évolution différencie notablement le
+français au sein des langues néo-latines.
+La voyelle finit par se fermer en ҽࡃғ , et garde une spécificité dans la langue littéraire du XIIe siècle : elle est
+fermée et longue, et n’entre en assonance qu’avec elle-même. Le >ҽғ] qui en résulte n’évolue plus ensuite.
+La loi de position n’en modifie pas l’aperture à l’époque du français classique, du fait que pour les infinitifs
+des verbes du premier groupe la prononciation standard ne restitue pas le [r] final.
+On peut encore noter, comme conséquence tardive des évolutions vocaliques déjà décrites, l’amuïsse-
+ment en français de toutes les voyelles finales autres que [a] ( sauf cas spécifiques). Le [e] final disparais-
+sant au VIIe siècle, l’infinitif français des verbes du premier groupe est donc [Ċࡃғ r], puis [ҽࡃғ r] au XIe, et enfin >ҽғ]
+à partir du XIIIe (effacement des consonnes finales).
+2°)  Dans le cas de cantare, la consonne palato-vélaire [k], en position forte, en début de mot par exemple,
+entre dans un processus de palatalisation au contact de [a]. Le phénomène est tardif (Ve siècle) et ne
+touche qu’une partie de la Romania – une partie même de la Gaule, puisque l’équivalent en occitan
+central est cantar. La consonne se palatalise, puis se dentalise, puis génère une assibilation : k > k’ >
+k࡫ > t࡫  > t௭š.
+Durant le haut Moyen Âge, la langue française naissante voit disparaître ces phonèmes palatalisés (>
+tš), mais le mot débute par une consonne affriquée jusqu’au XIIIe siècle, après quoi la simplification des
+affriquées fait disparaître l’élément dental (> š), et la consonne initiale du mot n’évolue plus ensuite.
+Il convient enfin d’aborder un phénomène qui touche massivement l’ancien français, du XIe au XIVe
+siècle, la nasalisation des voyelles.
+3°)  Au contact d’une consonne nasale, la voyelle qui précède est prononcée par le locuteur de telle façon
+qu’il anticipe sur la qualité de la consonne qui suit ; la voyelle prend alors elle-même une résonance
+nasale.
+La nasalisation qui touche cantare est extrêmement simple à décrire. Nous partons d’une voyelle ou-
+verte en position entravée, et qui se nasalise très tôt (début du XIe siècle) : a + n(t) > ãn. Durant toute
+la période de l’ancien français, la prononciation comprend donc à la fois un [ã] et un [n], sans que la
+graphie en rende compte. Durant la Renaissance, l’on constate une dénasalisation partielle : en syllabe
+fermée, comme ici, la consonne nasale implosive s’affaiblit et disparaît, tandis que la voyelle reste
+nasalisée : [ãn] > [ã]. La voyelle s’allonge alors par un effet compensatoire, mais l’effet reste de courte
+durée en finale absolue de mot. Là encore, la graphie ne rend pas compte de ces évolutions.
+
+L’ensemble des évolutions phonétiques est synthétisé dans le tableau ci-dessous :
+cantare > chanter
+[kantáre]  > [ãmQWҽғr] > [ãmWҽғ ]
+Latin classique
+[kantáre]
+Accent sur le [a]
+IIIe s.
+[kantáre]
+Bouleversement vocalique : le [a] s’allonge
+Ve s.
+[k࡫antáre]
+Palatalisation de [k] : ka > k’a > k࡫a
+—
+>W ȈDQWiUH@
+Dentalisation de la consonne initiale : k࡫a > t࡫a
+—
+[t௭šantáre]
+Assibilation de la consonne initiale : t࡫ > t௭š
+VIe s.
+[t௭ãDQWiĊUH@
+Diphtongaison spontanée de [á] : [á] > >iĊ@
+VIIe s.
+[t௭ãDQWĊࡃғ re]
+Monophtongaison : >iĊ@ > [Ċࡃғ ]
+—
+>WãDQWĊࡃғ re]
+Dépalatalisation de [t௭š] > [tš]
+—
+>WãDQWĊࡃғ r]
+Amuïssement de la voyelle finale
+XIe s.
+>WãmQWĊࡃғ r]
+Nasalisation de [a] au contact de [n]
+—
+>WãmQWҽࡃғ r]
+Fermeture de [Ċࡃ] > [ҽࡃ] Le [ҽࡃ] reste long à date ancienne
+XIIIe s.
+>ãmQWҽғr]
+Simplification de l’affriquée : [tš] > [š]
+—
+>ãmQWҽғ ]
+Effacement de la consonne finale
+XVIe s.
+>ãmWҽғ ]
+Dénasalisation partielle : en syllabe fermée, la consonne nasale im-
+plosive s’efface, la voyelle est momentanément marquée par un al-
+longement.

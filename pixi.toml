@@ -9,3 +9,4 @@ version = "0.1.0"
 
 [dependencies]
 python = ">=3.15.2,<3.16"
+pymupdf = ">=2.1,<3"

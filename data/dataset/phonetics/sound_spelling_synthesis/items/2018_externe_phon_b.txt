@@ -1,0 +1,431 @@
+id: 2018_externe_phon_b
+pages: 42-49
+flags: garbled_text
+reviewed: no
+
+=== QUESTION ===
+Étudier d’un point de vue phonétique et graphique l’évolution jusqu’en français moderne de [k] latin dans : quare > car (v. 326), causam > chose (v. 327), sanctum > saint (v. 333), mercedem > merci (v. 349).
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+Question B : Étudier d’un point de vue phonétique et graphique l’évolution jusqu’en français moderne
+de [k] latin dans : quare > car (v. 326), causam > chose (v. 327), sanctum > saint (v. 333), mercedem
+> merci (v. 349).
+
+
+
+2. Phonétique et graphie :
+a) Expliquer l’évolution depuis le latin jusqu’au français moderne de pugnos > poinz.
+
+L’épreuve traitant de l’évolution phonétique d’un mot du latin jusqu’au français moderne a pour
+finalité essentielle non pas d’évaluer la capacité d’érudition des candidats, mais leur capacité à
+apprendre et à organiser leurs connaissances, à faire la démonstration de leur sens et de leur goût de
+la rigueur et du raisonnement logique.
+Le jury rappelle qu’une préparation sérieuse permet de réussir cette épreuve. Des connaissances
+élémentaires sont en effet attendues dans le traitement de la question, ce qui permet aux candidats
+de gagner aisément des points en signalant les dates clefs ou en exposant certaines constantes dans
+les évolutions phonétiques (comme le bouleversement vocalique, la dépalatalisation, la réduction
+des affriquées, etc.).
+Le point de départ d’une étude de phonétique historique reste la connaissance précise des différents
+phonèmes et de leurs caractéristiques articulatoires (mode et lieu d’articulation) ; savoir caractériser
+un phonème revient souvent à prévoir son évolution au cours du temps. Pour le bon traitement de
+cette question, il importe donc avant tout de maîtriser parfaitement l’ensemble des mots savants
+propres à la discipline : une terminologie fantaisiste (doublée parfois d’une orthographe
+approximative) témoigne trop souvent d’une absence de travail et surtout d’une grande
+désinvolture1 ; une terminologie habilement maîtrisée permet en revanche d’accompagner l’étude
+d’une exposition méthodique des mécanismes phonétiques et d’une explication claire et précise des
+phénomènes envisagés.
+
+Le jury formule ici quelques rappels essentiels de méthodologie2 :
+- la première étape du travail consiste à donner la transcription phonétique du terme latin que l’on
+peut compléter par la transcription de la prononciation actuelle du mot (qui constitue
+l’aboutissement de son évolution). Le candidat doit prendre garde à ne pas confondre la
+transcription phonétique (placée entre crochets droits […]) et la graphie du mot (placée entre
+guillemets ou en italique – souligné dans l’écriture à la main – pour éviter toute confusion) ;
+- la transcription est complétée par l’accentuation de l’étymon justifiée de manière argumentée ;
+- on attend ensuite l’évolution diachronique qui doit être menée étape par étape. Un effort de clarté
+est attendu de la part des candidats dans la présentation de la réponse : de très nombreuses copies
+présentent les phénomènes sous une forme narrative, dans un paragraphe d’un seul bloc, ce qui rend
+le travail très difficile à évaluer. Le jury préconise de synthétiser l’ensemble des évolutions
+phonétiques dans un tableau : le candidat fera apparaître dans une ligne séparée chaque étape de
+l’évolution (en prenant soin de respecter la chronologie relative des phénomènes) et veillera pour
+chaque étape à placer dans des colonnes séparées (1) la datation (ou la périodisation), (2) la
+transcription phonétique, (3) la description précise des phénomènes, accompagnée des explications
+et commentaires requis ;
+- pour le traitement de détail, il ne s’agit pas de fournir des connaissances apprises par cœur et
+restituées sans réflexion préalable, mais de prendre le temps de définir les phénomènes en jeu (la
+palatalisation, ou l’évolution d’une diphtongue de coalescence, par exemple) et de dégager les
+spécificités des évolutions phonétiques ;
+- il est bon de signaler, au cours de l’évolution, l’état qui correspond à la prononciation supposée à
+l’époque du texte ;
+- des commentaires sur la graphie du mot dans le texte médiéval et sur l’orthographe enregistrée en
+français contemporain font partie des attendus de la question et sont valorisés par le jury ; ils
+peuvent être placés au sein de l’étude ou dans un paragraphe conclusif.
+
+1 On donne ici à titre d’exemples une liste non exhaustive de termes d’un usage courant employés trop fréquemment
+dans une orthographe fautive : étymologie, bouleversement, consonne/consonantique, s’amuïr, chuintantes.
+2 Les candidats pourront se reporter en complément aux recommandations formulées dans le corrigé de phonétique de
+la session 2016 (p. 39-40).
+
+
+pugnos > AF poinz > FM poings
+
+On trouve la nasale vélaire en latin ([]) dans des groupes consonantiques (dont il constitue le
+premier élément implosif) devant [k] (sanctum, punctum), [g] (longe) et devant [n] sous la graphie
+g’ (signum [sinum], pugnum [punum]).
+Le mot pugnos est dissyllabique ; il est nécessairement paroxyton.
+Transcription phonétique en latin : [pnōs] ; prononciation actuelle : [pw].
+
+II
+e
+
+[pns]
+Première étape du bouleversement vocalique : les oppositions de quantité
+commencent à faire place aux oppositions de timbre ; les anciennes
+voyelles brèves s’ouvrent, les voyelles longues se ferment : [ō] > [].
+III
+e
+
+[pys]
+L’écart entre les deux points d’articulation tend à se réduire : les phonèmes
+se rapprochent (assimilation réciproque, [] vélaire avançant son point
+d’articulation, [n] dental reculant le sien) pour former une géminée
+articulée au centre, dans la zone médiopalatale [].
+Apparition d’un [y] de transition à l’avant.
+IV
+e
+
+[pys]
+Suite du bouleversement vocalique : [ŭ] > [].
+VII
+e
+
+[pys]
+[pys]
+[pyts]
+
+[pnts]
+Réduction de la consonne géminée.
+Amuïssement de la voyelle finale.
+Développement d’un [t] épenthétique de transition > [ts]. La consonne de
+transition et la sifflante sourde [s] forment l’affriquée [ts].
+En position implosive (devant consonne) : dépalatalisation totale du [],
+vocalisation du [y] et formation d’une diphtongue de coalescence.
+C’est cette étape qui est enregistrée par la graphie du texte : poinz (z
+marquant l’affriquée [ts]).
+X
+e
+
+[pĩnts]
+Nasalisation du second élément de la diphtongue devant consonne nasale
+[n] par anticipation de l’abaissement du voile du palais.
+XI
+e
+
+[pĩnts]
+Nasalisation du premier élément de la diphtongue au contact de la voyelle
+nasale par anticipation de l’abaissement du voile du palais.
+XII
+e
+
+
+
+[p
+nts]
+
+[p
+nts]
+La diphtongue nasale évolue comme la diphtongue orale par assimilations
+réciproques d’aperture :
+- assimilation progressive d’aperture : au contact de [], le second élément
+s’ouvre d’un degré [
+].
+- assimilation régressive d’aperture : au contact de [
+], le premier élément
+de la diphtongue se ferme d’un degré > [].
+Vers
+1200
+
+[pnts]
+
+[pwnts]
+Réduction de la diphtongue = monophtongaison :
+- l’accent bascule sur le second élément de la diphtongue, plus ouvert, qui
+appelle une articulation plus énergique.
+- le premier élément devenu atone se ferme et passe à la semi-consonne
+correspondante [w].
+XIII
+e
+
+[pwns]
+[pwns]
+[pwn(s)]
+Réduction de l’affriquée par amuïssement de la consonne dentale.
+Ouverture d’un degré du [] sous l’influence du [w].
+Amuïssement progressif du [s] final.
+XVII
+
+[pw]
+Dénasalisation partielle : en syllabe fermée, la consonne (implosive)
+s’amuït et la voyelle reste nasalisée.
+
+La graphie poings du FM est étymologique pour distinguer le mot de point < punctum.
+
+
+
+Question B : Étudier d’un point de vue phonétique et graphique l’évolution jusqu’en français
+moderne de [k] latin dans : quare > car (v. 326), causam > chose (v. 327), sanctum > saint (v.
+333), mercedem > merci (v. 349).
+
+
+Pour la question de phonétique (b), il n’est pas attendu des candidats qu’ils parcourent
+l’évolution phonétique de la totalité des mots ; ce type de traitement – que le jury a d’ailleurs
+rarement rencontré dans les copies – est même pénalisant, car il montre une méconnaissance
+des attendus de l’épreuve. Dans cette question, il importe que les candidats fassent état de leur
+maîtrise de certains mécanismes fondamentaux de l’évolution phonétique, et surtout des liens
+que ceux-ci entretiennent avec l’orthographe du français : en effet, pour des futurs professeurs
+de français, la seule manière d’expliquer les apparentes anomalies de l’orthographe est d’en
+connaître l’origine. Ainsi, le jury a particulièrement valorisé l’attention aux faits graphiques.
+Il rappelle par ailleurs que, si les préparateurs n’ont pas toujours le temps de traiter en détail
+tous les phénomènes graphiques, des ouvrages sur l’histoire de l’orthographe existent : les
+candidats sont invités à les consulter3.
+
+Des rapprochements avec des phénomènes phonétiques propres aux variétés du
+français moderne ont également été valorisés : mais ils étaient extrêmement rares dans les
+copies, et leur absence n’a évidemment pas pénalisé les candidats. Il serait intéressant que cet
+aspect soit davantage approfondi dans les années à venir : une attention aux phénomènes
+phonétiques actuels permet en effet, d’une part, de mieux appréhender les évolutions du
+passé ; d’autre part, d’avoir une connaissance sûre du français sans en avoir une vision
+normative.
+
+Le jury recommande aux candidats de ne pas négliger les parties des ouvrages de
+phonétique historique consacrées à la phonétique articulatoire, car seule la connaissance de
+celle-ci permet de bien comprendre les mécanismes d’évolution et d’éviter des contre-sens
+rencontrés dans quelques copies, où l’on a pu lire tout au long de la réponse « vélarisation » à
+la place de « palatalisation », « fricative » à la place d’« affriquée », etc. La précision
+terminologique est également un prérequis essentiel pour des futurs professeurs de français :
+trop nombreuses étaient les copies dans lesquelles les termes phonème, graphème et
+morphème (sic !) pouvaient être utilisés sans distinction ; encore plus souvent graphème et
+lettre, alors que les deux notions ne se superposent pas toujours, loin de là. De la même
+manière, les candidats sont invités à faire attention aux graphies et aux symboles employés :
+les phonèmes sont entre crochets ; pour les transcriptions phonétiques on utilise les symboles
+de l’alphabet Bourciez (ou « des romanistes »), qui sera adopté ici, ou bien ceux de l’alphabet
+phonétique international (API), mais on ne mélange pas les deux ; pour les graphèmes, on
+utilise le souligné (équivalent manuscrit de l’italique), les chevrons ou, moins bien mais
+acceptable, les guillemets. Un traitement soigneux aurait déjà permis d’avoir quelques points,
+même en l’absence de réponses très approfondies (mais celles-ci ne doivent bien entendu pas
+être fantaisistes !).
+
+Pour cette question, un plan est attendu : celui-ci doit nécessairement comporter une
+introduction qui annonce la problématique ; si une conclusion est moins strictement
+nécessaire, elle est néanmoins la bienvenue, mais elle doit être pertinente, un simple résumé
+de deux lignes de ce qui précède est inutile. À la lumière de ce qui vient d’être dit, on
+comprend qu’un traitement de la question par tableaux n’est pas approprié pour cette
+question, pas même à l’intérieur des différentes sous-parties : seuls les phénomènes
+
+3 Ch. Beaulieux, Histoire de l’orthographe française, Paris, Champion, 1927 (un peu vieilli mais toujours utile) ;
+N. Catach, L’orthographe française : traité théorique et pratique, 3e éd., Paris, Nathan, 1996 (nouv. éd. Armand
+Colin, 2016) et Ead., Histoire de l’orthographe française, Paris, Champion, 2001 (éd. posthume) ; Y. Cazal et G.
+Parussa, Introduction à l’histoire de l’orthographe, Paris, Armand Colin, 2015.
+
+principaux et les éléments les plus importants de l’évolution sont à traiter, afin d’éviter les
+hors-sujet. Les copies qui ont fait l’impasse sur un plan étaient rares ; la plupart des candidats
+ont par ailleurs identifié dans la palatalisation, ou dans son absence, le phénomène principal à
+la base de l’évolution du phonème latin [k]. En revanche, le traitement de la question à
+l’intérieur du plan n’a pas toujours été conduit de manière rigoureuse ; parfois il l’a été de
+manière fantaisiste.
+
+On trouvera ci-dessous une proposition de plan et de traitement, qui essaie de faire une
+part importante aux questions graphiques.
+
+
+L’alphabet latin, du moins dans sa forme normalisée, reproduit presque parfaitement le
+système phonologique du latin classique : à quelques exceptions près, à chaque phonème
+correspond un et un seul graphème. Parmi les exceptions, on trouve précisément le phonème
+[k] qui, quand il est suivi de la semi-consonne labio-vélaire [w], est noté q (comme dans
+quare), et non pas c, comme dans les autres positions. Cette apparente anomalie s’explique
+par le fait que le phonème n’est pas ici exactement le même, car la labio-vélaire provoque la
+labiovélarisation de la vélaire occlusive sourde qui la précède, avec formation de ce qui peut
+être considéré comme un phonème complexe noté par un digramme ([kware]). Par ailleurs, le
+graphème c ne note jamais un autre phonème que [k].
+
+Si l’on regarde l’évolution du phonème [k] en français dans les mots proposés à
+l’étude, on remarque qu’il ne s’est conservé tel quel dans aucun d’entre eux, sauf en partie
+dans quare > car, si l’on excepte l’effacement de l’élément labio-vélaire ([kw] > [k]). La
+différence dans l’évolution de ce phonème s’explique notamment par l’environnement et par
+la position de l’occlusive vélaire sourde en latin, ce qui a eu comme résultat un changement
+de ses lieu et mode d’articulation au cours du temps essentiellement suite à des phénomènes
+de palatalisation, qui peuvent se réaliser ou non.
+
+Ainsi, après une définition de ce qu’est un phénomène de palatalisation en phonétique
+articulatoire, notre présentation sera articulée autour du plan suivant :
+
+(1) absence de palatalisation de la consonne vélaire : [k] suivi d’une labio-vélaire en position
+forte (quare > car) ;
+(2) palatalisation de la consonne vélaire [k] :
+(2.a) [k] suivi de la voyelle [ẹ] en position forte (mercedem > merci) ;
+
+(2.b) [k] suivi de la voyelle [a] en position forte (causam > chose) ;
+(2.c) [k] précédé de nasale vélaire et suivi de dentale (sanctum > saint).
+
+
+Certaines conditions sont nécessaires pour que la palatalisation puisse s’effectuer. La
+consonne vélaire doit être attirée de l’arrière du palais (palais mou ou voile du palais), où elle
+est réalisée, vers l’avant (palais dur) par l’action d’un phonème palatal subséquent, comme un
+[y], primaire ou secondaire (sanctum), ou par une voyelle palatale4, avec une intensité
+différente selon le degré d’aperture de celle-ci, qui peut être plus ouverte ([a] dans causam), et
+donc moins palatalisante, ou moins ouverte ([ẹ] dans mercedem), et donc plus palatalisante.
+Les deux mots dans lesquels la palatalisation est la plus évidente, dans notre petit corpus, sont
+chose et merci, dans lesquels le [k] latin est encore représenté par un phonème palatal en FM
+(chose : on parle plus proprement de fricative post-alvéolaire sourde5), ou il l’était en AF,
+comme on le verra ci-dessous (merci). Le déplacement du lieu d’articulation de [k] latin,
+même s’il peut aboutir en FM à une consonne qui s’articule dans la région dentale (comme
+c’est le cas de [s], qui en français est une fricative alvéolaire sourde), s’est fait en direction de
+
+4 Les voyelles palatales sont parfois dites antérieures, précisément parce qu’elles sont réalisées dans la zone
+antérieure du palais.
+5 La zone qui se situe derrière les alvéoles dentaires (post-alvéolaire) est précisément celle du palais dur.
+
+l’avant du palais : c’est bien ce phénomène qu’on appelle palatalisation. Nous commencerons
+donc notre étude, comme annoncé, par le mot dans lequel ce phénomène ne s’est pas réalisé.
+
+(1) ABSENCE DE PALATALISATION DE LA CONSONNE VELAIRE [K]
+
+
+En l’absence de phonèmes palatalisants, comme c’est le cas avec [k] suivi d’une labio-
+vélaire en position forte (c’est-à-dire à l’initiale de mot ou de syllabe), il n’y a pas de
+palatalisation : ainsi,  la vélaire de quare est conservée dans le français car (mais on gardera à
+l’esprit ce qui a été dit ci-dessus à propos du caractère complexe du phonème [kw]6).
+
+Plus précisément, en position forte, [w] s’efface, à une date difficile à préciser.
+Toutefois, il est certain que cet effacement a eu lieu après les palatalisations des IIIe-
+Ve siècles, puisque dans les groupes [kw] et [gw], [k] et [g] ne se sont pas palatalisés devant
+les voyelles palatales (par ex. qui > qui, lingua > langue, etc.). Il se serait même produit
+longtemps après les palatalisations, du moins dans certaines régions périphériques de la
+langue d’oïl, comme semblent le suggérer des graphies de La Chanson de Roland comme
+guarnir, guarir, quar qui indiquent peut-être le maintien de [gw], [kw] jusqu’au XIe siècle.
+Quoi qu’il en soit, il semble certain que ce phonème avait disparu du français à l’époque du
+bas Moyen Âge : des mots comme adéquat, aquarium, équation, où l’on trouve les phonèmes
+[kw] qui se suivent, sont des néologismes entrés en français après l’époque du moyen
+français.
+
+Contrairement à d’autres mots dans lesquels c’est la graphie étymologique qui s’est
+imposée (par ex. quand), à quelques exceptions médiévales près (signalées ci-devant), en
+français on utilise le graphème c- pour noter le phonème [k] dans car.
+
+(2) PALATALISATION DE LA CONSONNE VELAIRE [K]
+
+(2.a) [k] suivi de la voyelle [ẹ] en position forte > AF [ts] > FM [s] (mercedem > merci)
+
+
+Le phonème [k], quand il se trouve en position forte (ici en début de syllabe) et qu’il
+est suivi d’une des voyelles palatales les plus fermées (de la plus à la moins fermée [i], [ẹ] et
+[ę], ici [ẹ]), se palatalise en passant, dans le latin de Gaule dès le IIIe siècle et donc ensuite
+dans la plupart des parlers d’oïl, vers la dentale correspondante qui s’assibile, ce qui donne
+lieu à une affriquée [ts]. C’est le résultat du FM, où l’on trouve aujourd’hui un [s], qui
+suggère que la phase intermédiaire a été un [ts], car [tš] se serait dépalatalisé en [š]. Dans
+certains dialectes d’oïl, d’ailleurs, la palatalisation a dû évoluer vers l’affriquée post-
+alvéolaire [tš], ce qui semble représenter une palatalisation moins poussée (voir ci-dessous) :
+cela est prouvé par des graphies récurrentes surtout chez des copistes originaires de la
+Picardie historique (par ex. merchi), ainsi que par la prononciation du picard moderne dans
+des mots de ce type, où l’on peut entendre un [š].
+
+Quoi qu’il en soit, on remarquera que la production de l’affriquée la plus répandue
+dans cette position en AF, [ts], est un mécanisme de palatalisation fréquent : on l’observe
+aujourd’hui par exemple chez de nombreux locuteurs québécois, chez lesquels elle touche les
+seules dentales, sans atteindre les vélaires (cf. la prononciation de mots comme parti [partsi],
+moitié [mwatsye], etc.).
+
+Les copistes médiévaux notaient le phonème [ts], à l’intérieur et en début du mot, par
+la lettre étymologique c, alors qu’ils le notaient par un -z en fin de mot. La simplification de
+l’affriquée, qui, comme on l’a vu, se résout en une fricative alvéolaire, doit dater du XIIIe
+siècle ; cela est suggéré précisément par les graphies des manuscrits médiévaux : au cours de
+
+6 Évidemment, l’absence de ces précisions n’a pas été sanctionnée par le jury, mais sa présence a été valorisée.
+
+ce siècle, certains copistes ont tendance à remplacer le graphème -z par un -s. À quelques
+exceptions près, c’est ce graphème qui sera retenu pour les noms et les adjectifs en fin de mot,
+le -z étant réservé au verbe. Mais à l’intérieur du mot – et c’est ce qui nous importe ici – la
+graphie étymologique n’a pas été modifiée. Le résultat en est que le français note le résultat de
+cette palatalisation, [s], par le même graphème -c- qui note ailleurs le phonème [k] : c’est un
+des nombreux cas où notre langue utilise le même graphème pour noter deux phonèmes. Le
+phénomène inverse, la notation d’un même phonème par plusieurs graphèmes, est tout aussi
+courant : le même phonème [s] dont il est ici question, par exemple, peut être noté aussi par s-
+(serf), par -ss- (gentillesse) ou encore par -sc- (ascension)7.
+
+(2.b) [k] suivi de la voyelle [a] en position forte > AF [tš] > FM [š] (causam > chose)
+
+
+La voyelle [a] est la plus ouverte des voyelles palatales, et elle est donc moins
+palatalisante. Elle n’a dû exercer son action que vers le Ve siècle, ou en tout cas
+postérieurement aux autres voyelles palatales, comme le suggère l’évolution différente des
+consonnes qui la précédent. La palatalisation a néanmoins dû précéder la monophtongaison de
+la diphtongue [au̯], car la voyelle vélaire qui est le résultat de celle-ci, [ǫ], n’aurait pas pu
+provoquer une palatalisation. L’aboutissement de cette palatalisation dans la plupart des
+dialectes d’oïl est une affriquée post-alvéolaire [tš], que les anciens copistes notaient par le
+digramme ch.
+
+Ce processus de palatalisation peut être rapproché de celui que l’on rencontre
+aujourd’hui dans certaines variétés régionales ou sociales du français, palatalisation qui
+touche essentiellement les dentales suivies de voyelles palatales (nature [natšüR], type [tšip],
+midi [midži], où les dentales sont rendues par [tš] ou [dž]). L’extrême nord de la Gaule, qui
+avait déjà été touché moins nettement par la palatalisation des vélaires devant [ę], [ẹ] et [i],
+n’a pas du tout connu cette palatalisation : en effet, les dialectes normand et picard en sont
+indemnes (voir des toponymes comme Cateau-Cambresis, Caen, et les graphies médiévales
+cose, castel).
+
+Quoi qu’il en soit, comme toutes les affriquées, celle-ci a dû se simplifier au XIIIe
+siècle, et depuis, dans le système graphique du français, le digramme ch note le phonème [š],
+sauf dans des emprunts récents à d’autres langues, où il peut noter l’affriquée (challenge chez
+certains locuteurs, chatter). Dans des mots savants d’origine grecque, le digramme ch- note le
+phonème [k] (chiromancie, chiropracteur, orchestre).
+
+(2.c) [k] précédé de nasale vélaire et suivi de dentale > diphtongue de coalescence (sanctum
+> saint)
+
+
+Dans la suite [ṅkt] il faut distinguer deux phénomènes, les deux relevant, à différents
+niveaux, de la palatalisation, et qui dateraient, les deux, du IIIe siècle :
+- dans un premier temps, il faut postuler une spirantisation de la vélaire ([k] > [χ]) et son
+passage à yod sous l’influence de la dentale subséquente ([χt] > [yt], comme dans factum >
+fait) ;
+- dans un deuxième temps, ce yod a dû palataliser la nasale vélaire précédente et favoriser la
+production d’un yod avant celle-ci, tout en s’affaiblissant derrière elle ([yṉ(y)])8. Cela est
+suggéré par l’absence de diphtongaison spontanée du [a] (qui autrement aurait abouti à [ẹ] dès
+le proto-roman). Le résultat, après vocalisation de la semi-consonne et dépalatalisation de la
+
+7 Seul était attendu un commentaire sur la graphie du mot en question (c qui note ici [s]) : les autres
+développements sont donnés ici dans le but d’être le plus possible utiles aux candidats des années à venir. Il va
+de soi que quand de tels développements étaient présents dans les copies, ils ont été valorisés.
+8 On suit ici l’évolution proposée par G. Zink, Phonétique historique du français, Paris, PUF, 1986, p. 113.
+
+nasale probablement au VIIe siècle, est une diphtongue de coalescence ([ay] > [ai̯]).
+
+La consonne nasale a ensuite dû nasaliser la diphtongue en deux temps (Xe siècle [aĩ]
+> XIe siècle [ãĩ]). Cette dernière, après s’être fermée de deux degrés au XIIe siècle ([ẹ̃ĩ]), a dû
+se monophtonguer au XIIIe siècle ([ẹ̃]), avant de s’ouvrir d’un degré, vraisemblablement dès
+le XIIIe dans la langue populaire, pas avant le XVIe dans la langue savante ([ẽ̜]).
+
+Au-delà de cette reconstruction compliquée – qui reste en partie difficile à prouver, et
+qui, comme toutes les reconstructions de ce type, se fonde sur des faits de chronologie relative
+et sur la comparaison avec des faits phonétiques observés dans d’autres langues9 –, on voit
+que dans ce mot, le phonème [k] a dû disparaître dès le IIIe siècle, et en fin de compte il n’est
+représenté aujourd’hui, en simplifiant, que par un -i- dans la graphie.
+
+
+La polyvalence du graphème c dans car, merci, ainsi que son emploi dans le digramme
+ch (chose), commentés ci-dessus, sont dus à la nécessité de noter des phonèmes inconnus du
+latin, et qui résultent en français de l’évolution phonétique. Les scribes du Moyen Âge, qui
+utilisaient bien entendu l’alphabet latin, ne disposaient pas de suffisamment de lettres pour
+transcrire des sons propres aux langues romanes, parfois uniquement au français. Pour
+transcrire ces sons nouveaux, ils ont donc soit conservé les graphies présentes dans les
+étymons, quitte à créer des ambiguïtés (cf. le graphème c qui marque le son [k] et le son [s]) ;
+soit créé de nouvelles combinaisons de graphèmes (cf. le digramme ch qui marque le son [š],
+mais qui peut marquer d’autres phonèmes dans d’autres langues10).
+
+Ce sont ces raisons, et d’autres encore mais similaires à celles-ci, qui expliquent la
+difficulté et les particularités de l’orthographe du français, qui, parmi les langues romanes, est
+probablement celle qui s’est le plus éloignée du latin.
+

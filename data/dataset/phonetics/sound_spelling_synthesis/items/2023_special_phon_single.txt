@@ -1,0 +1,114 @@
+id: 2023_special_phon_single
+pages: 34-36
+flags: 
+reviewed: no
+
+=== QUESTION ===
+2. Phonétique et graphie (6 points) Étudier des points de vue phonétique et graphique l’origine et l’évolution jusqu’au français moderne de i dans : pié (v. 7, 14, 21) < PEDEM avoir (v. 7, 14, 21) < HABERE plaisir (v. 11) < PLACERE
+
+=== JURY REMARKS ===
+Remarques générales
+La réponse doit être construite autour de la question posée, ici l’origine et l’évolution de i présent dans
+trois formes du texte. Les phénomènes phonétiques exposés doivent toujours être reliés à la présence du
+graphème considéré. Rappelons qu’il ne s’agit pas de donner en détail l’évolution complète des différents
+mots, pris l’un à la suite de l’autre. On n’attend pas du reste toutes les transcriptions intermédiaires, mais a
+minima le point de départ, l’aboutissement et la désignation des mécanismes phonétiques qui expliquent la
+présence de i dans les mots donnés. Il s’agit de mettre en relation phonie et graphie, donc d’éviter un exposé
+qui ne considère que l’origine et l’évolution phonique des i ou, à l’inverse, qui se contente d’une analyse
+purement graphique. Dans un cas comme dans l’autre, la réponse est jugée incomplète.
+
+
+Parmi les prérequis, les candidats doivent maîtriser un alphabet phonétique (API ou alphabet des
+romanistes) et s’appuyer sur des transcriptions correctes ; ils doivent pouvoir reconnaître dans les mots
+donnés les phénomènes phonétiques essentiels qui expliquent le maintien ou l’apparition d’un i (ici l’évolution
+du système vocalique latin, le rôle de l’accent tonique, le mécanisme de la diphtongaison et de la diphtongue
+de coalescence, la palatalisation)7. Enfin, ils doivent pouvoir s’appuyer sur des notions précises de
+graphématique (graphème, digramme, phonogramme, morphogramme, lettre diacritique, etc.) et sur une
+connaissance de l’histoire du système graphique du français8. Trop de copies font l’impasse sur cette question
+et parmi les réponses, une moitié ne correspond pas aux attendus. Cependant avec une bonne méthode et
+des connaissances de base, il est possible de proposer un exposé satisfaisant.
+La réponse doit être organisée de façon explicite, mais rappelons qu’aucun plan n’est prédéfini. Le
+jury est sensible aux efforts de regroupement et de comparaison des phénomènes décrits. Le plan proposé
+dans le corrigé est historique, mais d’autres plans pouvaient être envisagés, notamment selon la nature de i
+dans l’aboutissement en FM : phonogramme (notations de [i] ou [y]) ou élément de digramme (ai, oi).
+
+=== GOLD ANSWER ===
+Proposition de corrigé
+Le graphème i traduit le phonème [i] dans plaisir et le phonème [y] dans pié ; dans les mots avoir et
+plaisir, oi et ai, sont des digrammes, prononcés respectivement [wę] (FM [wa]) et [ę] à l’époque du texte.
+L’accent aigu dans pié est le fait de l’éditeur moderne du texte, car les accents apparaissent avec les imprimés
+au XVIe siècle : il permet de distinguer pié de pie [pie̥] > [pi]. Nous nous intéresserons à l’apparition de i et à
+l’évolution ultérieure des graphies et des prononciations. On peut noter que, dans tous les cas, le graphème
+ne correspond pas à un [i] latin, puisqu’aucun des étymons des quatre mots étudiés ne présente ce phonème.
+L’apparition d’un [i] et de sa notation à l’écrit par la lettre i est liée au mécanisme de la diphtongaison ou à
+celui de la coalescence, dans les deux cas, il y a eu production d’une diphtongue dont un des segments – à
+l’origine ou ultérieurement – est un [i].
+
+ 1.      L’apparition d’un [i] noté i
+
+1.1  À la suite d’un mécanisme de segmentation (diphtongaison) d’une voyelle tonique libre
+–        diphtongaison de /ĕ/ latin fin IIIe siècle en [íę], qui se ferme au VIIe siècle en [íẹ] : cas de pié [pĕ́de]
+> VIIe siècle [píẹθ] > [píẹ] disparition de la consonne finale entre le IXe et le XIe siècle.
+–        diphtongaison française de [ē] latin au VIe siècle en [ẹ́i].
+Deux cas :
+a)  général : [ẹ́i] > [ọ́i] évolution de la diphtongue par différenciation du premier segment qui change de
+série vocalique, cas de avoir [abḗre] > [avọ́ir] (VIIe siècle)
+
+b) particulier [ẹ́i] précédé de palatale > [íẹi] (nouvelle segmentation à l’avant, liée à la présence de la
+palatale = diphtongaison conditionnée) et simplification de la triphtongue en [i] qui subsiste jusqu’en
+FM ; cas de [plakḗre] > plaisir : seul cas dans les mots proposés où le graphème i correspond au
+phonème [i] en FM.
+
+1.2 À la suite d’une palatalisation incomplète et d’une diphtongue de coalescence
+Dans [plakḗre], [k] intervocalique précédé de [a] et suivi de [e] se palatalise incomplètement au IIIe siècle en
+[k’], puis avance dans la zone des dentales en [t’], puis s’assibile en [ts’] avec dégagement à l’avant d’un i
+diphtongal qui forme avec la voyelle précédente une diphtongue de coalescence [ai̯] : [plai̯ts’ẹ́re] > [plai̯dz’ẹ́re]
+par sonorisation à l’intervocalique fin IVe siècle > [plai̯dz’íẹire] VIe siècle > [plai̯dzir] VIIe siècle
+
+
+7 Voir G. Joly, Précis de phonétique historique du français, Armand Colin, 1995 ; N. Laborderie, Précis de phonétique historique, Paris,
+Nathan-Université, coll. 128, n° 59, 1994 ; G. Zink, Phonétique historique du français, Paris, P.U.F., 1986..
+8 Voir Y. Cazal, G. Parussa, Introduction à l’histoire de l’orthographe, Paris, A. Colin, 2015 (2e éd. 2022) et les travaux de
+N. Catach, notamment L’orthographe française, A. Colin, 2012 [Nathan, 1995]. On pourra lire également avec profit la
+synthèse récente dans la Grande Grammaire Historique du Français, éd. C. Marchello-Nizia, B. Combettes, S. Prévost et
+T. Scheer, De Gruyter Mouton, 2020, chapitre 27. Graphématique et graphétique en diachronie, p. 550-591 (Y. Cazal et
+G. Parussa).
+
+
+
+Les mots donnés présentent un seul [i] entre consonnes, noté i, aboutissement d’un [ḗ] précédé de palatale ;
+dans les trois autres cas, [i] est un élément des diphtongues [ai], [ie] et [oi], apparues à différentes périodes
+avant la période littéraire.
+2.      L’évolution des anciennes diphtongues ie, oi et ai
+Pour le [i] tonique de plaisir, il n’y a plus d’évolution phonique ou graphique. En revanche, pour les trois
+diphtongues, on peut noter des évolutions pendant l’AF et au-delà.
+
+2.1  ai
+[ai] connait une monophtongaison précoce en [ę], mais l’AF hésite entre les graphies ai et e, par exemple
+plesir, reson, meson. La graphie plus étymologique en ai l’emportera, c’est celle que fixe l’orthographe pour
+ces mots : plaisir, raison, maison.
+
+2.2  ie et oi
+Dans les deux autres cas, la diphtongue évolue jusqu’à la constitution d’un groupe semi-consonne + voyelle :
+–
+Évolution de [ọ́i > [úẹ] (assimilation) > [wę́] (bascule de l’accent et ouverture) > [wa] mais maintien de
+la graphie oi jusqu’en français moderne, sauf en cas de monophtongaison : [wę́] > [ę́] pour les
+désinences d’imparfaits et de conditionnels, oi remplacé par ai (1835).
+
+–
+Évolution de [íẹ] en [yẹ́] par bascule de l’accent (vers 1200) et passage du premier segment devenu
+atone à la semi-consonne correspondante [y]. La graphie ie s’est maintenue, mais elle correspond
+désormais non plus à une diphtongue, mais à un groupe de deux phonogrammes, i qui note la semi-
+consonne [y] et e, qui note la voyelle [ẹ]. La loi de position s’applique à partir du XVIe s. : le timbre reste
+fermé en position finale, il s’ouvre devant une consonne articulée comme dans pierre [pyę́R]. On peut
+noter que le mot pied ne présente pas d’accent en FM, l’environnement suffisant à indiquer une
+prononciation fermée. Un d muet, étymologique, a été ajouté dès le MF.
+
+Conclusion : L’étude de la lettre i dans des mots de MF illustre bien la distance qui s’établit dès les premiers
+textes entre la graphie et la phonie, car la graphie fixe un état de langue alors que la prononciation continue
+d’évoluer, notamment dans le cas des diphtongues issues d’une segmentation ou d’une coalescence. Le
+graphème i note en français le phonème [i], en toutes positions. Il peut également noter la semi-consonne [y]
+quand il est suivi de voyelle, pied. Le français se caractérise également par des regroupements de lettres, les
+digrammes, correspondant soit à un seul phonème comme ai, soit à un groupe semi-consonne et voyelle
+comme oi. Dans ce dernier cas, il est impossible de détacher les deux éléments, il n’y a plus de rapport avec
+un [o] ou un [i]9.

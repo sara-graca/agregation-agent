@@ -1,0 +1,150 @@
+id: 2022_special_phon_single
+pages: 40-42
+flags: 
+reviewed: no
+
+=== QUESTION ===
+2. Phonétique et graphie (6 points) Étudier des points de vue phonétique et graphique l’origine et l’évolution jusqu’au français moderne de o dans les mots français : monte (l. 4) <*MONTAT molt (l. 4) < MULTUM jorz (l. 5) < DIURNOS voit (l. 6) < VIDET
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+
+
+La question ne présentait pas de difficulté particulière pour des candidats maîtrisant les bases de
+phonétique historique : les règles d’accentuation, le bouleversement du système vocalique latin et
+l’évolution des voyelles atones et toniques. Les principaux phénomènes complexes à convoquer étaient
+l’évolution de la diphtongue issue de la segmentation du produit de /ĭ/ et /ē/ latins, celle de la diphtongue
+de coalescence résultant de la vocalisation d’un /l/ antéconsonantique et celle d’une voyelle suivie d’une
+consonne nasale. Il fallait bien évidemment se concentrer sur la lettre o et prendre en compte son origine
+et son environnement dans les graphies du texte pour retracer les principales étapes de l’évolution
+graphique en lien avec la prononciation. Le plus souvent les candidats qui ont traité la question sont
+restés au stade d’une analyse mot par mot sans regrouper leurs remarques ou bien ont analysé les graphies
+sans s’appuyer sur l’évolution phonétique. Le traitement de la question implique nécessairement de
+mettre en lien graphie et prononciation aux différentes étapes de l’évolution.
+
+
+En ancien français, o présente une certaine ambivalence qui s’explique du point de vue historique.
+En effet, il s’agit d’une lettre de l’alphabet latin qui peut rendre le son /o/ ouvert ou fermé, mais également
+d’autres sons liés à l’évolution phonétique, comme le /ǫ̃/ en association à une consonne nasale, monte,
+ou le son /u/ plus fermé, jorz. Les quatre mots donnés à étudier montrent la variété d’origine de la graphie
+
+
+o, qui peut remonter à /ŏ/ ou /ō/ latin, comme à une autre voyelle /ŭ/ ou encore plus étonnamment à un
+/ĭ/.
+
+Si ces différents mots présentent tous un o en AF, dès cette époque et au-delà, des différences
+apparaissent sur le plan graphique et/ou phonique avec la constitution de trois digrammes d’origine et de
+fonctionnement différents : on, ou et oi. Aucun des quatre mots considérés ne maintiendra du reste le
+graphème o isolé rendant le phonème /o/, mais ils ont conservé en français moderne des digrammes qui
+commencent par la lettre o et qui correspondent à des prononciations particulières : on /ǫ̃/, ou /u/ et oi
+/wa/.
+
+I. Origine ou apparition de la voyelle /o/ notée dans la graphie médiévale
+
+
+A. Le mot latin comportait déjà un /o/ entravé dont la quantité n’est pas connue : */móntat/.
+
+
+B. /ō/ et /ŭ/ latins ont eu un même aboutissement en /ọ/ dans les premiers siècles avec le
+bouleversement du système vocalique. Deux mots comportaient un /ŭ/ en latin :
+mŭ́ltŭm > mọ́ltŭ (2e s.) > mọ́ltọ (5e s.)
+
+dĭŭ́rnos > džọ́rnts (7e s.)
+
+
+C. /oi/ dans voit < /wı̆́det/ résulte de l’évolution de la diphtongue issue de la diphtongaison
+française d’un /ẹ/ tonique libre, provenant du /ĭ/ latin : /ẹ/ tonique libre se segmente en /ẹ́i/ au VIe siècle,
+qui se différencie en /ói/ au XIe siècle.
+
+
+II. Évolution selon l’environnement à l’époque pré-littéraire et littéraire
+
+
+A. Nasalisation de /o/ tonique entravé suivi de nasale (XIIe s.) : monte /mǫ̃nte̥/
+
+
+Dans les manuscrits, la voyelle nasalisée était le plus souvent notée par un tilde au-dessus de la
+voyelle, abréviation que l’on retrouvera utilisée aux premiers temps de l’imprimerie. L’allègement de la
+nasalité ne s’est pas traduit par un changement graphique, mais par une utilisation ambivalente de la
+même lettre n ou m : soit la lettre conserve sa valeur de transcription du phonème consonantique nasal,
+souvent redoublé mais pas toujours : couronne, mais lame1, soit il est associé à la lettre qui précède pour
+constituer un digramme renvoyant à une voyelle nasalisée, an/am, en/em /ã/, on/om /ǫ̃/, comme dans les
+mots banc, mander, temps, voire un trigramme ein/ain /ę̃/, comme dans bain ou plein.
+
+
+B. Évolution de /ọ/ suivi de /l/ antéconsonantique
+
+
+/l/ antéconsonantique se vocalise progressivement en /u̯/ qui constitue avec le /ọ/ précédent une
+diphtongue de coalescence (XIe s.) : /mọłt/ > /mọu̯t/. Puis cette diphtongue se monophtongue rapidement,
+dès le XIIe siècle, en /u/ : /mọu̯t/ > /mut/.
+
+La graphie du texte, molt, ne note pas la vocalisation, c’est une graphie conservatrice. En moyen
+français se développeront des graphies concurrentes molt/mout, voire moult où l’ancienne liquide est
+notée deux fois.
+
+
+C. Fermeture de /ọ/ tonique entravé (XIIe s.)
+
+
+jorz /džurts/, puis /žur(s)/ (XIIIe s.)
+
+La graphie du texte est une graphie conservatrice. Elle est concurrencée en moyen français par la
+graphie jours qui l’emportera : après la monophtongaison de la diphtongue /ou̯/ en /u/ (voir II.B), le
+digramme ou est devenu disponible pour transcrire la voyelle /u/, ce que ne pouvait plus faire le graphème
+u, correspondant en français au phonème /ü/, après l’antériorisation de /u/ en /ü/ au VIIIe siècle.
+
+1 Alors que l’étymon présentait dans un cas une nasale simple, corṓna, et dans l’autre, une double nasale, après
+disparition de la pénultième atone, lámĭna > *lámna, puis *lánma, *lámma > lame, à l’instar de fémĭna > *fémna > *fénma
+> * fémma > feme (AF) mais femme (FM).
+
+
+
+
+D. Évolution de la diphtongue /oi/ dans voit
+
+
+La diphtongue /ói̯/ évolue vers /úẹ/ au XIIe siècle, ce qui est sans effet sur la graphie usuelle qui
+demeure oi, mais on voit tout de même apparaître en moyen français des graphies oe, oue, voire oua, qui
+tentent de transcrire l’évolution du produit de la diphtongue vers /wę/ ou /wa/. Il y a eu aussi
+simplification en /ę/ dans des mots isolés, roide/raide, ou plus généralement dans les terminaisons
+verbales d’imparfait et de conditionnel. Dans ce cas, le digramme oi est apparu moins approprié et il sera
+définitivement remplacé par ai au XIXe siècle.
+
+III. O demeure comme élément de digramme en français moderne
+
+
+A. ON /ǫ̃/
+
+
+Le mot monte se caractérise par une double articulation nasale jusqu’à la fin du XVIe siècle,
+puisqu’on prononce la voyelle nasalisée et la consonne nasale : /mǫ̃ntə/. Cette dernière, se trouvant en
+position implosive, finit par s’amuïr. Ne subsiste alors que la voyelle nasalisée écrite on : /mǫ̃t/. Le
+digramme on sert à marquer le son nasal /ǫ̃/ en position finale ou devant une consonne : long, bonté.
+
+
+B. OU /u/
+
+
+Deux cas ici, celui de la graphie correspondant au phonème issu de la diphtongue de coalescence
+/ou̯/ qui se monophtongue en /u/, dans moult, qui a survécu comme archaïsme sous la forme du moyen
+français, et celui du digramme ou, adopté pour transcrire le même son /u/, résultant de la fermeture d’un
+/ọ/ dans le mot jours.
+
+
+C. OI /wę/ puis /wa/
+
+C’est le digramme qui est resté stable depuis l’AF, mais dont la prononciation a le plus évolué
+avec l’assimilation dans la diphtongue en /úẹ/, puis après 1200, bascule de l’accent et affaiblissement du
+premier élément en semi-consonne /w/, qui ouvre progressivement le second segment devenu tonique : /
+wę / (MF), puis /wa/ (FM) toujours écrit oi.
+
+
+Les quatre mots proposés à l’étude illustrent bien la distance qui existe désormais entre l’oral et
+l’écrit et l’importance des digrammes. Une même lettre, o, peut correspondre à un son, /ọ/ ou /ǫ/, selon
+le voisinage, ou entrer dans la formation de digrammes aussi éloignés dans leur prononciation que on /ǫ̃/,
+ou /u/ et oi /wa/.
+
+

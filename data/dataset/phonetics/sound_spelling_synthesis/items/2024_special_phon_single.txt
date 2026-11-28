@@ -1,0 +1,68 @@
+id: 2024_special_phon_single
+pages: 34-35
+flags: 
+reviewed: no
+
+=== QUESTION ===
+2. Phonétique et graphie (6 points) Étudier d’un point de vue phonétique et graphique l’évolution jusqu’en français moderne de [t] et [d] dans : TANTUM > tant (v. 120) AD SATIS > assez (v. 121) LARIDUM > lart (v. 125) HABEBAT > avoit (v. 126)
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+
+2.1 Évolution phonique
+La consonne dentale peut être présente en position finale dès l’époque latine comme dans
+habebat ou devenir finale à la suite de l’évolution du mot : c’est le cas de laridum où la dentale
+sonore, originellement intervocalique, devient d’abord explosive à la suite de la disparition de la
+pénultième atone [ĭ], [lardo] (Ve s.) puis finale, après l’amuïssement de la voyelle finale au VIIe
+siècle et s’assourdit dans cette position, [lart]. Dans tantum, la dentale explosive sourde, à
+l’intérieur du mot, devient finale après la disparition de la voyelle finale, sans modification
+articulatoire.
+
+Les consonnes finales disparaissent toutes et les dentales ne font pas exception à cette règle.
+Cependant la disparition est plus précoce lorsque la dentale est précédée de voyelle :
+
+– Derrière voyelle : habebat > avoit > avait
+Il y a affaiblissement de l’occlusive en constrictive [θ] et disparition entre le IXe et le XIe siècle,
+c’est-à-dire avant les premiers textes : [aveieθ] (VIIe s.) > [avoi] (XIIe s.) > [avwę] / [avę] (XIIIe s.)
+
+– Derrière consonne : la consonne appuyée se maintient sans changement jusqu’au XIIIe siècle, où
+elle disparait de la prononciation.
+tantum > tant
+[tãn(t)] > [tã(n)] > FM [tã]
+laridum > lart
+[lar(t)] > [lar] > FM [laR]
+
+
+2.2 Disparition ou maintien dans la graphie
+
+La dentale finale n’est pas maintenue dans la graphie quand elle disparaît de façon précoce, par
+exemple f́i ́dem > [feiθ] > [foi] > [fwa] écrit foi. Mais dans le cas de avoit, on observe un maintien du
+t final certainement pour des raisons morphologiques, t étant une marque de P3.
+
+
+Lorsque la dentale finale disparaît au XIIIe s., elle se maintient dans la graphie et pourra être
+prononcée en cas de liaison (fin XVIe s. début XVIIe s.) :
+tant et si bien  [tãtẹsibyę̃]
+
+On observe un retour à la graphie étymologique dans le cas de lard, puisque le t final muet est
+remplacé par un d et c’est un [d] qui est prononcé dans le verbe dérivé (phénomène similaire pour
+grant médiéval remplacé par grand).
+
+3. La dentale disparaît à l’oral et à l’écrit
+3.1 Assimilation totale
+La dentale implosive s’assimile totalement dans ad satis > assez comme semble le montrer le
+redoublement de s, mais on pouvait également trouver des graphies asez en AF. La graphie ss marque
+le phonème sourd [s] par opposition à s qui est prononcé entre voyelle [z].
+3.2. Formation d’une affriquée
+La dentale devenue implosive devant [s] final se combine avec lui pour former une affriquée [ts]
+qui se simplifie en perdant son élément dental au XIIIe siècle : [adsatis] > [a(s)sęts] VIIe s. > [asẹts] XIe
+s.  > [asẹ(s)] XIIIe s. > [asẹ] FM
+Sur le plan graphique, même si la disparition des affriquées a fait naître des graphies avec -s final
+(assés), la graphie avec -z s’est maintenue dans cet adverbe (contrairement aux noms et adjectifs en
+-z final, qui se sont alignés sur le pluriel en -s, comme citez ou granz). En FM, elle permet de lire -ez
+[ẹ] comme à la P5 des verbes.
+
+
+

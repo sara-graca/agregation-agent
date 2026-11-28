@@ -1,0 +1,210 @@
+id: 2025_externe_phon_a
+pages: 33-39
+flags: garbled_text
+reviewed: no
+
+=== QUESTION ===
+Retracer l’évolution, du latin au français moderne, de INGENIUM > engien (l. 6).
+
+=== JURY REMARKS ===
+a.
+Remarques générales
+Le mot proposé à l’étude cette année était à la fois difficile et classique. Difficile, parce qu’il
+impliquait d’étudier dans un seul mot deux palatalisations, deux nasalisations et une diphtongaison
+conditionnée. Classique, dans la mesure où il est intégralement traité dans certains manuels de
+phonétique. La question de phonétique suppose de fait une bonne préparation en amont, ainsi qu’un
+entraînement régulier1.
+
+1 Les candidats tireront grand profit de la fréquentation des ouvrages suivants : G. Joly, Précis de phonétique historique du français, Paris, Armand
+Colin, 1995 ; G. Joly, Fiches de phonétique, Paris, Armand Colin, 1999 ; N. Laborderie, Précis de phonétique historique, Paris, Nathan-Université,
+1994, coll. 128, n° 59 ; G. Zink, Phonétique historique du français, Paris, P.U.F., 1986.
+
+
+Certaines évolutions phonétiques trouvées dans les copies, quasiment parfaites, laissent
+apparaître une excellente maîtrise de l’exercice, tant du point de vue de la méthode que de la
+connaissance des principaux mécanismes de la phonétique historique. Rappelons quelques principes
+simples :
+– toute évolution phonétique suppose de bien placer l’accent sur l’étymon latin. L’accent
+étant déterminant dans l’évolution phonétique, toute accentuation fausse entraîne une évolution
+fausse ;
+– l’important est de respecter une chronologie relative. Peu importe que le candidat place la
+chute d’une voyelle finale au VIIe ou au VIIIe siècle. En revanche, il faut bien qu’il y ait palatalisation de
+la nasale [n] (au IIe siècle) pour que se déclenche la diphtongaison conditionnée (au IVe siècle) ;
+– le jury valorise les copies faisant preuve d’une bonne compréhension des phénomènes
+rencontrés. La qualité et la clarté des explications sont déterminantes, une présentation sous forme
+de colonnes (comme ci-après) permet de mettre en évidence les différents éléments attendus de la
+réponse de façon logique. La transcription phonétique seule d’une étape donnée n’est pas
+suffisante ; l’identification du phénomène est indispensable, et l’explication dudit phénomène fait
+toute la différence entre une copie convenable et une copie excellente : qu’entend-on par
+« palatalisation » ? par « nasalisation » ? Certaines copies emploient manifestement ces mots au
+hasard. Il revient au candidat de montrer qu’il sait de quoi il parle.
+Enfin, le jury n’attend pas des candidats qu’ils soient de parfaits petits phonéticiens : certains
+candidats ont fort habilement compensé une lacune ou une erreur (souvent l’omission de la
+palatalisation de [n], ou la confusion entre diphtongaison conditionnée et diphtongaison spontanée
+de e ouvert) par une très bonne description des deux nasalisations ou de la palatalisation de [g] + [e].
+Des remarques judicieuses en conclusion sur la correspondance graphie/phonie – soit à la date du
+texte, soit en français moderne – peuvent également rattraper une erreur ponctuelle.
+
+=== GOLD ANSWER ===
+Corrigé
+Ingenium [ĭngĕ́nĭŭm] > engin [ãžę ́ ]
+ Accent : la pénultième [i] étant en hiatus, elle est brève, et l’accent remonte à l’antépénultième
+[e].
+ Les quantités étymologiques peuvent être déduites de la suite de l’évolution vers le français
+moderne :
+– ainsi, [i] initial est une voyelle brève, puisque la graphie du français moderne montre qu’elle a
+changé de timbre au moment du bouleversement du système vocalique (à la différence de [ī]
+qui conserve son timbre) ;
+– le déclenchement de la diphtongaison conditionnée indique que la voyelle tonique est un e
+bref [ĕ] devenu [ę] (à la différence d’un [ẹ] qui n’aurait pas subi de segmentation).
+– enfin, tout [u] final est bref.
+
+
+[ĭngĕ́nĭŭm]
+
+I²  avt
+[ĭngĕ́nyŭ(m)]
+
+– Amuïssement de la consonne finale [m].
+– Consonification de la voyelle [ĭ] en hiatus : elle se ferme en semi-
+consonne [y].
+IIe s.
+[ĭngę́nyŭ]
+
+
+
+
+[ĭngę́n̮ŭ]
+
+
+
+– Bouleversement vocalique : l’opposition des voyelles selon leur
+quantité (voyelle longue vs voyelle brève) n’est plus pertinente. Elle est
+remplacée par une opposition d’aperture (voyelle ouverte vs voyelle
+fermée) : [ĕ] > [ę].
+– Palatalisation de [n] au contact de [y] : recul du point d’articulation
+(de la zone alvéo-dentale à la zone médio-palatale) et renforcement
+articulatoire.
+Ce [n̮] fortement articulé, fait entrave : la voyelle tonique ne peut donc
+subir de diphtongaison spontanée au IIIe siècle.
+IIIe s.
+[ẹngę́n̮ŭ]
+– Suite du bouleversement vocalique : [ĭ] > [ẹ]
+
+
+
+[ẹng̮ę́n̮ŭ]
+
+[ẹnd̮ę́n̮ŭ]
+
+[ẹn̮d̮ž̮ę́n̮ŭ]
+– Palatalisation de [g] suivi de la voyelle palatale [ẹ] :
+
+en position appuyée, la consonne vélaire avance son point
+d’articulation jusque dans la zone médio-palatale : [g̮]
+
+puis se dentalise : [d̮]
+
+et s’assibile, c’est-à-dire que se développe lors de la détente, à
+l’avant de la dentale palatalisée un son chuintant, la constrictive
+postalvéolaire sonore [d̮ž̮].
+IV²
+[ẹnd̮ž̮ę́n̮ọ]
+
+[ẹnd̮ž̮ę́ęn̮ọ]
+
+[ẹnd̮ž̮ę́ęn̮ọ]
+
+[ẹnd̮ž̮íęn̮ọ]
+– Dernière étape du bouleversement vocalique : [ŭ] > [ọ].
+– Début de la diphtongaison conditionnée : [ę́] se diphtongue au
+contact d’une consonne palatalisée subséquente.
+
+au contact de [n̮], la voyelle tonique s’allonge et se segmente :
+[ę́] > [ę́ę] ;
+
+puis le premier segment se différencie par fermeture de deux
+degrés successifs, d’abord en [ẹ́], puis en [í].
+VIIe s.
+[ẹnǆíęn̮ọ]
+[ẹnǆíẹn̮ọ]
+
+[ẹnǆíẹn̮(ọ)]
+[ẹnǆíẹi̯n̮]
+
+
+
+
+
+
+[ẹnǆín̮]
+
+
+– Dépalatalisation de l’affriquée : [͜d̮ž̮] > [ǆ].
+– Rapprochement des apertures : le second segment de la diphtongue
+se ferme d’un degré : [íę] > [íẹ].
+– Chute de la voyelle finale atone.
+–
+Désormais
+implosif
+(ce
+qui
+exige
+un
+effort
+articulatoire
+supplémentaire), [n̮] développe à l’avant un [i̯] de transition, ce qui
+facilite la prononciation. Ce [i̯] forme avec la diphtongue une
+triphtongue par coalescence [íẹi̯].
+– Réduction de la triphtongue par coalescence, formée de trois
+voyelles palatales d’aperture fermée, en deux temps :
+
+assimilation de l’élément médian :  [íẹi̯] > [íii̯];
+
+monophtongaison : [íii̯] > [í].
+La forme du texte, engien, est une forme dialectale. Selon P. Fouché,
+elle s’explique par le fait que [n̮], devenu final, « s’est simplement
+dépalatalisé : il n’y a pas eu formation d’une triphtongue iey ni par
+conséquent de i »2.
+XIe s.
+[ẹ nǆín̮]
+
+– Nasalisation de la voyelle [ẹ], sous l’influence de la consonne nasale
+qui suit.
+XI²-XII
+[ę nǆín̮]
+[ãnǆín̮]
+
+– Influence ouvrante de la consonne nasale : en syllabe fermée, la
+voyelle [ẹ ] s’ouvre de deux degrés : [ẹ ] > [ę ] > [ã].
+XIIe s.
+[ãnǆín]
+– Dépalatalisation de [n̮] en position implosive.
+XIIIe s.
+[ãnžín]
+
+– Réduction des affriquées, par perte du segment occlusif dental.
+XIVe s.
+[ãnži ́n]
+
+– Nasalisation de [i] en syllabe fermée, sous l’influence de la consonne
+nasale. Cette nasalisation, tardive, a lieu après la date de composition
+du Bestiaire.
+XIVe s.
+[ãnžẹ ́ n]
+[ãnžę ́ n]
+
+– À nouveau, influence ouvrante de la consonne nasale : en syllabe
+fermée, la voyelle i s’ouvre d’un degré, puis d’un deuxième : [i ́] > [ẹ ́ ] >
+[ę ́ ].
+XVI²- XVII1
+[ãžę ́ ]
+
+– Dénasalisation partielle : en syllabe fermée, la voyelle garde son
+timbre nasal et la consonne nasale en position implosive s’amuït.
+
+Remarques sur la graphie : en français moderne, les digrammes en et in transcrivent
+respectivement les voyelles nasalisées [ã] et [ę ].
+
+
+2 P. Fouché, Phonétique historique du français, Paris, Klincksieck, 1961, t. III, p. 919.

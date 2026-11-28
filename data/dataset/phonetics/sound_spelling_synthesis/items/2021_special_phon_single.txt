@@ -1,0 +1,73 @@
+id: 2021_special_phon_single
+pages: 25-26
+flags: 
+reviewed: no
+
+=== QUESTION ===
+2. Phonétique et graphie (6 points) Étudier des points de vue phonétique et graphique l’origine et l’évolution jusqu’au français moderne de s dans : - plus (v. 777) < PLUS, - sens (v. 785) < SENTIO, - tost (v. 789) < TOSTUM.
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+
+La question de phonétique et graphie ne posait pas de grosses difficultés, à l’exception du cas du -s final
+de sens, pour lequel le jury a adapté sa notation. Comme les années précédentes, le jury a constaté que la
+méthode à suivre pour traiter cette question n’était toujours pas bien connue d’un bon nombre de candidats. Les
+copies qui ne présentent pas de plan ou passent en revue les mots proposés à l’étude, qui omettent d’analyser
+les graphies, qui retracent l’évolution phonétique complète de tel ou tel terme sont encore trop nombreuses.
+Pour traiter correctement la question de phonétique et graphie, le candidat doit élaborer un plan qui permette à
+la fois de synthétiser les phénomènes en diachronie et de passer aisément de l’analyse de l’évolution
+phonétique à celle de la graphie. Le type d’exercice demandé dans cette question n’a rien d’insurmontable à
+condition que le candidat se soit entraîné avec régularité et ait acquis le vocabulaire technique propre à cette
+épreuve.
+
+Le graphème s, qui traduit le son [s] en latin, a connu une évolution phonétique différente selon la place
+qu’il occupe dans le mot ou dans la syllabe. A l’époque de François Villon, il peut aussi bien traduire les sons [s]
+et [z] qu’être maintenu dans la graphie sans être prononcé. Les mots proposés à l’étude vont permettre de
+retracer la variété de ces évolutions. Ils comportent quatre occurrences de s : à l’initiale pour sens, en position
+finale pour sens et plus, et en situation implosive pour tost.
+I. La consonne s en position initiale (sens)
+
+Dans l’occurrence sens, le s initial a une valeur phonique et note le son [s]. Il n’a pas évolué du latin
+jusqu’au FM.
+II. La consonne s en position finale (plus, sens)
+1. Du latin au moyen français
+- Dans la langue populaire, le s final de plus s’efface à partir du XIIIe s., ce qui entraîne un allongement de la
+voyelle tonique qui précède, perceptible jusqu’au XVIIIe s.
+
+Au v. 777, on peut donc considérer que le s de plus n’est pas prononcé et est maintenu dans la graphie
+comme morphogramme, indiquant la classe grammaticale de l’adverbe. Il est prononcé à la pause dans la
+prononciation de la langue savante.
+- La forme sentio aboutit phonétiquement à une forme senz. Le groupe [t+y] en position forte se palatalise au IIe
+s. et s’assibile en sifflante [tsy]. Au VIIe s., le groupe se dépalatalise et [ts] perd son élément dental au XIIIe s.
+
+
+Mais cette forme senz n’est quasiment pas attestée et l’on trouve à sa place une forme sent, sans doute
+analogique des P1 des verbes du 3ème groupe ayant une P1 identique à la P3.
+
+C’est donc à la forme sent qu’il faut se référer pour analyser l’occurrence de sens chez Villon. Dès la
+période de l’ancien français, on rencontre des formes de P1 avec un -s analogique des verbes du deuxième
+groupe et de quelques verbes du troisième groupe. Cet emploi de -s analogique s’étend durant la période du
+moyen français ; le remplacement de la désinence Ø par -s est fréquent dans l’édition de J.-C. Mühlethaler.
+
+Dans sens, le s final, qui n’est plus prononcé depuis le XIIIe s., sauf à la pause dans la langue savante,
+est un morphogramme qui marque la P1.
+2. Du moyen français au français moderne
+
+En FM, le s de sens et plus est prononcé sous sa forme sonore [z] en cas de liaison avec un mot
+commençant par une voyelle. La prononciation distingue plus, adverbe de quantité, de plus, particule négative,
+par l’articulation du s du premier à la pause, devant que et dans la locution de plus.
+III. La consonne s en situation implosive (tost)
+
+Dans tost < tostum, s en position implosive s’affaiblit et s’efface devant consonne sourde durant la
+deuxième moitié du XIIe s. Cet effacement s’accompagne d’un allongement de la voyelle tonique qui précède. À
+l’époque du texte, le s dans tost n’a donc plus de valeur phonique mais est maintenu dans la graphie comme
+signe diacritique : il signale l’allongement du [].
+
+Le maintien de s dans la graphie va perdurer jusqu’au XVIIe s. où les imprimeurs commencent à lui
+substituer un accent circonflexe, qu’officialisera le dictionnaire de l’Académie en 1740.
+
+Les trois termes du corpus montrent donc que l’évolution graphique et phonique de s dépend aussi bien
+de sa place dans le mot ou dans la syllabe que de l’usage qui tend à distinguer par la prononciation les
+différents emplois/sens d’un même terme.

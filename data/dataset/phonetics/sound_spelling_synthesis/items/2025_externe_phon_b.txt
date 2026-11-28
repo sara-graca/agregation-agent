@@ -1,0 +1,182 @@
+id: 2025_externe_phon_b
+pages: 33-39
+flags: 
+reviewed: no
+
+=== QUESTION ===
+Étudier du point de vue phonétique et graphique l’origine et l’évolution jusqu’au français moderne de u dans les mots français : un (l. 6) ˂ UNUM paour (l. 8) ˂ PAVOREM perdue (l. 13) ˂ *PERDUTA mout (l. 19) ˂ MULTUM
+
+=== JURY REMARKS ===
+b.
+Remarques générales
+La deuxième partie de la question « Phonétique et graphie » invite les candidats à réfléchir
+aux possibles écarts entre prononciation (transcrite entre crochets, à l’aide d’un alphabet
+phonétique) et écriture (en italiques pour un texte imprimé, y compris ce corrigé, mais transcriptions
+soulignées sur les copies manuscrites des candidats ou indiquées entre chevrons <  >, voire entre
+guillemets), et sur les usages qui régissent les graphies de l’ancien français et les normes du français
+contemporain, unifiées et standardisées dans ce qu’on appelle l’orthographe. On peut encore dire
+les choses autrement, et cette interrogation est en somme la problématique habituellement posée
+pour la question de graphie dans cette épreuve du concours : pourquoi y a-t-il un hiatus entre les sons
+et les lettres qui les transcrivent ou, plus concrètement, quels sons transcrivent les différentes
+graphies ? Le point de départ de la réflexion était cette année un graphème, u, présent dans une série
+de mots du texte. Mais il est possible également de partir d’un phonème latin, par exemple [k], pour
+rendre compte d’une évolution à la fois phonique et graphique à l’étape du texte et jusqu’en français
+moderne. Dans les deux cas de figure, l’essentiel est de réfléchir aux relations entre graphie et phonie,
+en différenciant clairement des deux niveaux.
+Comme tous les exercices relevant de la rhétorique universitaire, une introduction, un plan et
+une conclusion sont attendus : ces éléments formels entrent dans le calcul des points attribués à la
+question. Le jury donne une petite série de mots qui permet d’appréhender plusieurs facettes de la
+question. Les candidats se contentent trop souvent de traiter les mots les uns après les autres, en
+oubliant la question précise posée et qu’il peut y avoir des cas différents dans le même mot (par
+exemple dans feme, deux lettres e avec un statut différent), ou que des graphies différentes dans
+l’ancienne langue peuvent aboutir à une unification (par exemple ue et o peuvent transcrire en ancien
+français le son [œ̣], généralement rendu en français moderne par le digramme eu). Par conséquent, il
+vaut mieux trouver une logique d’exposition qui prenne en compte les différentes valeurs du
+graphème étudié. L’introduction présente la question précise posée, en l’occurrence la lettre u pour
+cette session, et doit conduire à un plan cohérent et progressif (qui part de la valeur la plus attendue
+ou la plus simple). La conclusion dresse un bilan des éléments exposés dans le plan, mais elle permet
+aussi de s’interroger sur les normes actuelles de l’orthographe française, une question clef pour des
+enseignants de lettres qui auront à l’enseigner, voire à la justifier. Il s’agit donc de retrouver une
+logique au système et de l’exposer de manière pédagogique : on comprend que le traitement au fil
+des occurrences n’est pas le plus pertinent.
+La question des graphies et de leurs valeurs phonétiques est d’autant plus subtile qu’elle est
+posée dans une perspective diachronique : la logique des transcriptions latines n’est pas tout à fait
+celle de l’ancien français et pas non plus celle du français contemporain. Le candidat doit s’interroger
+sur cette évolution. Et enfin, il doit aussi prendre en compte la variation diatopique : à une époque
+où il n’y a pas de norme mais des usages ou des habitudes, les textes montrent des indices de leur
+provenance régionale (ou dialectale). Les candidats, qui travaillent sur un programme, savent que Le
+Bestiaire d’Amour trahit l’origine picarde de son auteur par des indices dans le texte.
+Comme le sujet le précisait explicitement cette année, il fallait partir des graphies françaises,
+et non des graphies latines : le second u de multum ou de unum (comme les autres voyelles finales
+qui ont disparu) était hors sujet. Les étymons permettent de préciser l’origine des u présents dans les
+mots, mais il faut surtout réfléchir à leurs différentes valeurs (phonétique surtout, morphologique
+éventuellement, mais le u ne s’y prêtait pas) dans les différents états de langue, en ancien français,
+puis en français moderne. Il peut y avoir permanence de la valeur, mais il peut y avoir aussi des
+évolutions notables, à décrire avec rigueur, en utilisant un vocabulaire précis en phonétique comme
+en graphématique 3 . Pour expliquer certaines évolutions graphiques, il faut s’appuyer sur les
+
+3 Pour la phonétique, ce sont les mêmes ouvrages que pour la partie a. Voir note 1. Pour la graphie, voir Y. Cazal, G. Parussa, Introduction à l’histoire
+de l’orthographe, Paris, A. Colin, 2015 (2e éd. 2022) et les travaux de N. Catach, notamment L’orthographe française, Armand Colin, 2012 [Nathan,
+1995]. On pourra lire également avec profit la synthèse récente dans la Grande Grammaire Historique du Français, éd. C. Marchello-Nizia,
+B. Combettes, S. Prévost et T. Scheer, De Gruyter Mouton, 2020, chapitre 27. Graphématique et graphétique en diachronie, p. 550-591 (Y. Cazal et
+G. Parussa).
+
+
+évolutions phonétiques et pour cela utiliser aussi les termes habituels de la description des
+phénomènes phonétiques (sans en inventer – les manuels donnent suffisamment de mots techniques
+– au risque de commettre des barbarismes ; par exemple amenuïr n’existe pas… et en revanche amuïr
+« disparaître de la prononciation » – avec un tréma – peut être utile, comme le substantif dérivé
+amuïssement). Du côté de la graphie, le mot graphème peut être à peu près équivalent à lettre (moins
+précis) en tant que « signe graphique », aussi ne faut-il pas lui prêter des évolutions qui relèvent de la
+phonétique : le graphème isolé u correspond-il à un phonème ? lequel ? En français, il s’agit d’un [ü],
+alors qu’en latin, il transcrivait les phonèmes [ū] et [ŭ]. Dans quel cas fonctionne-t-il autrement ? Quels
+changements observe-t-on entre le latin et le français, à travers différents états de langue ?
+À l’époque du texte, au XIIIe siècle, à peu près cent pour cent des individus savent parler, alors
+que cinq pour cent d’entre eux savent écrire ; l’écriture est bien un code appris, qui implique un
+certain nombre de normes (ou d’habitudes graphiques, si l’on veut éviter le terme de normes, lequel
+implique une orthographe réglée et obligatoire, qui n’existe pas encore au XIIIe siècle). Ainsi, les
+savants et scripteurs se sont posé la question : comment transcrire le son [u] ? En latin, il y a un code
+unique qui est u, alors qu’actuellement, en français, ce code est ou. On peut imaginer qu’en ancien
+français, étape intermédiaire, il y ait quelques hésitations entre u et ou (et peut-être quelques autres
+solutions, comme o, par exemple à la ligne 1 du texte dans l’infinitif oïr). Le candidat doit s’interroger
+sur ces usages à différentes étapes du processus de mise à l’écrit du français : en ancien français, dans
+le texte au programme en particulier, et en français moderne. Ces interrogations impliquent aussi la
+notion d’évolution.
+
+=== GOLD ANSWER ===
+Corrigé
+
+Introduction
+On pouvait partir de la situation du graphème u en latin. Pour commencer, bien que nos
+éditions modernes du latin distinguent bien la voyelle u de la (semi-)consonne v, prononcé [w], cette
+différence n'existait pas dans les graphies latines (elle se systématise au XVIIe siècle seulement, avec
+les lettres ramistes). Et concernant la voyelle (objet de la question), la graphie u était non ambiguë,
+car le latin est une langue phonologique : u valait toujours [u]. Cela dit, la question de la longueur de
+la voyelle (longue / brève) la rendait déjà sensible à des évolutions différentes.
+En français (français moderne et ancien français, même si l’anglo-normand fait exception) et
+en position isolée, la graphie u a une réalisation différente, comme voyelle fermée et d’articulation
+palatale [ü], alors qu’elle était vélaire en latin [u], mais il reste que le lieu d’articulation est labial dans
+les deux cas.
+On doit tout de même noter la variété du statut de u en français moderne comme en ancien
+français, indice de la variété de ses origines et de ses évolutions : tantôt voyelle à part entière, tantôt
+élément d’un digramme pour transcrire une autre voyelle, ce qui nous donne un plan sommaire pour
+« étudier du point de vue phonétique et graphique l’origine et l’évolution jusqu’au français moderne
+de u dans les mots français : un (l. 6) ˂ UNUM, paour (l. 8) ˂ PAVOREM, perdue (l. 13) ˂ *PERDUTA et mout (l.
+19) ˂ MULTUM ». Seules les voyelles ici soulignées dans les mots français doivent être étudiées.
+
+1. U phonogramme de [ü]
+a) Permanence de la graphie mais évolution de la voyelle latine
+L’origine de cette prononciation est unique : un [ū] long latin qui conserve son timbre, (à la
+différence du [ŭ] qui s’ouvre en [ọ] lors du bouleversement vocalique). Cette voyelle s’est palatalisée
+ou antériorisée au début du VIIIe siècle, d’où l’évolution [ū > u > ü].
+Sont concernés deux mots où u correspond en AF à la prononciation [ü]. Dans les deux cas, il
+s’agit de la voyelle tonique, mais ce serait la même chose pour un [ū] initial, qui a conservé son timbre
+[u], avant de s’antérioriser en [ü], par exemple dans le verbe durer, du latin dura ̄́ re :
+–
+perdu ̄́ tam > perdue. Le son [ü] s’est maintenu jusqu’au français moderne ;
+
+
+–
+u ̄́ num > un. Au XIIIe siècle et dans le texte, la prononciation de la suite un est [ün], car la
+nasalisation de la voyelle suivie d’une consonne nasale n’a pas encore eu lieu ; un ne constitue
+pas encore un digramme et u se prononce comme dans perdue.
+
+b) Nasalisation tardive de [ü] suivi d’une nasale
+Par la suite, la voyelle de un va subir une nasalisation, qu’on peut donc qualifier de tardive,
+puisqu’elle se produit au XIVe siècle : [ü] entravé par la nasale se nasalise en [ü ] ; la voyelle une fois
+nasalisée s’ouvre progressivement de deux degrés au XVe siècle : [ü ] > [œ̣ ] > [œ ]. À la fin du XVIe ou
+début du XVIIe siècle, a lieu un allègement de nasalité : la consonne nasale en position implosive ou
+finale s’amuït et ne subsiste que la voyelle nasalisée. On passe de deux articulations nasales à une
+seule articulation nasale. La graphie du mot n’a pas changé, mais le statut du graphème u n’est plus
+le même : il ne fonctionne plus seul mais doit être combiné au graphème n : dès lors, on parlera de
+digramme pour la suite un prononcée [œ ].
+On pouvait encore ajouter que, en français standard, ce phonème se confond aujourd’hui
+avec [ę ], mais certaines prononciations régionales maintiennent la différence entre [ę ] = in et [œ ] =
+un.
+
+2. U appartient au digramme ou prononcé [u]
+On peut distinguer deux origines différentes pour le digramme ou présent dans les mots donnés à
+étudier.
+a) Diphtongue de coalescence : cas de mŭltum > mout
+Le digramme ou dans mout provient de la diphtongue par coalescence [ou̯] qui s’est
+monophtonguée en [u] depuis le XIIe siècle : la prononciation du texte est [mut].
+La voyelle tonique latine [ŭ] a subi le bouleversement vocalique [ŭ > ọ]. Elle s’est maintenue
+sans changement en raison de l’entrave, jusqu’à la vocalisation de [l] implosif (devenu vélaire [ł]) en
+[u̯] au XIe siècle, qui s’associe à la voyelle précédente pour former une diphtongue par coalescence
+[ọu̯] ; cette diphtongue se réduit par assimilation au XIIe siècle. Graphiquement, le texte rend compte
+de l’ancienne diphtongue déjà monophtonguée, avec le digramme ou valant [u] (ici tonique). On peut
+signaler qu’exceptionnellement, le français moderne a conservé une forme moult, avec un l graphique
+qui a d’ailleurs fini par être prononcé lui aussi [múlt].
+Le digramme a été maintenu après la monophtongaison, car le français ne possédait plus de
+graphème pour le son [u] depuis l’antériorisation de la voyelle latin [u] en [ü] au VIIIe siècle.
+
+b) Diphtongaison française : cas de pavo ̄́ rem [pawo ́ re] > paour [paur]/[pe̥ur] (2 syllabes)
+La présence de la voyelle vélaire [ọ] a provoqué la disparition de la semi-consonne précédente
+[w], d’où l’hiatus, qui ne se résout qu’au XIVe siècle. Mais surtout cette voyelle libre est tonique et elle
+s’est diphtonguée en [ọ́u̯], qui a évolué en ancien français par différenciation en [ẹ́u̯], puis par
+assimilation [œ̣́u̯]. La forme du texte est différente, c’est une forme dialectale en ou qui indique une
+évolution différente de la diphtongue : absence de différenciation et monophtongaison en [u].
+La forme peeur > peur s’est finalement imposée : en ancien français central, la diphtongue
+[œ̣́u̯] s’est d’abord réduite à [œ̣́]. Après l’ancien français, la loi de position (au XVIe siècle) a provoqué
+l’ouverture de cette voyelle en syllabe fermée, sans que la graphie ne soit modifiée. Actuellement, le
+digramme eu se prononce [œ ] dans peur.
+
+Conclusion
+La situation actuelle est complexe et spécifique au français :
+–
+ u isolé vaut pour le son [ü], typique du français (ce son palatal est absent des autres langues
+romanes) ; il correspond à la prononciation la plus attendue du graphème (perdue).
+–
+ u dans des digrammes : un, eu ou ou. Le dernier digramme traduit le son [u] que le latin
+associait à u (équivalence encore présente dans les autres langues romanes). Les deux autres
+digrammes sont aussi spécifiques du français et transcrivent des sons qui n’existaient pas en
+latin : eu, la voyelle orale [œ ] et un, la voyelle nasale correspondante [œ ].
+
+
+On pouvait encore ajouter d’autres remarques : il n’y avait pas d’exemple dans le corpus donné, mais
+on trouve aussi l’utilisation du graphème u sans correspondance phonétique dans la suite qu- (ex.
+quant > quand, ligne 2 du texte) ; il peut également entrer dans la composition d’autres digrammes
+(au comme dans aussi, l. 6) et même trigrammes (eau) ; enfin on peut noter que le digramme eu peut
+noter le son [ü] en moyen français, après la réduction de l’hiatus, comme dans eusse (ligne 19), graphie
+exceptionnellement maintenue en français moderne pour le passé simple, le subjonctif imparfait et
+le participe passé du verbe avoir.

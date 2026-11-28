@@ -1,0 +1,117 @@
+id: 2016_externe_phon_b
+pages: 39-43
+flags: garbled_text
+reviewed: no
+
+=== QUESTION ===
+Etudier du point de vue phonétique et graphique l’origine et l’évolution jusqu’en français moderne de o dans voire (< vera v. 1414), chose (< causam v. 1415), mout (< multum v. 1424), torner (< tor- nare v. 1438), ostel (< hospitalem v. 1440).
+
+=== JURY REMARKS ===
+
+
+=== GOLD ANSWER ===
+2. b) Étudier du point de vue phonétique et graphique l’origine et l’évolution jusqu’en français moderne
+de e dans HORAM > heure (1755), *VIDUTA > veüe (1764), AVENTURA > aventure (1769), AMARE >
+amer (v. 1783), HOMINEM > homme (1783).
+La question de graphie, désormais bien connue des candidats, est une invitation à réfléchir sur les rap-
+ports entre la forme écrite et la forme phonique de la langue, dans une perspective diachronique. Pour
+mener à bien cette comparaison, il importe de distinguer clairement les deux plans et, notamment, de
+transcrire (en alphabet des romanistes ou en API, au choix) les formes du corpus. Cinq mots étaient pro-
+posés, qui présentaient chacun une ou plusieurs occurrences de la lettre e sur laquelle portait l’analyse
+(dans les cas où le mot contient plusieurs e, nous soulignons celui qui fait l’objet de l’analyse). Nous rap-
+pelons aux candidats qu’en aucun cas il ne s’agit de retracer l’histoire phonétique complète des formes
+proposées – ce qui est impraticable dans le temps imparti et hors sujet. Seuls doivent être mentionnés les
+phénomènes d’évolution phonétique qui justifient le maintien ou l’apparition de e dans la forme écrite et
+éclairent les conventions graphiques successives régissant son usage. Le jury attend un développement
+organisé qui regroupe les occurrences relevant du même commentaire. Plusieurs plans étaient possibles
+et ont été admis à condition qu’ils aboutissent à un classement pertinent des formes du corpus d’étude.
+En revanche l’absence de plan construit – dans les copies traitant des différents mots, à la suite, sans
+classement – est sanctionnée.
+
+Introduction
+Dans le code graphique du français moderne, la lettre e occupe à bien des titres une place particulière,
+ne serait-ce que parce qu’elle est, de loin, la lettre la plus fréquente. Elle est aussi la seule à recevoir tous
+les accents diacritiques (é, è, ê, ë) qui, lorsqu’ils portent sur e, ont une fonction phonographique car e a
+acquis en français une polyvalence qu’il n’avait pas en latin où il ne notait que >ҽ@ (qui pouvait être bref >Ɵ@
+ou long >Ɲ@ : Cette opposition de longueur a laissé place après le bouleversement vocalique du 2e siècle à
+une opposition de timbre >Ċࡥ] et >ҽ@).
+En français médiéval, e peut représenter – outre >Ċࡥ] et >ҽ@ - d’autres phonèmes que l’évolution phoné-
+tique a fait apparaitre dans la langue parlée et que les scribes ont jugé approprié de transcrire au moyen
+de e, à savoir [eࡢ] (e central), [œࢂ] et >°ҕ @ (e labial), >Ӂ@ puis [ã]. On traitera d’abord de e dans ses emplois
+de graphème simple, puis d’élément de digraphe en classant les formes proposées selon la nature du
+phonème que e y représente.
+I. La lettre e est un graphème simple
+1. Le graphème e note [eࡢ] central (HORAM > heure (1755), *VIDUTA > veüe (1764), AVENTURA
+> aventure (1769), HOMINEM > homme (1783)).
+Le phonème appelé [eࡢ] central apparait dès les plus anciens textes exclusivement en syllabe atone. Il ne
+s’élide pas devant voyelle, ne nasalise pas. Ce [eࡢ] central est appelé ainsi parce qu’il est articulé au milieu
+de la cavité buccale, entre [œࢂ] (de fleur) et >°ҕ @ (de peu). On voit, dans les tout premiers textes, que les
+scribes hésitent sur le choix de la lettre qui représentera le mieux ce phonème inconnu en latin. Dans les
+Serments de Strasbourg, on trouve les formes fradra, fradre, Karle, Karlo. L’hésitation ne dure pas et le
+choix se fixe sur la lettre e dès le 10e s. Une ambiguïté est ainsi créée, notamment à la finale des mots
+où e peut désigner [eࡢ] central (atone) ou bien >ҽ@ fermé (tonique) : par exemple : la forme graphique espie
+peut se prononcer /espíeࡢ/ (« l’espion ») ou /espié/ (« l’épieu, la lance »). Les éditeurs modernes mettent
+un accent aigu (dont l’usage en français ne remonte qu’à la Renaissance) sur >ҽ@ fermé (espié).
+1.1. Le graphème e (notant [e֘]) est en position finale
+–  Origine 1 : [e֘] a pour origine [a] atone final : heure, veüe, aventure
+Au 7e s., quand les voyelles finales s’amuïssent, [a], plus ouvert et plus audible, ne s’efface pas entière-
+ment mais se maintient sous forme affaiblie de [eࡢ].
+ Les féminins en a latins (ou les neutres pluriels réinterprétés comme des féminins, *ARMAS) se ter-
+minent désormais en e, ce qui distingue le français des langues romanes où cet affaiblissement n’a pas
+eu lieu.
+–  Origine 2 : [eࡢ] a pour origine une voyelle autre que /a/ (homme) qui se maintient au stade [eࡢ] pour
+permettre l’articulation d’un groupe consonantique primaire ou secondaire. Dans la forme homme<
++Ï0Ӿ1ċ0, proparoxyton, l’amuïssement de la pénultième >ӿ@ a créé le groupe mn, >Ċࡥ] s’est conservé
+sous forme de [eࡢ] pour permettre l’articulation de ce groupe consonantique [ómneࡢ] puis [ómmeࡢ]
+Évolution :
+Au 15e siècle, [eࡢ] se labialise (il est prononcé avec les lèvres en avant) en [œ] sourd (ou [œ] labialisé moyen).
+Il reste écrit e.
+•  après voyelle, (veüe) il s’amuït au 17e s.. L’effacement a comme conséquence un allongement compen-
+satoire de la voyelle qui précède, sensible dans la langue soutenue, en poésie et dans certains parlers
+jusqu’au 20e s.
+Il reste écrit (e muet), comme morphogramme de féminin.
+•  après consonne, en français standard, il ne s’amuït que fin 17e s. /début 18e s. La permanence de e
+graphique signale l’articulation de la consonne.
+
+1.2. [e֘] est en position initiale atone : veüe, < 9Β'Ò7$
+Origine : Dans la forme veüe, < 9Ӿ'Ò7$, il a pour origine >ӿ@ qui a donné >ҽ@ au 3e siècle. (A l’initiale,
+il n’y a plus à la fin du 4e s. que des >ҽ@). Ce >ҽ@ se trouve en hiatus en raison de l’effacement de la
+consonne [d] intervocalique. Au 11e s., >ҽ@ fermé atone libre s’affaiblit en [eࡢ] central.
+Évolution : Il fait encore syllabe dans le manuscrit de l’Eneas, mais en position d’hiatus, [eࡢ] initial s’amuït
+précocement, dès le 14e s., avec allongement compensatoire de la voyelle qui suit. Il reste graphié (e
+muet) jusqu’au 18e s.
+ On trouve vue dès le 14e mais Académie 1694 et 1718 donnent veue et Académie 1740 : vûe (où l’ac-
+cent circonflexe marque l’allongement de u), Académie 1762 : vue.
+2. Le graphème e est en syllabe tonique, libre, il note >ҽ@ fermé : amer < AMÁRE
+Origine : Cet e note >ҽ@ ([DࡿPҽғ R]) qui est l’aboutissement de la diphtongaison supposée de [á] tonique
+libre au 6e siècle : [á] > ([aeଭ]) se monophtongue en [eଭ] et se ferme en >ҽ@ au 11e s. Pendant l’Ancien
+Français et le Moyen Français, le timbre en reste fermé, qu’il soit ou non suivi d’une consonne articulée.
+ Le timbre exact de e issu de [á] fait l’objet de discussions. Il ne rime qu’avec lui-même. On admet géné-
+ralement qu’il devait s’agir d’un >Ċࡥ] très long et très ouvert qui s’est fermé au 11e s.
+Évolution : Le e reste fermé : r final, amuï dès le 14e, n’est pas restitué au 17e pour les verbes du
+1er groupe. La loi de position ne joue donc pas quand er est morphogramme (infinitif, suffixe).
+II. e est élément de digraphe.
+1. e est élément du digraphe eu, graphème de >°ҕ @ labial : heure < HOࡄғ 5$
+Origine : Le digraphe eu est le graphème de >°ҕ @. Dans la forme heure, il note l’aboutissement de la
+diphtongaison de [oࡄғ ]. Au 6e s. oࡄғ se diphtongue en [óu࡬] (1re différenciation). Au 11e s (fin), >ӑ@ s’antériorise
+en >ҽ@ > >ҽX࡬]. Au 12e s. par assimilation de labialité, >ҽғu࡬]> >°ҕғ u࡬] puis se réduit à >°ҕғ ].
+Au stade >ҽX࡬], alors que la diphtongue continue d’évoluer, la graphie ne change plus. La séquence eu
+est la graphie (historique/rétrograde) conservatrice de la prononciation de la fin du 12e s. Il n’y a pas
+de lettre simple, candidate à représenter >°ҕ @ dans l’alphabet latin. Le digraphe sert de palliatif à cette
+absence de lettre adaptée.
+Évolution : Sous la graphie heure, la prononciation >°ҕ @, devant consonne articulée, s’ouvre en [œࡥ] au
+17e s. La distinction entre [œ] ouvert et [œ] fermé n’est assurée que par le contexte graphique (loi de
+position).
+2. Le graphème e+ consonne nasale note [ã] : aventure < ADVENTÚRA
+Origine : [e] est entravé par une consonne nasale. Il se nasalise en [ã]. Au 7e s, tous les e devant
+consonne nasale se ferment en >ҽ@. Au début du 11e siècle, >ҽ@ se nasalise en >Ӂ@, son articulation se
+relâche et >Ӂ@ s’ouvre en [ã] en français central. Dans la 2e moitié du 11e siècle, il a rejoint le produit de
+[a] devant consonne nasale. Sur le plan graphique en et an sont des variantes libres. Dans la forme
+aventure, prononcée en ancien et moyen français [avãntüreࡢ], la graphie en n’enregistre pas l’ouverture
+en >Dࡿ@. La nasalité de la voyelle n’est pas représentée autrement que par la consonne qui sert ici de
+diacritique.
+Évolution : La forme aventure est la graphie qui prévaudra, la distribution entre les variantes en et an
+se fait en fonction de la lettre étymologique qui fonctionne comme une lettre dérivative (avenir).
+Au 17e s. se produit un allègement de nasalité, la consonne implosive cesse d’être articulée [ãn] > [ã]
+([avãtüreࡢ]).
+

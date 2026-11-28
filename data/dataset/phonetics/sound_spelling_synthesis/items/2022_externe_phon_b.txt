@@ -1,0 +1,118 @@
+id: 2022_externe_phon_b
+pages: 29-33
+flags: 
+reviewed: no
+
+=== QUESTION ===
+Étudier du point de vue phonétique et graphique l’origine et l’évolution jusqu’en français moderne de i dans bien (l. 2 et 8) < BENE vilains (l. 4) < VILLANUS conseillier (l. 12) < CONSILIARE.
+
+=== JURY REMARKS ===
+B. La question portait cette année sur le graphème i et les sons qu’il représente ou contribue à
+représenter dans trois mots d’ancien français, l’étude devant être menée du latin au français moderne. La
+question ne présentait pas de difficulté particulière pour un candidat bien préparé. Le jury s’est réjoui de
+trouver un certain nombre de copies bien rédigées, avec une introduction et un plan pertinent, et qui
+utilisaient de façon appropriée des connaissances générales en phonétique historique. Ont été valorisées
+les copies qui mettaient en valeur l’articulation entre évolution phonétique et transcription graphique, et
+qui menaient avec précision et clarté l’évolution de ce rapport en diachronie, du latin au français moderne.
+En revanche, le jury a déploré cette année encore un grand nombre de copies qui ont présenté les
+évolutions phonétiques séparées de chacun des trois mots. De même, ont été sanctionnées les copies qui
+ne faisaient pas la différence entre phonie et graphie ou n’utilisaient pas de signes conventionnels pour
+différencier les graphèmes (à souligner dans les copies, notés ici en italique) des phonèmes (à noter entre
+crochets ou traits obliques).
+
+=== GOLD ANSWER ===
+Proposition de corrigé
+
+
+Le français a hérité du latin son alphabet, mais a progressivement transformé son système
+graphique pour noter de nouveaux phonèmes. En latin classique, i notait [ĭ] et [ī]. Le graphème i a été
+repris au latin par le français pour noter le son [i], mais, en français, i peut noter ou participer à noter
+d’autres phonèmes. On relève dans le corpus cinq occurrences de i, que l’on classera selon la
+prononciation à laquelle elles correspondent à l’époque du texte (D. Hult date le manuscrit de Berkeley,
+choisi dans son édition, du deuxième quart du XIIIe s.), en en expliquant l’origine depuis le latin et
+l’évolution jusqu’en français moderne, du point de vue phonétique comme du point de vue graphique.
+
+I. i note [i] dans vilains
+
+
+
+
+Libre ou entravé, tonique ou atone, [ī] latin, noté i, s’est conservé avec son timbre et sa graphie
+depuis le latin jusqu’au français moderne. Dans villanus [wīllā́nus], cette voyelle est initiale atone, mais
+elle se conserve aussi bien si elle est tonique, comme dans villa > ville. Le seul cas où [ī] latin aboutisse
+à un autre phonème en français moderne est celui où il est entravé par une consonne nasale, comme on
+le voit par exemple dans l’évolution de vinum à vin, où l’on remarque du reste que c’est encore i qui est
+utilisé en français moderne pour noter [ę̃] dans le digramme in.
+
+II. i note [y] dans bien et peut-être encore dans conseillier
+
+
+Contrairement au cas précédent, i ne note pas le résultat d’un i latin.
+
+Dans l’évolution phonétique de l’adverbe latin bene, prononcé [bĕ́ne], la voyelle tonique libre [ę]
+issue de [ĕ] a connu une diphtongaison spontanée en [íę] au IIIe s. (c’est ce phénomène qui explique la
+présence de i dans le futur mot français), et la diphtongue a évolué en [íẹ] vers le VIIe s. ; ensuite, sous
+l’effet de la consonne nasale subséquente, le second élément de la diphtongue se nasalise au Xe s., ce qui
+ne concerne pas directement le premier élément qui, à la fin du xiie s., à la suite du déplacement de
+l’accent sur le second élément, plus ouvert, se ferme et passe ainsi à la semi-consonne correspondante
+[y]. À la date du texte, bien se prononce donc [byẹ̃́n] et i note [y]. Dans l’évolution phonétique du mot
+jusqu’en français moderne, on note l’ouverture de la voyelle nasale en [ę̃́] (à partir du XIIIe s. en langue
+populaire, plutôt aux XVIe-XVIIe s. en langue savante) puis, au XVIIe s., le phénomène de dénasalisation
+partielle par amuïssement de la consonne nasale tandis que la voyelle reste nasale : depuis cette époque,
+bien se prononce [byę̃́], i note toujours [y] tandis que en est désormais un digramme qui note [ę̃].
+
+Dans l’évolution phonétique du verbe latin consiliare, prononcé [konsĭlĭā́re], la voyelle tonique
+libre, précédée d’une consonne palatalisée (sur l’évolution de [ly], voir ci-dessus l’évolution de meliorem
+à meilleur) connaît une évolution conditionnée, usuellement appelée loi ou effet de Bartsch, qui la fait
+aboutir au VIIe s. à la diphtongue [íẹ] (c’est ce phénomène qui explique la présence de i dans le futur mot
+français), quel que soit le processus de cette évolution (diphtongaison spontanée puis évolution
+conditionnée, ou bien fermeture conditionnée puis diphtongaison). L’évolution de la diphtongue [íẹ] est
+ensuite la même que celle de la diphtongue identique issue de la diphtongaison spontanée de [e] tonique
+libre (comme dans bene > bien) : à la fin du XIIe s., la bascule de l’accent sur le second élément, plus
+ouvert, entraîne la fermeture du premier élément jusqu’à la semi-consonne correspondante [y]. Dans la
+forme du texte conseillier, i note [y], à moins que i ne soit déjà plus que la survivance graphique d’un
+phonème amuï. En effet, dans le cas de la loi de Bartsch, [y] s’amuït, absorbé par la consonne palatale
+en précession, dès le XIIIe s. en langue populaire, même si les copistes n’enregistrent que très lentement
+cette évolution phonétique et continuent longtemps à noter i. Ce changement de prononciation et la
+graphie correspondante (sans i) se généralisent au XVIIe s. : conseillier devient ainsi conseiller. Il n’y a
+que de rares mots comme groseillier ou joaillier qui ont maintenu jusqu’à aujourd’hui une graphie
+archaïque.
+
+III. i ne note pas un phonème mais fait partie d’une séquence graphique dans vilains et dans conseillier
+
+
+Là encore, i ne note pas le résultat d’un i latin.
+
+Dans l’évolution de villanus, prononcé [wīllā́nus], la voyelle tonique libre connaît au VIe s. une
+diphtongaison spontanée en [áę] ; sous l’influence fermante de la consonne nasale subséquente, cette
+diphtongue évolue au VIIe s., par fermeture de son second élément, en [ái] (c’est ce phénomène qui
+explique la présence de i dans le futur mot français) ; plus tard, la diphtongue est progressivement
+nasalisée par la consonne nasale subséquente, par nasalisation du second élément au Xe s. ([ái] > [áĩ]),
+puis du premier élément au siècle suivant ([áĩ] > [ã́ĩ]) ; au XIIe s., par assimilation, le premier élément se
+ferme ([ã́ĩ] > [ẹ̃́ĩ]) ; au XIIIe s. en langue populaire (au XVIe s. seulement en langue savante), la diphtongue
+se réduit à [ẹ̃́] qui s’ouvre en [ę̃́]. Dans le texte, à supposer que la prononciation de vilains soit populaire,
+la séquence graphique ain note [ę̃́n]. Au XVIIe s., la consonne nasale s’amuït tandis que la voyelle
+antécédente reste nasale (comme dans l’évolution de bene à bien). La graphie reste la même, mais
+désormais ain est un trigramme qui note [ę̃]. Ce trigramme conserve le souvenir de la voyelle tonique de
+l’étymon et de la diphtongue [ai] en laquelle elle s’est transformée. En français, [ę̃] peut aussi être noté
+
+
+par le digramme en (comme dans bene > bien), le digramme in (comme dans vinum > vin), ou le
+trigramme ein (comme dans plenum > plein).
+
+Dans l’évolution de consiliare, prononcé [konsĭlĭā́re], [ĭ] en hiatus s’est très tôt fermé en [y] et le
+groupe [ly] est devenu [l̮] au plus tard au VIIe s. (voir ci-dessus l’évolution de meliorem à meilleur) ; à la
+date du texte, dans conseillier, la voyelle prétonique interne se note e (elle est le produit du [ĭ] latin qui
+n’était pas en hiatus), et [l̮] est noté par le trigramme ill ; le même trigramme reste utilisé pour noter [y]
+après la généralisation de la nouvelle prononciation, après la Révolution. À l’intervocalique, pour noter
+[y], au lieu de ill, on rencontre le digramme ll derrière la voyelle i (comme dans fille, piller). En position
+finale, [y] est usuellement noté par le digramme il (comme dans conseil, travail, œil, fenouil).
+
+Conclusion
+
+En français moderne, i seul peut noter [i] (comme dans vilain) ou bien [y] (comme dans bien),
+mais il est souvent employé dans des digrammes ou des trigrammes (ai et ei pour noter [ę] comme dans
+chair, beige ; oi et oin pour noter [wa] et [wę̃] ; in, ain, ein pour noter [ę̃] ; il, ill, voire la séquence illi
+pour noter [y], etc.). Parfois, certaines séquences graphiques dans lesquelles i intervient peuvent prêter à
+confusion ; ainsi, dans moignon, oi note [wa] tandis que le digramme gn note [n̮], mais, dans oignon, o
+note [ǫ] et [n̮] est noté par le trigramme ign.
