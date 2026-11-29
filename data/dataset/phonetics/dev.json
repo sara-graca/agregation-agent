@@ -227,8 +227,6 @@
       "pages": "41"
     },
     "uncertain_steps": [],
-    "notes": "",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": true
   },
   {
@@ -493,8 +491,6 @@
       "pages": "41-42"
     },
     "uncertain_steps": [],
-    "notes": "",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": true
   },
   {
@@ -791,11 +787,7 @@
       "report": "2018_rapport_seconde.pdf",
       "pages": "44"
     },
-    "uncertain_steps": [
-      9
-    ],
-    "notes": "",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
+    "uncertain_steps": [],
     "reviewed": true
   },
   {
@@ -997,9 +989,7 @@
       "pages": "30"
     },
     "uncertain_steps": [],
-    "notes": "",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2020_externe_phon_a",
@@ -1086,12 +1076,12 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šā́dos]"
+          "[pẹtt͜šā́dos]"
         ],
         "phenomenon_tags": [
           "assibilation"
         ],
-        "jury_explanation": "Assibilation : la constrictive post-alvéolaire [š] apparaît dans une phase de détente après la tenue ; elle se combine avec la dentale pour former une consonne affriquée palatale : [t̮] > [t̮͜š]. Le [t] implosif ne se palatalise pas ([tt̮͜š])."
+        "jury_explanation": "Assibilation : la constrictive post-alvéolaire [š] apparaît dans une phase de détente après la tenue ; elle se combine avec la dentale pour former une consonne affriquée palatale : [t̮] > [t͜š]. Le [t] implosif ne se palatalise pas ([tt͜š])."
       },
       {
         "step": 6,
@@ -1102,7 +1092,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šáędos]"
+          "[pẹtt͜šáędos]"
         ],
         "phenomenon_tags": [
           "diphtongaison spontanée",
@@ -1119,7 +1109,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šíaędos]"
+          "[pẹtt͜šíaędos]"
         ],
         "phenomenon_tags": [
           "loi de Bartsch"
@@ -1135,7 +1125,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šíęędos]"
+          "[pẹtt͜šíęędos]"
         ],
         "phenomenon_tags": [
           "loi de Bartsch",
@@ -1152,7 +1142,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šíędos]"
+          "[pẹtt͜šíędos]"
         ],
         "phenomenon_tags": [
           "loi de Bartsch",
@@ -1169,7 +1159,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šíẹdos]"
+          "[pẹtt͜šíẹdos]"
         ],
         "phenomenon_tags": [
           "loi de Bartsch",
@@ -1186,7 +1176,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šiẹ́δos]"
+          "[pẹtt͜šiẹ́δos]"
         ],
         "phenomenon_tags": [
           "spirantisation"
@@ -1202,7 +1192,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šíẹδs]"
+          "[pẹtt͜šíẹδs]"
         ],
         "phenomenon_tags": [
           "amuïssement de la voyelle finale"
@@ -1218,7 +1208,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šíẹθs]"
+          "[pẹtt͜šíẹθs]"
         ],
         "phenomenon_tags": [
           "assourdissement"
@@ -1234,7 +1224,7 @@
           "approx": false
         },
         "forms": [
-          "[pẹtt̮͜šíẹts]"
+          "[pẹtt͜šíẹts]"
         ],
         "phenomenon_tags": [
           "formation d’une affriquée"
@@ -1415,13 +1405,8 @@
       "report": "2020_rapport_seconde.pdf",
       "pages": "31-32"
     },
-    "uncertain_steps": [
-      11,
-      21
-    ],
-    "notes": "The table ends with [pẹšẹ́(z)] (final s pronounced in liaison); the summary line of the report gives [pẹšẹ́] as the modern form. Forms with ' / ' give the two accepted treatments (Zink / Fouché).",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
-    "reviewed": false
+    "uncertain_steps": [],
+    "reviewed": true
   },
   {
     "id": "2021_externe_phon_a",
@@ -1611,8 +1596,6 @@
     "uncertain_steps": [
       1
     ],
-    "notes": "",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": false
   },
   {
@@ -1838,8 +1821,6 @@
       "pages": "30-31"
     },
     "uncertain_steps": [],
-    "notes": "Forms with ' / ' give the two treatments shown in the report (Zink / Joly, then [l̮] / [y]).",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": false
   },
   {
@@ -2137,8 +2118,6 @@
       "pages": "31-33"
     },
     "uncertain_steps": [],
-    "notes": "",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": false
   }
 ]

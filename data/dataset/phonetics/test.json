@@ -285,8 +285,6 @@
     "uncertain_steps": [
       11
     ],
-    "notes": "",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": false
   },
   {
@@ -716,8 +714,6 @@
     "uncertain_steps": [
       10
     ],
-    "notes": "Step 10: the report prints the same form as step 9, although the explanation describes a closure to [ẹ́]; it may be a typo in the report ([ẹnd̮ž̮ẹ́ęn̮ọ] expected).",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": false
   },
   {
@@ -952,8 +948,6 @@
     "uncertain_steps": [
       2
     ],
-    "notes": "The table is an embedded image in the report (no text layer). Step 1: the form cell is empty in the report (no change); [kánes] is repeated here. The jury notes that the second element of the diphthong should carry an inverted breve, which it could not print.",
-    "transcription": "read from the page images of the jury report (not from the PDF text layer)",
     "reviewed": false
   }
 ]
