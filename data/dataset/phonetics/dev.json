@@ -1486,9 +1486,8 @@
         ],
         "phenomenon_tags": [
           "affaiblissement de la voyelle finale",
-          "dépalatalisation"
         ],
-        "jury_explanation": "Dépalatalisation de l’affriquée initiale. La voyelle finale autre que [a] ne s’amuït pas mais s’affaiblit en [e̥] de soutien au groupe consonantique conjoint [dr]."
+        "jury_explanation": "La voyelle finale autre que [a] ne s’amuït pas mais s’affaiblit en [e̥] de soutien au groupe consonantique conjoint [dr]."
       },
       {
         "step": 5,
@@ -1596,7 +1595,7 @@
     "uncertain_steps": [
       1
     ],
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2022_externe_phon_a",
@@ -1622,7 +1621,8 @@
           "[melyṓre]"
         ],
         "phenomenon_tags": [
-          "consonification"
+          "consonification",
+          "amuïssement de la consonne finale"
         ],
         "jury_explanation": "À la fin du premier siècle avant J.-C., [ĭ] bref en hiatus se ferme jusqu’à la semi-consonne correspondante [y]. À la même époque, la consonne finale [m], affaiblie dès l’époque archaïque, s’amuït."
       },
@@ -1821,7 +1821,7 @@
       "pages": "30-31"
     },
     "uncertain_steps": [],
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2023_externe_phon_a",
@@ -2118,6 +2118,6 @@
       "pages": "31-33"
     },
     "uncertain_steps": [],
-    "reviewed": false
+    "reviewed": true
   }
 ]
