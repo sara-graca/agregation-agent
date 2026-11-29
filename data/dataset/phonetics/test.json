@@ -753,14 +753,14 @@
           "approx": false
         },
         "forms": [
-          "[t̮͜šánes]"
+          "[t͜šánes]"
         ],
         "phenomenon_tags": [
           "palatalisation",
           "dentalisation",
           "assibilation"
         ],
-        "jury_explanation": "Palatalisation de [k] en position forte (ici : position initiale) + [a] tonique et libre. - Palatalisation (renforcement de l’articulation) : [k] > [k̮]. - Dentalisation (déplacement du point d’articulation) : [k̮] > [t̮]. - Assibilation en chuintante : [t̮] > [t̮͜š] (formation d’une affriquée palatalisée). NB : Cette palatalisation est plus tardive (Ve siècle), mais elle a lieu avant que [au] > [ọ] (on le sait par chronologie relative car il faut [k] + [a] pour qu’il y ait palatalisation, car [k] et [g] ne se palatalisent pas devant [o]). Par ailleurs, l’évolution s’arrête dans la zone post-alvéolaire (production d’une chuintante [š]) car [a] est un phonème moins palatalisant que [y] ou les voyelles palatales [i], [e] (car plus central)."
+        "jury_explanation": "Palatalisation de [k] en position forte (ici : position initiale) + [a] tonique et libre. - Palatalisation (renforcement de l’articulation) : [k] > [k̮]. - Dentalisation (déplacement du point d’articulation) : [k̮] > [t̮]. - Assibilation en chuintante : [t̮] > [t͜š] (formation d’une affriquée palatalisée). NB : Cette palatalisation est plus tardive (Ve siècle), mais elle a lieu avant que [au] > [ọ] (on le sait par chronologie relative car il faut [k] + [a] pour qu’il y ait palatalisation, car [k] et [g] ne se palatalisent pas devant [o]). Par ailleurs, l’évolution s’arrête dans la zone post-alvéolaire (production d’une chuintante [š]) car [a] est un phonème moins palatalisant que [y] ou les voyelles palatales [i], [e] (car plus central)."
       },
       {
         "step": 3,
@@ -771,7 +771,7 @@
           "approx": false
         },
         "forms": [
-          "[t̮͜šẹ́nes]"
+          "[t͜šẹ́nes]"
         ],
         "phenomenon_tags": [
           "loi de Bartsch"
@@ -787,7 +787,7 @@
           "approx": false
         },
         "forms": [
-          "[t̮͜šíẹnes]"
+          "[t͜šíẹnes]"
         ],
         "phenomenon_tags": [
           "loi de Bartsch"
@@ -803,7 +803,7 @@
           "approx": false
         },
         "forms": [
-          "[t̮͜šíẹns]"
+          "[t͜šíẹns]"
         ],
         "phenomenon_tags": [
           "amuïssement de la voyelle finale"
@@ -945,9 +945,7 @@
       "report": "2026_rapport_seconde.pdf",
       "pages": "46"
     },
-    "uncertain_steps": [
-      2
-    ],
+    "uncertain_steps": [],
     "reviewed": false
   }
 ]
