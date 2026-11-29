@@ -255,7 +255,7 @@
           "[męzǫ̃́n]"
         ],
         "phenomenon_tags": [
-          "action ouvrante de la nasalisation"
+          "ouverture"
         ],
         "jury_explanation": "Effet ouvrant de la nasalisation : [ọ̃́] > [ǫ̃́]."
       },
@@ -285,7 +285,7 @@
     "uncertain_steps": [
       11
     ],
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2025_externe_phon_a",
@@ -453,30 +453,29 @@
           "approx": false
         },
         "forms": [
-          "[ẹnd̮ž̮ę́ęn̮ọ]"
-        ],
-        "phenomenon_tags": [
-          "différenciation",
-          "fermeture"
-        ],
-        "jury_explanation": "Puis le premier segment se différencie par fermeture de deux degrés successifs, d’abord en [ẹ́],"
-      },
-      {
-        "step": 11,
-        "date": "IV²",
-        "period": {
-          "start": 350,
-          "end": 399,
-          "approx": false
-        },
-        "forms": [
           "[ẹnd̮ž̮íęn̮ọ]"
         ],
         "phenomenon_tags": [
           "différenciation",
           "fermeture"
         ],
-        "jury_explanation": "puis en [í]."
+        "jury_explanation": "Puis le premier segment se différencie par fermeture de deux degrés successifs, d’abord en [ẹ́], puis en [í]."
+      },
+      {
+        "step": 11,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699,
+          "approx": false
+        },
+        "forms": [
+          "[ẹndžíęn̮ọ]"
+        ],
+        "phenomenon_tags": [
+          "dépalatalisation"
+        ],
+        "jury_explanation": "Dépalatalisation de l’affriquée : [d̮ž̮] > [dž]."
       },
       {
         "step": 12,
@@ -487,12 +486,12 @@
           "approx": false
         },
         "forms": [
-          "[ẹnǆíęn̮ọ]"
+          "[ẹndžíẹn̮ọ]"
         ],
         "phenomenon_tags": [
-          "dépalatalisation"
+          "assimilation"
         ],
-        "jury_explanation": "Dépalatalisation de l’affriquée : [d̮ž̮] > [ǆ]."
+        "jury_explanation": "Rapprochement des apertures : le second segment de la diphtongue se ferme d’un degré : [íę] > [íẹ]."
       },
       {
         "step": 13,
@@ -503,12 +502,12 @@
           "approx": false
         },
         "forms": [
-          "[ẹnǆíẹn̮ọ]"
+          "[ẹndžíẹn̮(ọ)]"
         ],
         "phenomenon_tags": [
-          "assimilation"
+          "amuïssement de la voyelle finale"
         ],
-        "jury_explanation": "Rapprochement des apertures : le second segment de la diphtongue se ferme d’un degré : [íę] > [íẹ]."
+        "jury_explanation": "Chute de la voyelle finale atone."
       },
       {
         "step": 14,
@@ -519,12 +518,13 @@
           "approx": false
         },
         "forms": [
-          "[ẹnǆíẹn̮(ọ)]"
+          "[ẹndžíẹi̯n̮]"
         ],
         "phenomenon_tags": [
-          "amuïssement de la voyelle finale"
+          "yod de transition",
+          "triphtongue par coalescence"
         ],
-        "jury_explanation": "Chute de la voyelle finale atone."
+        "jury_explanation": "Désormais implosif (ce qui exige un effort articulatoire supplémentaire), [n̮] développe à l’avant un [i̯] de transition, ce qui facilite la prononciation. Ce [i̯] forme avec la diphtongue une triphtongue par coalescence [íẹi̯]."
       },
       {
         "step": 15,
@@ -535,24 +535,7 @@
           "approx": false
         },
         "forms": [
-          "[ẹnǆíẹi̯n̮]"
-        ],
-        "phenomenon_tags": [
-          "yod de transition",
-          "triphtongue par coalescence"
-        ],
-        "jury_explanation": "Désormais implosif (ce qui exige un effort articulatoire supplémentaire), [n̮] développe à l’avant un [i̯] de transition, ce qui facilite la prononciation. Ce [i̯] forme avec la diphtongue une triphtongue par coalescence [íẹi̯]."
-      },
-      {
-        "step": 16,
-        "date": "VIIe s.",
-        "period": {
-          "start": 600,
-          "end": 699,
-          "approx": false
-        },
-        "forms": [
-          "[ẹnǆín̮]"
+          "[ẹndžín̮]"
         ],
         "phenomenon_tags": [
           "assimilation",
@@ -561,7 +544,7 @@
         "jury_explanation": "Réduction de la triphtongue par coalescence, formée de trois voyelles palatales d’aperture fermée, en deux temps : assimilation de l’élément médian : [íẹi̯] > [íii̯] ; monophtongaison : [íii̯] > [í]. La forme du texte, engien, est une forme dialectale. Selon P. Fouché, elle s’explique par le fait que [n̮], devenu final, « s’est simplement dépalatalisé : il n’y a pas eu formation d’une triphtongue iey ni par conséquent de i »."
       },
       {
-        "step": 17,
+        "step": 16,
         "date": "XIe s.",
         "period": {
           "start": 1000,
@@ -569,12 +552,28 @@
           "approx": false
         },
         "forms": [
-          "[ẹ̃nǆín̮]"
+          "[ẹ̃ndžín̮]"
         ],
         "phenomenon_tags": [
           "nasalisation"
         ],
         "jury_explanation": "Nasalisation de la voyelle [ẹ], sous l’influence de la consonne nasale qui suit."
+      },
+      {
+        "step": 17,
+        "date": "XI²-XII",
+        "period": {
+          "start": 1050,
+          "end": 1199,
+          "approx": false
+        },
+        "forms": [
+          "[ę̃ndžín̮]"
+        ],
+        "phenomenon_tags": [
+          "action ouvrante de la nasalisation"
+        ],
+        "jury_explanation": "Influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle [ẹ̃] s’ouvre de deux degrés : [ẹ̃] > [ę̃] > [ã]."
       },
       {
         "step": 18,
@@ -585,7 +584,7 @@
           "approx": false
         },
         "forms": [
-          "[ę̃nǆín̮]"
+          "[ãndžín̮]"
         ],
         "phenomenon_tags": [
           "action ouvrante de la nasalisation"
@@ -594,22 +593,6 @@
       },
       {
         "step": 19,
-        "date": "XI²-XII",
-        "period": {
-          "start": 1050,
-          "end": 1199,
-          "approx": false
-        },
-        "forms": [
-          "[ãnǆín̮]"
-        ],
-        "phenomenon_tags": [
-          "action ouvrante de la nasalisation"
-        ],
-        "jury_explanation": "Influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle [ẹ̃] s’ouvre de deux degrés : [ẹ̃] > [ę̃] > [ã]."
-      },
-      {
-        "step": 20,
         "date": "XIIe s.",
         "period": {
           "start": 1100,
@@ -617,7 +600,7 @@
           "approx": false
         },
         "forms": [
-          "[ãnǆín]"
+          "[ãndžín]"
         ],
         "phenomenon_tags": [
           "dépalatalisation"
@@ -625,7 +608,7 @@
         "jury_explanation": "Dépalatalisation de [n̮] en position implosive."
       },
       {
-        "step": 21,
+        "step": 20,
         "date": "XIIIe s.",
         "period": {
           "start": 1200,
@@ -641,7 +624,7 @@
         "jury_explanation": "Réduction des affriquées, par perte du segment occlusif dental."
       },
       {
-        "step": 22,
+        "step": 21,
         "date": "XIVe s.",
         "period": {
           "start": 1300,
@@ -657,7 +640,7 @@
         "jury_explanation": "Nasalisation de [i] en syllabe fermée, sous l’influence de la consonne nasale. Cette nasalisation, tardive, a lieu après la date de composition du Bestiaire."
       },
       {
-        "step": 23,
+        "step": 22,
         "date": "XIVe s.",
         "period": {
           "start": 1300,
@@ -673,7 +656,7 @@
         "jury_explanation": "À nouveau, influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle i s’ouvre d’un degré, puis d’un deuxième : [ĩ́] > [ẹ̃́] > [ę̃́]."
       },
       {
-        "step": 24,
+        "step": 23,
         "date": "XIVe s.",
         "period": {
           "start": 1300,
@@ -689,7 +672,7 @@
         "jury_explanation": "À nouveau, influence ouvrante de la consonne nasale : en syllabe fermée, la voyelle i s’ouvre d’un degré, puis d’un deuxième : [ĩ́] > [ẹ̃́] > [ę̃́]."
       },
       {
-        "step": 25,
+        "step": 24,
         "date": "XVI²-XVII¹",
         "period": {
           "start": 1550,
@@ -714,7 +697,7 @@
     "uncertain_steps": [
       10
     ],
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "2026_externe_phon_a",
@@ -946,6 +929,6 @@
       "pages": "46"
     },
     "uncertain_steps": [],
-    "reviewed": false
+    "reviewed": true
   }
 ]
