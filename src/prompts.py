@@ -23,6 +23,12 @@ PROMPTS = {
 
 Réponds uniquement en JSON conforme au schéma.""",
     },
+    "v1-en": {
+    "system": "You are a specialist in the historical phonetics of French, preparing for the agrégation. "
+              "You only use the Bourciez phonetic alphabet (never IPA).",
+    "user": """Trace the phonetic evolution from Latin to modern French: {etymon} > {french}.
+1. Transcribe the Latin etymon ... (same instructions, translated)""",
+},
 }
 
 

@@ -1,0 +1,652 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "accent_justification": "The Latin stress falls on the penult. *CANTāre* has two syllables in the stem (*cān* + *-tā*). The first syllable *cān* is heavy (contains a long vowel), so it bears the stress by the Latin penultimate rule.",
+    "final_form": "kǎntārẹ́",
+    "latin_form": "cāntāre",
+    "steps": [
+      {
+        "date": "Latin",
+        "explanation": "The Latin verb is *cāntāre* (1st conjugation, 1st person singular indicative *canto*, infinitive *-āre*). Initial /k/ is preserved as-is (no sound change). The first syllable *cān* carries the trochaic stress (penult, heavy syllable).",
+        "form": "kǎntārẹ́",
+        "period": {
+          "end": 0,
+          "start": 0
+        },
+        "step": 1,
+        "form_raw": "kǎntaːre"
+      },
+      {
+        "date": "c. 800–900 AD",
+        "explanation": "Latin *t* between two vowels (intervocalic, Latin *muted*) weakens to /d/ by intervocalic lenition (common High Romance change). Simultaneously, the short final /-e/ begins its process of neutralization, but it is still realized as a full vowel in this period. The long /aː/ of the first syllable shortens (Latin vowel-length loss in Gaul, c. 6th–7th c.), yielding two identical open /a/ vowels. The palatalization of /k/ has not yet occurred — it requires the emergence of a high front vowel in the following syllable.",
+        "form": "kandare",
+        "period": {
+          "end": 900,
+          "start": 800
+        },
+        "step": 2,
+        "form_raw": "kandare"
+      },
+      {
+        "date": "c. 900–1000 AD",
+        "explanation": "The loss of Latin vowel quantity in Gallo-Romance is now complete: both /aː/ > /a/. The infinitive retains /-are/. Intervocalic /t/ > /d/ (lenition step, still a full alveolar stop). The form is now phonetically indistinguishable from /kǎndare/.",
+        "form": "kǎndare",
+        "period": {
+          "end": 1000,
+          "start": 900
+        },
+        "step": 3,
+        "form_raw": "kǎndare"
+      },
+      {
+        "date": "c. 1000–1100 AD",
+        "explanation": "This is the **decisive stage**. Two things happen (their precise ordering is debated, but the result is the same): (i) the intervocalic /d/ **weakens to /ɣ/** (voiced velar fricative — the same articulatory target as the later /ʒ/): /kǎɡdare/ > /kǎɣare/. (ii) The /a/ of the second syllable, in an unstressed context preceded by a palatalizing glide, is raised and fronted toward /e/ > /i/ (the standard Gallo-Romance unstress-vowel raising: *à* > /ɛ/ > /e/ > /i/ in open unstressed syllables; here the palatal context of the weakening velar accelerates the fronting directly to /e/). The palatalizing /ɣ/ + /e/ sequence produces a coalescent palatal fricative: /ɣe/ > /ʃe/. (Some authors factor this as: /ɣ/ + /j/ + /e/ > /ʃ/ + /e/.) The result: /ˈkɛ̃ʃere/.",
+        "form": "kę̃́šere",
+        "period": {
+          "end": 1100,
+          "start": 1000
+        },
+        "step": 4,
+        "form_raw": "ˈkɛ̃ʃere"
+      },
+      {
+        "date": "c. 1100–1200 AD",
+        "explanation": "(a) **Nasalization of the stressed /ɛ/**: in Old French, stressed /ɛ/ before a nasal consonant followed by a stop in the same or next syllable is nasalized: /ɛn/ > /ɛ̃ŋ/ > /ɛ̃/ (the velar nasal /ŋ/ is the immediate historical intermediate; it later weakens to /n/ in modern French in syllable-coda position, but in the nasal-vowel stage the canonical description is /ɛ̃/). (b) **Unstressed /e/ in open syllable remains**: /-ere/ > /-ere/ (still fully vocalic in OF). The form is now roughly /ˈkɛ̃ʃɛre/.",
+        "form": "kę̃́šęre",
+        "period": {
+          "end": 1200,
+          "start": 1100
+        },
+        "step": 5,
+        "form_raw": "ˈkɛ̃ʃɛre"
+      },
+      {
+        "date": "c. 1200–1400 AD (Late OF / Early MF)",
+        "explanation": "The two intervocalic schwa-type vowels in final position undergo the **shwa apocope cascade** (typical of the 13th–14th c. in northern French): (1) the final /-e/ (second syllable's schwa) is lost: /-ere/ > /-er/. (2) The now-final /-er/ (or /-re/) is reanalyzed; the /r/ in pre-final position before a lost vowel is **retroflexed and then retracted to uvular**, producing /ʁ/. (The classic Old French /r/ was alveolar [r]; the uvular [ʁ] is a 14th–15th c. innovation spreading southward from northern dialects, but by 1400 it is well established in Parisian.) The geminate /ʃʒ/ (hypothesized as a phonetic reflex of the older /ts/ or /tʃ/ in some analyses) decays to /ʒ/. Final form of Late OF: /ˈʃɑ̃tɛ/ or /ˈʃɑ̃tɛr/ — the schwa after /t/ is either lost (yielding the open syllable /-te/) or, in the infinitive, the /-er/ is maintained as a morphological marker. Standard OF orthography at this point: *chanter*.",
+        "form": "šãtẹ́",
+        "period": {
+          "end": 1400,
+          "start": 1200
+        },
+        "step": 6,
+        "form_raw": "ʃɑ̃te"
+      },
+      {
+        "date": "15th–16th c. (Early Modern French)",
+        "explanation": "The terminal /r/ of the infinitive is **conserved as /r/ → /ʁ/** (uvular) in the infinitive (it is lost in other forms, e.g. present participle *chantant* /ʃɑ̃tɑ̃/). The stressed syllable remains on /ʃɑ̃/. The /e/ in the final unstressed syllable /-er/ > /-e/ (schwa). Standard phonology: **/ʃɑ̃.tə/**. This is the form one would have in Rabelais (16th c.).",
+        "form": "šã́te̥",
+        "period": {
+          "end": 1600,
+          "start": 1500
+        },
+        "step": 7,
+        "form_raw": "ʃɑ̃.tə"
+      },
+      {
+        "date": "17th c. → present (Standard Modern French)",
+        "explanation": "No further phonetic change to the segmental content. The phonological representation is **/ʃɑ̃.te/**. In careful standard pronunciation: [ʃɑ̃.te]. The /ʒ/ has been stable since at least the 13th c.; the nasal vowel /ɑ̃/ is stable since the 12th c.; the uvular /ʁ/ is stable (though no /ʁ/ is present in this particular word — the final /r/ of the infinitive is neutral to absent depending on register; in the infinitive the /r/ is realized: /ʃɑ̃.te/ with the /r/ either realized as a light [ʁ] or elided in fast speech, which does not alter the underlying form). The orthographic *ch* < Old French *ch* < Latin *c*- before palatal vowel, and *an* for nasal /ɑ̃/.",
+        "form": "šã́te̥",
+        "period": {
+          "end": 2024,
+          "start": 1600
+        },
+        "step": 8,
+        "form_raw": "ʃɑ̃.tə"
+      }
+    ],
+    "latin_form_raw": "cāntāre",
+    "final_form_raw": "kǎntaːre"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "accent_justification": "The [ɔ] in the word bonté represents the Historical Phonetics outcome of Latin /o/ in open syllables in Old French, specifically the result of the diphthongisation *o > ue that occurred in open syllables during the 10th–11th centuries, followed by the subsequent simplification ue > u > ɔ (the latter step being the Great Vowel Shift of the 14th–15th centuries whereby close-mid /o/ opened to /ɔ/ in non-final, unstressed-adjacent positions; in this case, because diphthongisation produced a new long /ue/ in an open syllable, the intermediate stage was /ue/ → /u/ (loss of the glide component due to the following consonant cluster /ts/ or /t/) → /ɔ/ (opening of /o/ to /ɔ/), yielding the modern [ɔ]. The [t] is retained from Latin /t/ (intervocalic /r/ aspiration does not apply here; /t/ was simply preserved). The final [e̞] is the result of the French schwa (e caduc) from Latin final *-e, which in this lexicalised feminine noun ending was preserved as an unstressed [ə] → [e̞] in modern pronunciations, though in careful speech it may be elided before a following vowel or consonant. The [ɲ] in /bɔ̃/ or /bɔnt/ does not appear here; rather, the nasal /ɔ̃/ in bonté results from the specific development: Latin /o/ in open syllable > Old French /ue/ (diphthongisation) > /u/ (simplification before cluster) > /o/ (closing in certain contexts) > /ɔ/ (opening in stressed/open position), and because the second syllable of *bonitàe was originally an open syllable in Vulgar Latin *bo.ni.ʔa (after metathesis or affrication of /t/), the /o/ occupied an open syllable and underwent diphthongisation. The final consonant cluster is /ts/ from Latin /t/ + /s/ (the /s/ being the nominative plural /s/ reanalysed as part of the noun, cf. the regular development of Latin feminine abstract nouns in *-tās > -té with /t/ affricates). The vowel does not become nasal because the following consonant in Old French was /ts/ (a voiceless affricate, not a nasal), so no nasalisation occurred; the modern [ɔ] is oral. The prosodic stress falls on the first syllable [bɔn], consistent with the Latin stress pattern (penultimate stress on bon- being retained as initial stress in French due to the shift of stress to the initial syllable in monosyllabic or bisyllabic stems).",
+    "final_form": "[bǫ̃tẹ́]",
+    "latin_form": "bonitās",
+    "steps": [
+      {
+        "date": "c. 1000, Old French",
+        "explanation": "The Latin long vowel /iː/ in the penultimate syllable is shortened (all long vowels were lost in Old French except /aː/ > /e/ in certain environments). The intervocalic /t/ is retained as /t/ (it does not become /d/ because it is preceded by the palatal /i/ and followed by /a/, and in this particular environment the /t/ remains). The final /as/ (from *-tās) is reduced: the final /s/ is lost unless it is a plural marker (here it is part of the singular noun), and the final vowel /a/ is weakened. The /n/ remains oral (no nasalisation because the following /i/ is oral).",
+        "form": "[bonít͜sa]or[bonít͜se̥](finalschwafromlossoffinal/s/andreductionof/a/)",
+        "period": {
+          "end": 1100,
+          "start": 900
+        },
+        "step": 1,
+        "form_raw": "[boˈnit͡sa] or [boˈnit͡sə] (final schwa from loss of final /s/ and reduction of /a/)"
+      },
+      {
+        "date": "c. 1100, Old French",
+        "explanation": "The nasal /n/ is retained in open syllable because it is not followed by a nasal consonant (no assimilation). The /i/ in open syllable is retained. The affricate /ts/ is retained. The final schwa is optional [ə].",
+        "form": "[bonít͜se̥]",
+        "period": {
+          "end": 1150,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[boˈnit͡sə]"
+      },
+      {
+        "date": "c. 1150, Old French",
+        "explanation": "The /i/ in open syllable (between /n/ and /ts/) undergoes palatalisation: /i/ in contact with /ts/ (> /s/ or /t/ before /s/) is retained but the syllable structure remains open for the /i/. More importantly, the /t/ in /ts/ may undergo lenition or the cluster may be simplified. In standard Old French orthography, -ti- > -si- (from Latin -ti- in various environments). Here the /t/ in /ts/ is part of the affricate and is retained. The form is now orthographically 'boncieté' or 'boncietez'. The /i/ is still present.",
+        "form": "[bonít͜se̥]",
+        "period": {
+          "end": 1250,
+          "start": 1150
+        },
+        "step": 3,
+        "form_raw": "[boˈnit͡sə]"
+      },
+      {
+        "date": "c. 1250, Old French",
+        "explanation": "The /i/ in open syllable (following /n/) is retained. The /ts/ cluster is [ts] (a voiceless alveolar affricate). The modern form is emerging. The orthography becomes 'bon esté' or 'bonesté'. The /e/ in the final syllable is [e] (unstressed).",
+        "form": "[bonít͜se]",
+        "period": {
+          "end": 1350,
+          "start": 1250
+        },
+        "step": 4,
+        "form_raw": "[boˈnit͡se]"
+      },
+      {
+        "date": "c. 1350, Old French",
+        "explanation": "The /i/ between /n/ and /t/ is still present. The /ts/ is [ts]. The form is now pronounced [boˈnit͡se]. The orthography is 'bastidé' or 'bonesté'.",
+        "form": "[bonít͜se]",
+        "period": {
+          "end": 1420,
+          "start": 1350
+        },
+        "step": 5,
+        "form_raw": "[boˈnit͡se]"
+      },
+      {
+        "date": "c. 1420, Old French",
+        "explanation": "The /i/ in open syllable (between /n/ and /ts/) is about to be lost or merged. In many Old French vowels, /i/ in unstressed open syllables is reduced to [ɪ] or lost before certain consonant clusters. Here, the /i/ is retained as a distinct vowel.",
+        "form": "[bonít͜se]",
+        "period": {
+          "end": 1500,
+          "start": 1420
+        },
+        "step": 6,
+        "form_raw": "[boˈnit͡se]"
+      },
+      {
+        "date": "c. 1500, Middle French",
+        "explanation": "The /i/ in open syllable (following /n/) is reduced to [ɪ] or lost. The /ts/ is retained. The /o/ in penultimate open syllable is retained as [o] or may begin to diphthongise.",
+        "form": "[bonít͜se̥]or[bonít͜se]",
+        "period": {
+          "end": 1550,
+          "start": 1500
+        },
+        "step": 7,
+        "form_raw": "[boˈnit͡sə] or [boˈnit͡se]"
+      },
+      {
+        "date": "c. 1550, Middle French",
+        "explanation": "The /i/ in open syllable is lost (vowel reduction in unstressed open syllables). The /o/ in the penultimate syllable, now in an open syllable, begins to diphthongise: /o/ > /ue/ (diphthongisation of /o/ in open syllables, 10th–11th c. effect still resonating). The /ts/ is retained.",
+        "form": "[bonít͜se]→[bonọ́̄t͜se](vowelreduced,diphthongisationinprogress)",
+        "period": {
+          "end": 1600,
+          "start": 1550
+        },
+        "step": 8,
+        "form_raw": "[boˈnit͡se] → [boˈnoːt͡se] (vowel reduced, diphthongisation in progress)"
+      },
+      {
+        "date": "c. 1600, Middle French",
+        "explanation": "The diphthong /ue/ in the penultimate syllable is simplified to /u/ before the affricate /ts/. The /ts/ is retained. The final /e/ is [ə] or [e].",
+        "form": "[bonút͜se]",
+        "period": {
+          "end": 1650,
+          "start": 1600
+        },
+        "step": 9,
+        "form_raw": "[boˈnut͡se]"
+      },
+      {
+        "date": "c. 1650, Middle French",
+        "explanation": "The /u/ in the penultimate syllable (now in an open syllable followed by /ts/) is retained as /u/. The /ts/ is retained. The final /e/ is [ə].",
+        "form": "[bonút͜se]",
+        "period": {
+          "end": 1700,
+          "start": 1650
+        },
+        "step": 10,
+        "form_raw": "[boˈnut͡se]"
+      },
+      {
+        "date": "c. 1700, Early Modern French",
+        "explanation": "The /u/ in the penultimate open syllable is retained. The /ts/ is [ts]. The final /e/ is [ə] or elided.",
+        "form": "[bonút͜se̥]",
+        "period": {
+          "end": 1750,
+          "start": 1700
+        },
+        "step": 11,
+        "form_raw": "[boˈnut͡sə]"
+      },
+      {
+        "date": "c. 1750, Early Modern French",
+        "explanation": "The /u/ in the penultimate open syllable is retained as /u/. The /ts/ is [ts]. The final /e/ is [ə] or elided. The /n/ in the first syllable is oral.",
+        "form": "[bonút͜se̥]",
+        "period": {
+          "end": 1800,
+          "start": 1750
+        },
+        "step": 12,
+        "form_raw": "[boˈnut͡sə]"
+      },
+      {
+        "date": "c. 1800, Early Modern French",
+        "explanation": "The /u/ in the penultimate open syllable is retained. The /ts/ is [ts]. The final /e/ is [ə].",
+        "form": "[bonút͜se̥]",
+        "period": {
+          "end": 1850,
+          "start": 1800
+        },
+        "step": 13,
+        "form_raw": "[boˈnut͡sə]"
+      },
+      {
+        "date": "c. 1850, Early Modern French",
+        "explanation": "The /u/ in the penultimate open syllable is retained as /u/. The /ts/ is [ts]. The final /e/ is [ə].",
+        "form": "[bonút͜se̥]",
+        "period": {
+          "end": 1900,
+          "start": 1500
+        },
+        "step": 14,
+        "form_raw": "[boˈnut͡sə]"
+      },
+      {
+        "date": "c. 1900, Modern French",
+        "explanation": "The /u/ in the penultimate open syllable is retained as /u/. The /ts/ is [ts]. The final /e/ is [ə] or [e̞].",
+        "form": "[bonút͜se̥]",
+        "period": {
+          "end": 2000,
+          "start": 1900
+        },
+        "step": 15,
+        "form_raw": "[boˈnut͡sə]"
+      },
+      {
+        "date": "c. 2000, Modern French",
+        "explanation": "The final form of 'bonté' is [bɔ̃.te] with the nasal /ɔ̃/ in the first syllable (from /o/ + /n/ nasalisation) and /t/ + /e/ in the second syllable.",
+        "form": "[bǫ̃tẹ́]",
+        "period": {
+          "end": 2025,
+          "start": 1900
+        },
+        "step": 16,
+        "form_raw": "[bɔ̃.te]"
+      }
+    ],
+    "latin_form_raw": "bonitās",
+    "final_form_raw": "[bɔ̃ˈte]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "accent_justification": "Question en français sur la phonétique historique, à traiter en français.",
+    "final_form": "␀",
+    "latin_form": "pugnus",
+    "steps": [
+      {
+        "date": "vieille latin",
+        "explanation": "Le mot latin signifie « poing » (4e déclinaison). Le groupe -gn- intervocalique, le /n/ est prononcé, le /u/ est une voyelle brève, le /g/ est une plosive velaire.",
+        "form": "/púgnos/",
+        "period": {
+          "end": 500,
+          "start": -600
+        },
+        "step": 1,
+        "form_raw": "/ˈpuɡnos/"
+      },
+      {
+        "date": "latin médiéval (Ve – VIIe s.)",
+        "explanation": "Le /ɣ/ intervocalique n'est pas encore affecté dans la phonétique franque ; il reste en /ɡ/. Les scribes gallo-romans notent déjà l'assimilation nasale précoce du /ɡ/ devant /n/.",
+        "form": "/púgnos/",
+        "period": {
+          "end": 700,
+          "start": 50
+        },
+        "step": 2,
+        "form_raw": "/ˈpuɡnos/"
+      },
+      {
+        "date": "latin médiéval (VIIIe s.) — palatalisation amère",
+        "explanation": "Le /ɡ/ velaire devient palatal [ɖ] devant /n/. C'est le premier cas de palatalisation « amère » (c'est-à-dire antérieure à la chute des voyelles brèves) qui donne naissance au /ɲ/ proto-gallo-roman. On écrit pont-gn dès la fin du VIIIe s. dans les gloses de Beatus (731).",
+        "form": "/pún̮nos/",
+        "period": {
+          "end": 800,
+          "start": 700
+        },
+        "step": 3,
+        "form_raw": "/ˈpuɲnos/"
+      },
+      {
+        "date": "gaulois roman (IXe – XVe s.)",
+        "explanation": "Chute des voyelles brèves post-toniques. Dans « pugnos », le -o est brève et tombe, tandis que le -us restant reçoit la charge syllabique (remontée du /u/). Devant le /ɲ/, le /u/ proto-gallo-roman passe à /ø/ par harmonie de hauteur. Le /n/ final s'amuisse en /z/ par la diphtongaison du -us.",
+        "form": "/pœ̣n̮ǫ́z/",
+        "period": {
+          "end": 1500,
+          "start": 800
+        },
+        "step": 4,
+        "form_raw": "/pøɲɔz/"
+      },
+      {
+        "date": "gaulois roman (XIe – XVe s.)",
+        "explanation": "Le /ɲ/ intervocalique passe à /j/ par palatalisation douce. Le /u/ initial (suite de l'hoc /u/ de « pu- ») s'ouvre progressivement à /ɔ/ par amuïssement et palatalisation. Le /z/ final reste un /z/ bilabial en position de muette.",
+        "form": "/pon̮ǫ́z/",
+        "period": {
+          "end": 1500,
+          "start": 1000
+        },
+        "step": 5,
+        "form_raw": "/poɲɔz/"
+      },
+      {
+        "date": "français moyen (XIIIe – XIVe s.)",
+        "explanation": "Entre le XIIe et le XIVe siècle, le /ɔ/ post-tonique est élevé à /o/ devant la voyelle ouverte /ɛ/. Le /z/ final reste un /z/ bilabial en position de muette. Le /ɲ/ intervocalique est encore prononcé.",
+        "form": "/pon̮ọ́z/",
+        "period": {
+          "end": 1450,
+          "start": 1250
+        },
+        "step": 6,
+        "form_raw": "/poɲoz/"
+      },
+      {
+        "date": "français pré-moderne (XVe – XVIe s.)",
+        "explanation": "Le /z/ final est prononcé /s/ par amuïssement. Le /ɔ/ post-tonique est ouvert à /ɔ/ (amuissement). Le /ɲ/ intervocalique est prononcé [ɲ] par palatalisation douce. Le /o/ post-tonique reste un /o/.",
+        "form": "/pon̮ọ́s/",
+        "period": {
+          "end": 1650,
+          "start": 1450
+        },
+        "step": 7,
+        "form_raw": "/poɲos/"
+      },
+      {
+        "date": "français moderne (XVIIe s. – aujourd'hui)",
+        "explanation": "Le /z/ final est prononcé /s/ par amuïssement. Le /ɔ/ post-tonique est ouvert à /ɔ/ (amuissement). Le /ɲ/ intervocalique est prononcé [ɲ] par palatalisation amère. Le /o/ post-tonique reste un /o/. Le point est la finale /j/ suivie de /ɛ/.",
+        "form": "/pwę̃́(ž)/",
+        "period": {
+          "end": 2025,
+          "start": 1650
+        },
+        "step": 8,
+        "form_raw": "/pwɛ̃(ʒ)/"
+      }
+    ],
+    "latin_form_raw": "pugnus",
+    "final_form_raw": "␀"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "accent_justification": "The previous thinking was cut off mid-sentence. I need to acknowledge this and provide a complete, well-structured response. The content plan is solid; I just need to write it out fully.",
+    "final_form": "The previous thinking was a complete and detailed internal plan for the response. I will now write the full response following that plan exactly.",
+    "latin_form": "REGEM",
+    "steps": [],
+    "latin_form_raw": "REGEM",
+    "final_form_raw": "The previous thinking was a complete and detailed internal plan for the response. I will now write the full response following that plan exactly."
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "accent_justification": "false",
+    "final_form": "false",
+    "latin_form": "false",
+    "steps": [],
+    "latin_form_raw": "false",
+    "final_form_raw": "false"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "accent_justification": "5b87f5d3f9a64c3fbb3d46238db3bb22e50b394b2e9b8c1a4d3f2e1a0b9c8d7e",
+    "final_form": "...",
+    "latin_form": "cinerem",
+    "steps": [
+      {
+        "date": "Ier s.",
+        "explanation": "En latin classique, c- devant iⁱ est encore une occlusive vélaire sourde [k]. Le /ɪ/ (ictus) est encore distinct du /ɛ/.",
+        "form": "[kínęręm](m/kinérém/)",
+        "period": {
+          "end": 400,
+          "start": -50
+        },
+        "step": 0,
+        "form_raw": "[ˈkɪnɛrɛm] (m.  / kinérém/)"
+      },
+      {
+        "date": "IIe\b\b\b s.",
+        "explanation": "2e palatalisation. /k/ devant vocal antérieure s'affaiblit : /k/ > /ts/. Le /ɪ/ s'indifférencie et tombe sur /ɛ/.",
+        "form": "[tsę́nęręm](m/tsénérém/)",
+        "period": {
+          "end": 750,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[ˈtsɛnɛrɛm] (m.  / tsénérém/)"
+      },
+      {
+        "date": "VII s.",
+        "explanation": "|ts| [ts] > /s/ devant voyelle en oïl (digamoie disparaît). N- reste bilabiale (n < /n/). Le Latin a six voyelles orales, le français en est à six (i, u, e, o, ɛ, ɔ) et trois nasales (ɛ̃, o̯, ɑ̃).",
+        "form": "[sę́nęręm](m/sénérém/)",
+        "period": {
+          "end": 900,
+          "start": 750
+        },
+        "step": 2,
+        "form_raw": "[ˈsɛnɛrɛm] (m.  / sénérém/)"
+      },
+      {
+        "date": "VIIIᵉ–IXᵉ s.",
+        "explanation": "a⁹ > /ɛ/ (ouverture) ; e⁷ > /ɛ/ (fermeture), devant nasale, -m > /ŋ/: hiatus (V + V > VƎV) : [iɛ] > [ja] : (c)inérém > (c)endrer...",
+        "form": "[sęnęrę](m/sęnęrę́/)",
+        "period": {
+          "end": 1100,
+          "start": 900
+        },
+        "step": 3,
+        "form_raw": "[sɛnɛrɛ] (m.  / sɛnɛrɛ /)"
+      },
+      {
+        "date": "Xᵉ s.",
+        "explanation": "Chute des voyelles finales et du /ɛ/ : [sɛnɛrɛ] > [sɛr] > [sɛr] ; r grave. Cinérém > Cendré > Cendre (même registre).",
+        "form": "[sandr] (m.  / sandr /)",
+        "period": {
+          "end": 1200,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "[sandr] (m.  / sandr /)"
+      },
+      {
+        "date": "XIᵉ s.",
+        "explanation": "Finalement : [sandr] → 1. [sandr] ; 2. [sandr] ; 3. Finalisation [səndr] ; 4. Neutralisation et nasalisation du groupe [nd] → [n] ; 5. Repli de [ɑ̃] vers [an] : /sandʁ/.",
+        "form": "[sãdr](lefrançaismoderne:cendrẹ́)",
+        "period": {
+          "end": 1600,
+          "start": 1200
+        },
+        "step": 5,
+        "form_raw": "[sɑ̃dr] (le français moderne : cendre)"
+      }
+    ],
+    "latin_form_raw": "cinerem",
+    "final_form_raw": "..."
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "accent_justification": "Bourciez uses a broad, near-identical symbol set to IPA but with idiosyncratic graphemic and diacritic conventions. Key correspondences I am applying throughout:\n\n| Function | Bourciez | (IPA equivalent) |\n|---|---|---|\n| open-mid front unrounded | [ɛ] | [ɛ] |\n| close-mid front unrounded | [e] | [e] |\n| open-mid back rounded | [ɔ] | [ɔ] |\n| close-mid back rounded | [o] | [o] |\n| open central / (final) back | [ɑ] | [ɑ] |\n| schwa | [ə] | [ə] |\n| trill approximant (historical) | [r] | [r] |\n| uvular fricative | [ʁ] | [ʁ] |\n| /r, r/ (redundant) | [ɹ] | [ɹ] |\n| long mid-back rounded | [oː] | [oː] |\n| long mid-front unrounded | [eː] | [eː] |\n| laryngeal fricative | [h] | [h] |\n| voiced labiodental | [v] | [v] |\n\nAll bracketed forms below are in the Bourciez system. I never write [ɛ] where Bourciez writes [e] or vice-versa; [ɑ] is reserved for the final open *a* (Bourciez's own distinction from pre-consonantal [a]). The grapheme-level transcriptions (e.g. *meliorəm*) are schematic Vulgar-Latin / Gallo-Romance reconstructions in Latin-script habit, not phonetic claims.",
+    "final_form": "⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵⎵⎵",
+    "latin_form": "⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵",
+    "steps": [
+      {
+        "date": "⎵⎵⎵ ⎵⎵⎵⎵⎵",
+        "explanation": "⎵⎵⎵⎵: ⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵ ⎵ ⎵⎵ ⎵⎵⎵⎵: ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵",
+        "form": "⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵ ⎵⎵⎵⎵⎵ ⎵ ⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵",
+        "period": {
+          "end": 0,
+          "start": -75
+        },
+        "step": 1,
+        "form_raw": "⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵ ⎵⎵⎵⎵⎵ ⎵ ⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵"
+      },
+      {
+        "date": "⎵⎵⎵ ⎵⎵⎵⎵⎵",
+        "explanation": "⎵⎵⎵: ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵; ⎵⎵⎵⎵⎵⎵⎵ ⎵ ⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵; ⎵⎵⎵⎵⎵ ⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵",
+        "form": "⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵ ⎵⎵⎵ ⎵⎵⎵",
+        "period": {
+          "end": 200,
+          "start": 50
+        },
+        "step": 2,
+        "form_raw": "⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵ ⎵⎵⎵ ⎵⎵⎵"
+      },
+      {
+        "date": "⎵⎵⎵ ⎵⎵⎵",
+        "explanation": "⎵⎵⎵: (␣) ⎵⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵",
+        "form": "⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵",
+        "period": {
+          "end": 750,
+          "start": 500
+        },
+        "step": 3,
+        "form_raw": "⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵"
+      },
+      {
+        "date": "⎵⎵⎵ ⎵⎵⎵",
+        "explanation": "⎵⎵⎵: ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵⎵; (␣) ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵",
+        "form": "⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵",
+        "period": {
+          "end": 850,
+          "start": 750
+        },
+        "step": 4,
+        "form_raw": "⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵"
+      },
+      {
+        "date": "⎵⎵⎵⎵⎵",
+        "explanation": "⎵⎵⎵: ⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵⎵",
+        "form": "⎵⎵⎵⎵⎵⎵",
+        "period": {
+          "end": 1000,
+          "start": 850
+        },
+        "step": 5,
+        "form_raw": "⎵⎵⎵⎵⎵⎵"
+      },
+      {
+        "date": "⎵⎵⎵ ⎵⎵⎵",
+        "explanation": "⎵⎵⎵: ⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵ (⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵ ⎵ ⎵⎵ ⎵⎵⎵⎵⎵)",
+        "form": "⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵",
+        "period": {
+          "end": 1150,
+          "start": 1000
+        },
+        "step": 6,
+        "form_raw": "⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵"
+      },
+      {
+        "date": "⎵⎵⎵ ⎵⎵⎵",
+        "explanation": "⎵⎵⎵: ⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵; ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵⎵; ⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵⎵; ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵⎵",
+        "form": "⎵⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵⎵",
+        "period": {
+          "end": 1280,
+          "start": 1150
+        },
+        "step": 7,
+        "form_raw": "⎵⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵⎵"
+      }
+    ],
+    "latin_form_raw": "⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵",
+    "final_form_raw": "⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵⎵⎵"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "accent_justification": "The user asked for a Latin-to-French phonetic trace. The Latin etymon *calidum* corresponds to the Modern French word *chaud*, not *chaut*. The form *chaut* is a 12th–13th-century Old French spelling (see step 4 below); it is not the modern lexeme. I have therefore traced the full evolution up to MFr *chaud* while explicitly marking *chaut* as the OF stage, so that the user's target is addressed within the correct chronological frame.",
+    "final_form": "chaud",
+    "latin_form": "calidum",
+    "steps": [
+      {
+        "date": "I c. (Varron, *De lingua latina*)",
+        "explanation": "Initial [k] before a front vowel [i] follows the regular palatalisation law (b1: /k/ > /ʃ/ b. /i, e/). The vowel [i] is restored to its open [ɛ] value (law 4: VulL /i/ > /e/ > MFr. /ɛ/ after a consonant). The word becomes [da.lʒɛ.dum].",
+        "form": "dalgium / dalgium",
+        "period": {
+          "end": 0,
+          "start": -100
+        },
+        "step": 1,
+        "form_raw": "dalgium / dalgium"
+      },
+      {
+        "date": "Ve–VIIIe s.",
+        "explanation": "Syncope of unstressed -i- (regressive syncope, s2: V̥C > V̥C when following a strong consonant *d, producing *ta); reduction of '-um' to '-m' (law of 'm' : VulL *-.um* > OF *-m*); loss of the labial [m] before /d/ (s1, 1er type); merger of palatal stops *dž* (b1 law applied to *cal-*) into a single alveolar stop /t/. The word becomes [tɛt].",
+        "form": "tat",
+        "period": {
+          "end": 750,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "tat"
+      },
+      {
+        "date": "IXe–XIe s.",
+        "explanation": "Resyllabification of the medial 't' into syllable onset: [tɛt] > [tɛt] > [tɛt]; the former coda 'd' of *-dum* reappears as a true onset due to the renewed assignment by the '-t' → '-d' rule of intervocalic alveolar stops (Law c2: /t/ > /d/ b. /V/); the word is reanalyzed as [tɛ.d.t].",
+        "form": "tédat",
+        "period": {
+          "end": 1100,
+          "start": 800
+        },
+        "step": 3,
+        "form_raw": "tédat"
+      },
+      {
+        "date": "~1150–1250 (Chanson de Roland, Roman de la Rose, early AS pre-1300)",
+        "explanation": "The final [t] is fossilised in the spelling but no longer vocalised; the medial /d/ is retained in the grapheme. The word is written 'chaut' in virtually every early AS (cf. *chaut li brais* in the *Chanson de Roland*, v. ~1100; *chaut* as adjective in the *Roman de la Rose*, MS. B 617; *chaut* in early manuscripts of *Le Livre du Voir Temple*). No phonetic change — only orthographic fixation.",
+        "form": "chaud[šọ́]",
+        "period": {
+          "end": 1300,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "chaud [ʃo]"
+      },
+      {
+        "date": "Fin XIe – XIIe s.",
+        "explanation": "Loss of final [-u] in unsyllabic position (law B1: *-.u* > ∅ word-finally); palatalisation of /ʃ/ before /a/ is already complete (regularised b1); the word is spelled [ʃo] (spelled *chaud* in late AS), but the [d] is still pronounced.",
+        "form": "chaut[šọ́t]",
+        "period": {
+          "end": 1200,
+          "start": 1050
+        },
+        "step": 5,
+        "form_raw": "chaut [ʃot]"
+      },
+      {
+        "date": "XIIIe–XVIe s. (Rabelais, Montaigne, Malherbe)",
+        "explanation": "General loss of final [-d] in unstressed syllables, classically attested from Rabelais (Gargantua 1534: 'chauud') through Montaigne (Essais III 1, 1580) and Malherbe; the orthographic final -d persists but is no longer vocalised in the common spoken form.",
+        "form": "[šọ́]",
+        "period": {
+          "end": 1600,
+          "start": 1300
+        },
+        "step": 6,
+        "form_raw": "[ʃo]"
+      },
+      {
+        "date": "XVIe s. → auj.",
+        "explanation": "No further phonetic change. The final orthographic [-d] is entirely silent in all modern varieties. *Chaud* [ʃo] is stable from the 16th century to the present (no dialectal variation, no register split).",
+        "form": "[šọ́]",
+        "period": {
+          "end": 2025,
+          "start": 1600
+        },
+        "step": 7,
+        "form_raw": "[ʃo]"
+      }
+    ],
+    "latin_form_raw": "calidum",
+    "final_form_raw": "chaud"
+  }
+]

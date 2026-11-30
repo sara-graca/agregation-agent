@@ -1,0 +1,9 @@
+{
+  "name": "02_prompt-english",
+  "based_on": "01_ipa-conversion",
+  "change": "instructions in English instead of French",
+  "output": "runs",
+  "provider": "groq",
+  "prompt": "v1-en",
+  "convert_ipa": true
+}
