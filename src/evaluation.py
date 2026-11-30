@@ -1,22 +1,28 @@
 """
-Evaluator for Bourciez phonetic transcriptions and diachronic transformation chains against agrégation jury corrections.
-Doesn't account for the qualitative description of the transformations.
+Evaluates a predicted phonetic derivation (Latin etymon > ... > modern French)
+against the agrégation jury's answer. The jury's explanations are not evaluated here.
 
-Implements:
-  1. Shared Normalization Layer (NFD + per-unit diacritic sorting, asymmetric
-     vowel quantity, optional -(m)/-m, tie bars, and parenthesized segments).
-  2. Part 1 (score_etymon): Levenshtein unit alignment + deduction-based
-     scoring from 1.00 (no hard 0.00 gates).
-  3. Part 2 (score_transformations): 1-to-1 optimal step alignment +
-     weighted Recall/Order/Precision/Final-Form scoring minus notation
-     deductions.
+- Forms are compared letter by letter after Unicode normalisation: the order of
+  stacked diacritics does not matter and an omitted vowel length is accepted.
+- Etymon: starts at 1.00 and loses points for each error (stress, letters,
+  quantity, brackets, IPA symbols).
+- Steps: each predicted step is paired with at most one gold step (any accepted
+  form counts; repeated consecutive forms count once). From these pairs come recall,
+  precision, order, final form (also checked against `final_form`) and dates, a
+  weighted score, and exact-match recall/precision.
+- Every predicted step gets tags naming its errors (stress, ipa_symbol, ...).
+
+Usage (each file may hold a list of entries or a single entry):
+    python bourciez_evaluator.py dev.json predictions.json
 """
 
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 import itertools
+import json
+import sys
 import re
 import unicodedata
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Optional, Tuple, Union
 
 from scipy.optimize import linear_sum_assignment
 
@@ -60,6 +66,7 @@ class EtymonScoreResult:
     stress_ok: bool = True
     has_brackets: bool = True
     has_ipa: bool = False
+    tags: List[str] = field(default_factory=list)
 
 
 @dataclass
@@ -73,6 +80,11 @@ class TransformationScoreResult:
     matches: List[Tuple[int, int, float]] = field(default_factory=list)
     deductions: List[str] = field(default_factory=list)
     warnings: List[str] = field(default_factory=list)
+    exact_recall: float = 0.0
+    exact_precision: float = 0.0
+    date_accuracy: Optional[float] = None
+    steps: List[dict] = field(default_factory=list)
+    missing_gold_steps: List[int] = field(default_factory=list)
 
 
 # Shared Normalization & Parsing
@@ -303,6 +315,7 @@ def score_etymon(pred: str, ref: str) -> EtymonScoreResult:
         stress_ok=stress_ok,
         has_brackets=has_brackets,
         has_ipa=has_ipa,
+        tags=step_error_tags(pred, ref),
     )
 
 
@@ -370,7 +383,13 @@ def step_similarity(pred_step: str, ref_step: str) -> float:
     return 0.0
 
 
-def score_transformations(preds: List[str], refs: List[str]) -> TransformationScoreResult:
+def score_transformations(
+    preds: List[str],
+    refs: List[Union[str, List[str]]],
+    gold_final_form: Optional[str] = None,
+    pred_periods: Optional[List[Optional[dict]]] = None,
+    ref_periods: Optional[List[Optional[dict]]] = None,
+) -> TransformationScoreResult:
     """
     Score a predicted transformation chain against a golden reference chain.
     Base score (0.00 - 1.00):
@@ -402,7 +421,7 @@ def score_transformations(preds: List[str], refs: List[str]) -> TransformationSc
     # Optimal 1-to-1 matching via Hungarian algorithm
     matches: List[Tuple[int, int, float]] = []
     if n_p > 0:
-        sim_matrix = [[step_similarity(preds[i], refs[j]) for j in range(n_r)] for i in range(n_p)]
+        sim_matrix = [[best_similarity(preds[i], refs[j]) for j in range(n_r)] for i in range(n_p)]
         cost_matrix = [[0.0] * n_r for _ in range(n_p)]
         for i in range(n_p):
             for j in range(n_r):
@@ -443,7 +462,10 @@ def score_transformations(preds: List[str], refs: List[str]) -> TransformationSc
         order = in_order / total_pairs
 
     precision = len(matches) / n_p if n_p > 0 else 0.0
-    final_form = step_similarity(preds[-1], refs[-1]) if n_p > 0 else 0.0
+
+    # The last step may match the last gold step or the entry's final_form
+    final_targets = _alternatives(refs[-1]) + ([gold_final_form] if gold_final_form else [])
+    final_form = best_similarity(preds[-1], final_targets) if n_p > 0 else 0.0
 
     base_score = 0.50 * recall + 0.25 * order + 0.10 * precision + 0.15 * final_form
     score = base_score
@@ -456,6 +478,27 @@ def score_transformations(preds: List[str], refs: List[str]) -> TransformationSc
         score -= 0.30
         deductions.append(f"IPA symbol(s) detected in step(s) {ipa_steps} (-0.30)")
 
+    # Exact-match recall/precision: only identical forms count, near-matches do not
+    exact_pairs: List[Tuple[int, int]] = []
+    if n_p > 0:
+        exact_cost = [[-1.0 if sim_matrix[i][j] == 1.0 else 0.0 for j in range(n_r)] for i in range(n_p)]
+        rows, cols = linear_sum_assignment(exact_cost)
+        exact_pairs = [(int(i), int(j)) for i, j in zip(rows, cols) if sim_matrix[i][j] == 1.0]
+    exact_recall = len(exact_pairs) / n_r
+    exact_precision = len(exact_pairs) / n_p if n_p > 0 else 0.0
+
+    # Dates: checked on matched steps that have a predicted period
+    def date_ok(i: int, j: int) -> Optional[bool]:
+        if not pred_periods or not ref_periods or not pred_periods[i] or not ref_periods[j]:
+            return None
+        return periods_overlap(pred_periods[i], ref_periods[j])
+
+    dated = [date_ok(i, j) for i, j, _ in matches if date_ok(i, j) is not None]
+    date_accuracy = round(sum(dated) / len(dated), 4) if dated else None
+
+    # Error tags for every predicted step
+    steps, missing_gold_steps = _tag_steps(preds, refs, matches, date_ok)
+
     return TransformationScoreResult(
         score=max(0.0, round(score, 4)),
         base_score=round(base_score, 4),
@@ -466,4 +509,196 @@ def score_transformations(preds: List[str], refs: List[str]) -> TransformationSc
         matches=matches,
         deductions=deductions,
         warnings=warnings,
+        exact_recall=round(exact_recall, 4),
+        exact_precision=round(exact_precision, 4),
+        date_accuracy=date_accuracy,
+        steps=steps,
+        missing_gold_steps=missing_gold_steps,
     )
+
+
+# helpers for alternatives, merging, dates and error tags
+
+def _alternatives(ref: Union[str, List[str]]) -> List[str]:
+    return [ref] if isinstance(ref, str) else list(ref)
+
+
+def best_similarity(pred: str, ref: Union[str, List[str]]) -> float:
+    """A gold step may list several accepted forms: keep the best similarity."""
+    return max(step_similarity(pred, r) for r in _alternatives(ref))
+
+
+def merge_repeated_steps(steps: List[dict]) -> List[dict]:
+    """Consecutive steps with the same forms count as one step (their periods are merged)."""
+    merged: List[dict] = []
+    for s in steps:
+        forms = s.get("forms") or [s["form"]]
+        period = s.get("period")
+        if merged and merged[-1]["forms"] == forms:
+            p = merged[-1]["period"]
+            if p and period:
+                starts = [x for x in (p["start"], period["start"]) if x is not None]
+                merged[-1]["period"] = {"start": min(starts) if starts else None,
+                                        "end": max(p["end"], period["end"])}
+        else:
+            merged.append({"forms": forms, "period": period})
+    return merged
+
+
+def periods_overlap(pred: dict, gold: dict) -> bool:
+    """{'start': 600, 'end': 699} vs {'start': 650, 'end': 699} -> True. A missing start means 'before the end'."""
+    start = lambda p: p["start"] if p.get("start") is not None else float("-inf")
+    return start(pred) <= gold["end"] and pred["end"] >= start(gold)
+
+
+def _units_no_parens(text: str) -> List[PhoneticUnit]:
+    return _parse_units(_strip_brackets(text).replace("(", "").replace(")", ""))[0]
+
+
+def _edit_distance(pred: str, ref: str) -> int:
+    return sum(op != "match" for _, _, op in _align_units(_units_no_parens(pred), _units_no_parens(ref)))
+
+
+def _notation_tags(pred: str) -> List[str]:
+    tags = [] if _has_brackets(pred) else ["missing_brackets"]
+    nfd = unicodedata.normalize("NFD", pred)
+    return tags + [f"ipa_symbol:{c}" for c in FORBIDDEN_IPA_CHARS if c in nfd]
+
+
+def step_error_tags(pred: str, ref: str) -> List[str]:
+    """
+    Which kinds of errors separate a predicted form from a gold form.
+      missing_brackets, ipa_symbol:<char>  notation
+      tie_bar, parentheses                 near-match (step_similarity 0.5)
+      stress                               acute missing, added or on another vowel
+      quantity                             contradictory macron/breve
+      diacritic:N                          N letters right but with a wrong diacritic (e.g. ẹ for ę)
+      substituted_chars:N                  N letters replaced by another letter
+      extra_chars:N / missing_chars:N      letters added / left out
+    An empty list means the forms are identical.
+    """
+    tags = _notation_tags(pred)
+    sim = step_similarity(pred, ref)
+    if sim == 1.0:
+        return tags
+    if sim == 0.5:
+        p_units, _ = _parse_units(_strip_brackets(pred))
+        r_units, _ = _parse_units(_strip_brackets(ref))
+        return tags + ["tie_bar" if _units_match(p_units, r_units, strip_tie=True) else "parentheses"]
+
+    p_units, r_units = _units_no_parens(pred), _units_no_parens(ref)
+    counts = {"diacritic": 0, "substituted_chars": 0, "extra_chars": 0, "missing_chars": 0}
+    tie = quantity = False
+    stress = sum(u.has_acute for u in p_units) != sum(u.has_acute for u in r_units)
+    for p, r, op in _align_units(p_units, r_units):
+        if op == "ins":
+            counts["extra_chars"] += 1
+        elif op == "del":
+            counts["missing_chars"] += 1
+        elif op == "sub" and p.base != r.base:
+            counts["substituted_chars"] += 1
+        elif op == "sub" and (p.other_diacritics ^ r.other_diacritics) <= TIE_BARS:
+            tie = True
+        elif op == "sub":
+            counts["diacritic"] += 1
+        if p is not None and r is not None:
+            stress = stress or p.has_acute != r.has_acute
+            quantity = quantity or (p.quantity is not None and r.quantity is not None and p.quantity != r.quantity)
+    tags += ["stress"] * stress + ["quantity"] * quantity + ["tie_bar"] * tie
+    tags += [f"{k}:{v}" for k, v in counts.items() if v]
+    return tags or ["other"]
+
+
+def _tag_steps(preds, refs, matches, date_ok):
+    """
+    Tags for every predicted step. Matched steps are compared with their gold step.
+    Wrong steps are compared with the closest gold step that was not found (by number
+    of letter edits); this pairing is only used for the tags, not for any score.
+    """
+    matched = {i: j for i, j, _ in matches}
+    left_p = [i for i in range(len(preds)) if i not in matched]
+    left_r = [j for j in range(len(refs)) if j not in matched.values()]
+    compared = dict(matched)
+    if left_p and left_r:
+        dist = [[min(_edit_distance(preds[i], f) for f in _alternatives(refs[j])) for j in left_r] for i in left_p]
+        rows, cols = linear_sum_assignment(dist)
+        compared.update({left_p[a]: left_r[b] for a, b in zip(rows, cols)})
+
+    steps, latest = [], -1
+    for i, pred in enumerate(preds):
+        j = compared.get(i)
+        if j is None:
+            steps.append({"step": i + 1, "form": pred, "status": "extra", "gold_step": None,
+                          "gold_form": None, "tags": ["extra_step"] + _notation_tags(pred)})
+            continue
+        gold_form = min(_alternatives(refs[j]),
+                        key=lambda f: (-step_similarity(pred, f), _edit_distance(pred, f)))
+        tags = step_error_tags(pred, gold_form)
+        if i in matched:
+            status = "exact" if best_similarity(pred, refs[j]) == 1.0 else "near"
+            if j < latest:
+                tags.append("out_of_order")
+            latest = max(latest, j)
+            if date_ok(i, j) is False:
+                tags.append("wrong_date")
+        else:
+            status = "wrong"
+        steps.append({"step": i + 1, "form": pred, "status": status, "gold_step": j + 1,
+                      "gold_form": gold_form, "tags": tags})
+    missing = [j + 1 for j in range(len(refs)) if j not in matched.values()]
+    return steps, missing
+
+
+# one JSON entry, and the command line
+
+def score_entry(pred: dict, gold: dict) -> dict:
+    gold_steps = merge_repeated_steps(gold["steps"])
+    pred_steps = merge_repeated_steps(pred["steps"])
+    etymon = score_etymon(pred.get("latin_form", ""), gold["latin_form"])
+    chain = score_transformations(
+        [s["forms"][0] for s in pred_steps],
+        [s["forms"] for s in gold_steps],
+        gold_final_form=gold.get("final_form"),
+        pred_periods=[s["period"] for s in pred_steps],
+        ref_periods=[s["period"] for s in gold_steps],
+    )
+    return {"id": gold["id"], "etymon": asdict(etymon), "transformations": asdict(chain)}
+
+
+def load_entries(path: str) -> Dict[str, dict]:
+    """A JSON file holding either a list of entries or a single entry."""
+    data = json.load(open(path, encoding="utf-8"))
+    return {e["id"]: e for e in (data if isinstance(data, list) else [data])}
+
+
+def main(gold_path: str, pred_path: str, out_path: str = "evaluation_results.json") -> None:
+    gold = load_entries(gold_path)
+    preds = load_entries(pred_path)
+    results = [score_entry(preds[i], gold[i]) for i in gold if i in preds]
+    if not results:
+        sys.exit("no prediction matches a gold id")
+
+    def mean(key, part="transformations"):
+        vals = [r[part][key] for r in results if r[part][key] is not None]
+        return f"{sum(vals) / len(vals):.3f}" if vals else "-"
+
+    print(f"entries scored: {len(results)}/{len(gold)}")
+    print(f"etymon score        {mean('score', 'etymon')}")
+    print(f"transformation score {mean('score')}  (before notation deductions: {mean('base_score')})")
+    print(f"recall    weighted {mean('recall')}   exact {mean('exact_recall')}")
+    print(f"precision weighted {mean('precision')}   exact {mean('exact_precision')}")
+    print(f"order {mean('order')}   final form {mean('final_form')}   dates {mean('date_accuracy')}")
+    tag_counts: Dict[str, int] = {}
+    for r in results:
+        for st in r["transformations"]["steps"]:
+            for t in st["tags"]:
+                name = t.split(":")[0]
+                tag_counts[name] = tag_counts.get(name, 0) + 1
+    if tag_counts:
+        print("error tags:", ", ".join(f"{k} {v}" for k, v in sorted(tag_counts.items(), key=lambda x: -x[1])))
+    json.dump(results, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print(f"details per entry and per step: {out_path}")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])
