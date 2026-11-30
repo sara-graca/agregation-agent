@@ -1,6 +1,6 @@
 # 02_prompt-english — dev
 
-Model `qwen/qwen3.8-27b`, prompt `v1-en`, last run 2026-11-30T17:18:33+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v1-en`, last run 2026-11-30T17:46:18+00:00.
 
 Change from `01_ipa-conversion`: instructions in English instead of French
 
@@ -9,39 +9,39 @@ Change from `01_ipa-conversion`: instructions in English instead of French
 | | |
 |---|---|
 | words scored | 8/8 |
-| Latin form correct | 0/8 |
-| final form correct | 2/8 |
-| jury steps found, exact (recall) | 0.03 |
-| model steps that are right, exact (precision) | 0.05 |
+| Latin form correct | 3/8 |
+| final form correct | 3/8 |
+| jury steps found, exact (recall) | 0.04 |
+| model steps that are right, exact (precision) | 0.06 |
 | order (words with 2+ steps found) | – |
-| dates | 0.33 |
-| weighted score: etymon / steps | 0.00 / 0.02 |
+| dates | 0.25 |
+| weighted score: etymon / steps | 0.41 / 0.08 |
 
-Errors (number of model steps with each tag): missing_brackets 34, unrelated 30, diacritic 5, stress 5, substituted_chars 4, extra_chars 3, wrong_date 2, missing_chars 1
+Errors (number of model steps with each tag): unrelated 25, stress 18, substituted_chars 18, missing_chars 13, diacritic 8, extra_chars 7, missing_brackets 4, wrong_date 3
 
 ## Per word
 
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
-| cantare > chanter | ✗ | 1/13 | 1/7 | – | ✗ | 0.00 | missing_brackets, stress, diacritic |
-| bonitate > bonté | ✗ | 1/15 | 1/8 | – | ✓ | 0.00 | unrelated, missing_brackets, wrong_date |
-| pugnos > poinz | ✗ | 0/17 | 0/7 | – | ✗ | – | missing_brackets, unrelated, extra_chars |
-| regem > rei | ✗ | 0/11 | 0/0 | – | ✗ | – | – |
-| peccatos > pechiez | ✗ | 0/24 | 0/0 | – | ✗ | – | – |
-| cinerem > cendre | ✗ | 0/10 | 0/6 | – | ✗ | – | missing_brackets, unrelated |
-| meliorem > meillor | ✗ | 0/12 | 0/7 | – | ✗ | – | missing_brackets, unrelated |
-| calidum > chaut | ✗ | 1/16 | 1/6 | – | ✓ | 1.00 | missing_brackets, unrelated, stress |
+| cantare > chanter | ✓ | 1/13 | 1/8 | – | ✗ | 0.00 | stress, missing_chars, substituted_chars |
+| bonitate > bonté | ✗ | 0/15 | 0/2 | – | ✗ | – | unrelated, missing_brackets |
+| pugnos > poinz | ✗ | 0/17 | 0/8 | – | ✗ | – | unrelated, substituted_chars, stress |
+| regem > rei | ✗ | 1/11 | 1/6 | – | ✓ | 0.00 | diacritic, substituted_chars, extra_chars |
+| peccatos > pechiez | ✓ | 0/24 | 0/9 | – | ✗ | – | unrelated, missing_chars, substituted_chars |
+| cinerem > cendre | ✗ | 1/10 | 1/13 | – | ✓ | 1.00 | substituted_chars, stress, unrelated |
+| meliorem > meillor | ✗ | 0/12 | 0/6 | – | ✗ | – | unrelated, missing_brackets, diacritic |
+| calidum > chaut | ✓ | 1/16 | 1/7 | – | ✓ | 0.00 | substituted_chars, unrelated, stress |
 
 ## cantare > chanter (2016_externe_phon_a)
 
-Latin form: jury [kantáre], model cāntāre ✗ missing_brackets, stress, substituted_chars:1
+Latin form: jury [kantáre], model [kantá̄re] ← [kanˈtaːre] ✓
 
 | # | jury | model | |
 |---|---|---|---|
 | 1 | [kantáre] | | not found |
 | 2 | [k̮antáre] | | not found |
 | 3 | [t̮antáre] | | not found |
-| 4 | [t͜šantáre] | | not found |
+| 4 | [t͜šantáre] | [t͜šantá̄re] ← [t͡ʃanˈtaːre] (step 2) | ✓ wrong_date |
 | 5 | [t͜šantáęre] | | not found |
 | 6 | [t͜šantę̄́re] | | not found |
 | 7 | [tšantę̄́re] | | not found |
@@ -50,22 +50,23 @@ Latin form: jury [kantáre], model cāntāre ✗ missing_brackets, stress, subst
 | 10 | [tšãntẹ̄́r] | | not found |
 | 11 | [šãntẹ́r] | | not found |
 | 12 | [šãntẹ́] | | not found |
-| 13 | [šãtẹ́] | šãtẹ́ ← ʃɑ̃te (step 6) | ✓ missing_brackets, wrong_date |
+| 13 | [šãtẹ́] | | not found |
 
 Model steps that match no jury step:
 
 | model step | form | closest jury step | errors |
 |---|---|---|---|
-| 1 | kǎntārẹ́ ← kǎntaːre | 1: [kantáre] | missing_brackets, stress, diacritic:2 |
-| 2 | kandare | 1: [kantáre] | missing_brackets, stress, substituted_chars:1 |
-| 3 | kǎndare | 1: [kantáre] | missing_brackets, stress, diacritic:1, substituted_chars:1 |
-| 4 | kę̃́šere ← ˈkɛ̃ʃere | 1: [kantáre] | missing_brackets, unrelated |
-| 5 | kę̃́šęre ← ˈkɛ̃ʃɛre | 1: [kantáre] | missing_brackets, unrelated |
-| 7 | šã́te̥ ← ʃɑ̃.tə | 13: [šãtẹ́] | missing_brackets, stress, diacritic:1 |
+| 1 | [kantá̄t͜sare] ← [kanˈtaːt͡sare] | 1: [kantáre] | stress, extra_chars:3 |
+| 3 | [t͜šantá̄] ← [t͡ʃanˈtaː] | 4: [t͜šantáre] | missing_chars:2 |
+| 4 | [šantá] ← [ʃanˈta] | 12: [šãntẹ́] | diacritic:1, substituted_chars:1 |
+| 5 | [šãtá] ← [ʃɑ̃ta] | 13: [šãtẹ́] | substituted_chars:1 |
+| 6 | [šã́t] ← [ʃɑ̃t] | 13: [šãtẹ́] | stress, missing_chars:1 |
+| 7 | [šã́] ← [ʃɑ̃] | 13: [šãtẹ́] | stress, missing_chars:2 |
+| 8 | [šã́te̥] ← [ʃɑ̃tə] | 13: [šãtẹ́] | stress, diacritic:1 |
 
 ## bonitate > bonté (2017_externe_phon_a)
 
-Latin form: jury [bŏnĭtā́tĕ], model bonitās ✗ missing_brackets, stress, substituted_chars:1, missing_chars:1
+Latin form: jury [bŏnĭtā́tĕ], model [bo.ni.ta.te'] ✗ stress, extra_chars:4
 
 | # | jury | model | |
 |---|---|---|---|
@@ -83,23 +84,18 @@ Latin form: jury [bŏnĭtā́tĕ], model bonitās ✗ missing_brackets, stress, 
 | 12 | [bọntẹ̄́] | | not found |
 | 13 | [bọ̃ntẹ̄́] | | not found |
 | 14 | [bǫ̃ntẹ̄́] | | not found |
-| 15 | [bǫ̃tẹ́] | [bǫ̃tẹ́] ← [bɔ̃.te] (step 8) | ✓ wrong_date |
+| 15 | [bǫ̃tẹ́] | | not found |
 
 Model steps that match no jury step:
 
 | model step | form | closest jury step | errors |
 |---|---|---|---|
-| 1 | [bonít͜sa]or[bonít͜se̥](finalschwafromlossoffinal/s/andreductionof/a/) ← [boˈnit͡sa] or [boˈnit͡sə] (final schwa from loss of final /s/ and reduction of /a/) | 1: [bǫnĭtátę] | missing_brackets, unrelated |
-| 2 | [bonít͜se̥] ← [boˈnit͡sə] | 1: [bǫnĭtátę] | unrelated |
-| 3 | [bonít͜se] ← [boˈnit͡se] | 1: [bǫnĭtátę] | unrelated |
-| 4 | [bonít͜se̥]or[bonít͜se] ← [boˈnit͡sə] or [boˈnit͡se] | 1: [bǫnĭtátę] | unrelated |
-| 5 | [bonít͜se]→[bonọ́̄t͜se](vowelreduced,diphthongisationinprogress) ← [boˈnit͡se] → [boˈnoːt͡se] (vowel reduced, diphthongisation in progress) | 1: [bǫnĭtátę] | missing_brackets, unrelated |
-| 6 | [bonút͜se] ← [boˈnut͡se] | 3: [bǫntā́tę] | unrelated |
-| 7 | [bonút͜se̥] ← [boˈnut͡sə] | 3: [bǫntā́tę] | unrelated |
+| 1 | [bo.ni.ta.te' | 1: [bǫnĭtátę] | missing_brackets, unrelated |
+| 2 | [bo.ni.a.te'] | 1: [bǫnĭtátę] | unrelated |
 
 ## pugnos > poinz (2018_externe_phon_a)
 
-Latin form: jury [pŭ́ṅnōs], model pugnus ✗ missing_brackets, stress, substituted_chars:2
+Latin form: jury [pŭ́ṅnōs], model [pugnünọ́s] ← [pugnyˈnos] ✗ stress, diacritic:1, substituted_chars:1, extra_chars:2
 
 | # | jury | model | |
 |---|---|---|---|
@@ -125,17 +121,18 @@ Model steps that match no jury step:
 
 | model step | form | closest jury step | errors |
 |---|---|---|---|
-| 1 | /púgnos/ ← /ˈpuɡnos/ | 1: [pŭ́ṅnọs] | missing_brackets, diacritic:1, substituted_chars:1, extra_chars:2 |
-| 2 | /pún̮nos/ ← /ˈpuɲnos/ | 1: [pŭ́ṅnọs] | missing_brackets, diacritic:2, extra_chars:2 |
-| 3 | /pœ̣n̮ǫ́z/ ← /pøɲɔz/ | 1: [pŭ́ṅnọs] | missing_brackets, unrelated |
-| 4 | /pon̮ǫ́z/ ← /poɲɔz/ | 1: [pŭ́ṅnọs] | missing_brackets, unrelated |
-| 5 | /pon̮ọ́z/ ← /poɲoz/ | 4: [pọ́yn̮ọs] | missing_brackets, unrelated |
-| 6 | /pon̮ọ́s/ ← /poɲos/ | 4: [pọ́yn̮ọs] | missing_brackets, unrelated |
-| 7 | /pwę̃́(ž)/ ← /pwɛ̃(ʒ)/ | 15: [pwę̃́ns] | missing_brackets, substituted_chars:2, extra_chars:1 |
+| 1 | [pugnẹ́s] ← [pugˈnes] | 1: [pŭ́ṅnọs] | stress, substituted_chars:2 |
+| 2 | [punẹ́s] ← [puˈnes] | 1: [pŭ́ṅnọs] | stress, substituted_chars:1, missing_chars:1 |
+| 3 | [púṅ] ← [puŋ] | 17: [pwę̃́] | unrelated |
+| 4 | [pǫ́ṅ] ← [pɔŋ] | 17: [pwę̃́] | unrelated |
+| 5 | [pǫ̃́] ← [pɔ̃] | 17: [pwę̃́] | unrelated |
+| 6 | [poin] | 14: [pwẹ̃́ns] | unrelated |
+| 7 | [põ] | 17: [pwę̃́] | unrelated |
+| 8 | [pã] | 17: [pwę̃́] | unrelated |
 
 ## regem > rei (2019_externe_phon_a)
 
-Latin form: jury [rḗgem], model REGEM ✗ missing_brackets, stress, substituted_chars:5
+Latin form: jury [rḗgem], model [rę́gęm] ← [ˈɾɛɡɛm] ✗ diacritic:2
 
 | # | jury | model | |
 |---|---|---|---|
@@ -149,11 +146,21 @@ Latin form: jury [rḗgem], model REGEM ✗ missing_brackets, stress, substitute
 | 8 | [rwẹ́] | | not found |
 | 9 | [rwę́] | | not found |
 | 10 | [Rwę́] | | not found |
-| 11 | [Rwá] | | not found |
+| 11 | [Rwá] | [Rwá] ← [ʁwa] (step 6) | ✓ wrong_date |
+
+Model steps that match no jury step:
+
+| model step | form | closest jury step | errors |
+|---|---|---|---|
+| 1 | [rę́gę] ← [ˈɾɛɡɛ] | 1: [rḗge] | diacritic:2 |
+| 2 | [Rę́gę] ← [ˈʁɛɡɛ] | 10: [Rwę́] | stress, substituted_chars:1, extra_chars:1 |
+| 3 | [Rę́ge] ← [ˈʁɛɡe] | 1: [rḗge] | diacritic:1, substituted_chars:1 |
+| 4 | [Rę́e] ← [ˈʁɛe] | 10: [Rwę́] | unrelated |
+| 5 | [Rę́wa] ← [ˈʁɛwa] | 11: [Rwá] | stress, extra_chars:1 |
 
 ## peccatos > pechiez (2020_externe_phon_a)
 
-Latin form: jury [pekkā́tos], model false ✗ missing_brackets, stress, substituted_chars:4, missing_chars:3
+Latin form: jury [pekkā́tos], model [pekká̄tos] ← [pekˈkaːtos] ✓
 
 | # | jury | model | |
 |---|---|---|---|
@@ -182,9 +189,23 @@ Latin form: jury [pekkā́tos], model false ✗ missing_brackets, stress, substi
 | 23 | [pœšẹ́(z)] / [pẹšẹ́(z)] | | not found |
 | 24 | [pẹšẹ́(z)] | | not found |
 
+Model steps that match no jury step:
+
+| model step | form | closest jury step | errors |
+|---|---|---|---|
+| 1 | [pek̄átos]→[pekán̮os] ← [peˈkːatos] → [peˈkaɲos] | 1: [pẹkkā́tos] | unrelated |
+| 2 | [pe-k-n̮-ọ́s] ← [pe-k-ɲ-os] | 1: [pẹkkā́tos] | unrelated |
+| 3 | [pekn̮ọ́] ← [pekɲo] | 23: [pœšẹ́(z)] | unrelated |
+| 4 | [pešọ́] ← [peʃo] | 23: [pœšẹ́(z)] | unrelated |
+| 5 | [pẹ́š] ← [peʃ] | 23: [pẹšẹ́(z)] | stress, missing_chars:2 |
+| 6 | [pešẹ́] ← [peʃe] | 23: [pœšẹ́(z)] | substituted_chars:1, missing_chars:1 |
+| 7 | [pešyẹ́] ← [peʃje] | 20: [pe̥šyẹ́s] | diacritic:1, missing_chars:1 |
+| 8 | [pešẹ́] ← [peʃe] | 23: [pœšẹ́(z)] | substituted_chars:1, missing_chars:1 |
+| 9 | [peš](oral)/[peše](normẹ́) ← [peʃ] (oral) / [peʃe] (norme) | 1: [pẹkkā́tos] | missing_brackets, unrelated |
+
 ## cinerem > cendre (2021_externe_phon_a)
 
-Latin form: jury [kĭ́nĕre(m)], model cinerem ✗ missing_brackets, stress, substituted_chars:1
+Latin form: jury [kĭ́nĕre(m)], model [kīnęrę́m] ← [kīnɛrɛm] ✗ stress, quantity, diacritic:2
 
 | # | jury | model | |
 |---|---|---|---|
@@ -197,22 +218,28 @@ Latin form: jury [kĭ́nĕre(m)], model cinerem ✗ missing_brackets, stress, su
 | 7 | [sã́ndre̥] | | not found |
 | 8 | [sã́ndrœ] | | not found |
 | 9 | [sã́drœ] | | not found |
-| 10 | [sã́dR] | | not found |
+| 10 | [sã́dR] | [sã́dR] ← [sɑ̃dʁ] (step 13) | ✓ |
 
 Model steps that match no jury step:
 
 | model step | form | closest jury step | errors |
 |---|---|---|---|
-| 1 | [kínęręm](m/kinérém/) ← [ˈkɪnɛrɛm] (m.  / kinérém/) | 1: [kẹ́nęrę] | missing_brackets, unrelated |
-| 2 | [tsę́nęręm](m/tsénérém/) ← [ˈtsɛnɛrɛm] (m.  / tsénérém/) | 3: [tsẹ́ndrę] | missing_brackets, unrelated |
-| 3 | [sę́nęręm](m/sénérém/) ← [ˈsɛnɛrɛm] (m.  / sénérém/) | 1: [kẹ́nęrę] | missing_brackets, unrelated |
-| 4 | [sęnęrę](m/sęnęrę́/) ← [sɛnɛrɛ] (m.  / sɛnɛrɛ /) | 1: [kẹ́nęrę] | missing_brackets, unrelated |
-| 5 | [sandr] (m.  / sandr /) | 2: [t͜sẹ́ndrę] | missing_brackets, unrelated |
-| 6 | [sãdr](lefrançaismoderne:cendrẹ́) ← [sɑ̃dr] (le français moderne : cendre) | 6: [tsã́ndre̥] | missing_brackets, unrelated |
+| 1 | [kīnęrę́] ← [kīnɛrɛ] | 1: [kẹ́nęrę] | stress, substituted_chars:1 |
+| 2 | [tsīnęrę́] ← [tsīnɛrɛ] | 3: [tsẹ́ndrę] | stress, substituted_chars:2 |
+| 3 | [tšīnęrę́] ← [tʃīnɛrɛ] | 1: [kẹ́nęrę] | stress, substituted_chars:2, extra_chars:1 |
+| 4 | [tšeinęrę́] ← [tʃeɪnɛrɛ] | 1: [kẹ́nęrę] | stress, substituted_chars:2, extra_chars:2 |
+| 5 | [tšeinrę́] ← [tʃeɪnrɛ] | 3: [tsẹ́ndrę] | unrelated |
+| 6 | [tšeirę́] ← [tʃeɪrɛ] | 1: [kẹ́nęrę] | unrelated |
+| 7 | [šęrę́] ← [ʃɛrɛ] | 1: [kẹ́nęrę] | stress, substituted_chars:1, missing_chars:2 |
+| 8 | [šaRę́] ← [ʃaʁɛ] | 10: [sã́dR] | unrelated |
+| 9 | [šarẹ́] ← [ʃaɾe] | 9: [sã́drœ] | unrelated |
+| 10 | [zarẹ́] ← [zaɾe] | 9: [sã́drœ] | unrelated |
+| 11 | [zãnrẹ́] ← [zɑ̃nɾe] | 7: [sã́ndre̥] | stress, diacritic:1, substituted_chars:1, missing_chars:1 |
+| 12 | [zãdRẹ́] ← [zɑ̃dʁe] | 10: [sã́dR] | stress, substituted_chars:1, extra_chars:1 |
 
 ## meliorem > meillor (2022_externe_phon_a)
 
-Latin form: jury [melĭṓre(m)], model ⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ✗ missing_brackets, stress, substituted_chars:8, extra_chars:7
+Latin form: jury [melĭṓre(m)], model [melíorem]|Tonicontheantepenultimate:meliọ́rem—thepenultimate-o-isalightopensüllable(shortvowel+nocoda),sotheLatinquantitativerulesendsthestressbackonesüllableto-li- ← [meˈli.o.rem] | Tonic on the antepenultimate: me.li.ˈo.rem — the penultimate -o- is a light open syllable (short vowel + no coda), so the Latin quantitative rule sends the stress back one syllable to -li-. ✗ missing_brackets, stress, extra_chars:154
 
 | # | jury | model | |
 |---|---|---|---|
@@ -233,17 +260,16 @@ Model steps that match no jury step:
 
 | model step | form | closest jury step | errors |
 |---|---|---|---|
-| 1 | ⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵ ⎵⎵⎵⎵⎵ ⎵ ⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵⎵⎵ | 1: [melyṓre] | missing_brackets, unrelated |
-| 2 | ⎵⎵⎵⎵⎵ ⎵⎵⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵ ⎵⎵⎵ ⎵⎵⎵ | 1: [melyṓre] | missing_brackets, unrelated |
-| 3 | ⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵ | 1: [melyṓre] | missing_brackets, unrelated |
-| 4 | ⎵⎵⎵⎵ ⎵⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵ | 1: [melyṓre] | missing_brackets, unrelated |
-| 5 | ⎵⎵⎵⎵⎵⎵ | 2: [mel̮ọ́re] | missing_brackets, unrelated |
-| 6 | ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵ | 1: [melyṓre] | missing_brackets, unrelated |
-| 7 | ⎵⎵⎵⎵⎵ ⎵⎵ ⎵⎵⎵⎵ ⎵⎵⎵ ⎵⎵⎵⎵⎵ | 1: [melyṓre] | missing_brackets, unrelated |
+| 1 | [meyáorem]Toyustifüthediphthongin[meyœ̣]:theLatin/i/in-li-isinapre-tonicposition(proclitictothestressed-o-)Itreducesto[y](semivowel)This[y]thencombineswiththefollowing[o]throughdiphthongisationcoalescencetogive[yo]→[œ̣](oe)So:[meyọ́rem]→[meyọ́rem]→[meyœ̣](withfinal-rem>-œ̣büreductionofthepost-tonic-e+lossof-m) ← [meˈjao.rem] To justify the diphthong in [mej.ø]: the Latin /i/ in -li- is in a pre-tonic position (proclitic to the stressed -o-). It reduces to [j] (semivowel). This [j] then combines with the following [o] through diphthongisation coalescence to give [jo] → [ø] (oe). So: [meˈj.o.rem] → [me.ˈjo.rem] → [mej.ø] (with final -rem > -ø by reduction of the post-tonic -e + loss of -m). | 1: [melyṓre] | missing_brackets, unrelated |
+| 2 | [meyáo](or[meyao]afterthemonotonic-tendencühasalreadüshortened-ao-) ← [meˈjao] (or [mejao] after the monotonic-tendency has already shortened -ao-) | 1: [melyṓre] | missing_brackets, unrelated |
+| 3 | [me̥yọ́] ← [məjo] | 9: [męyœ̣́r] | unrelated |
+| 4 | [me̥yœ̣́] ← [məjø] | 9: [męyœ̣́r] | diacritic:1, missing_chars:1 |
+| 5 | [mœ̣́] ← [mø] | 10: [męl̮œ̣́] | missing_chars:2 |
+| 6 | [meyœ́r] ← [mejœr] | 9: [męyœ̣́r] | diacritic:2 |
 
 ## calidum > chaut (2023_externe_phon_a)
 
-Latin form: jury [kálĭdŭm], model calidum ✗ missing_brackets, stress, substituted_chars:1
+Latin form: jury [kálĭdŭm], model [kálidum] ✓
 
 | # | jury | model | |
 |---|---|---|---|
@@ -262,14 +288,15 @@ Latin form: jury [kálĭdŭm], model calidum ✗ missing_brackets, stress, subst
 | 13 | [šáu̯(t)] | | not found |
 | 14 | [šáọ] | | not found |
 | 15 | [šấọ] | | not found |
-| 16 | [šọ́] | [šọ́] ← [ʃo] (step 6) | ✓ |
+| 16 | [šọ́] | [šọ́] ← [ʃo] (step 7) | ✓ wrong_date |
 
 Model steps that match no jury step:
 
 | model step | form | closest jury step | errors |
 |---|---|---|---|
-| 1 | dalgium / dalgium | 1: [kálĭdŭ(m)] | missing_brackets, unrelated |
-| 2 | tat | 10: [tšáłt] | missing_brackets, stress, missing_chars:2 |
-| 3 | tédat | 10: [tšáłt] | missing_brackets, unrelated |
-| 4 | chaud[šọ́] ← chaud [ʃo] | 7: [t͜šáłdọ] | missing_brackets, unrelated |
-| 5 | chaut[šọ́t] ← chaut [ʃot] | 7: [t͜šáłdọ] | missing_brackets, unrelated |
+| 1 | [tsálidum] | 1: [kálĭdŭ(m)] | substituted_chars:1, extra_chars:1 |
+| 2 | [sažidúm] ← [saʒidum] | 1: [kálĭdŭ(m)] | stress, substituted_chars:2 |
+| 3 | [saidúm] ← [saɪdum] | 1: [kálĭdŭ(m)] | stress, substituted_chars:1, missing_chars:1 |
+| 4 | [saulum] | 1: [kálĭdŭ(m)] | unrelated |
+| 5 | [soú] ← [soʊ] | 14: [šáọ] | unrelated |
+| 6 | [šoú] ← [ʃoʊ] | 14: [šáọ] | unrelated |

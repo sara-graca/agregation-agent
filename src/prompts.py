@@ -23,12 +23,24 @@ PROMPTS = {
 
 Réponds uniquement en JSON conforme au schéma.""",
     },
+    # v1-en: v1 translated into English, sentence by sentence (nothing else changed)
     "v1-en": {
-    "system": "You are a specialist in the historical phonetics of French, preparing for the agrégation. "
-              "You only use the Bourciez phonetic alphabet (never IPA).",
-    "user": """Trace the phonetic evolution from Latin to modern French: {etymon} > {french}.
-1. Transcribe the Latin etymon ... (same instructions, translated)""",
-},
+        "system": (
+            "You are a specialist in the historical phonetics of French, preparing for the agrégation. "
+            "You use only the Bourciez phonetic alphabet (never IPA)."
+        ),
+        "user": """Trace the phonetic evolution from Latin to modern French: {etymon} > {french}.
+
+1. Transcribe the Latin etymon in the Bourciez alphabet, between square brackets, with the tonic accent (latin_form), and justify the position of the accent (accent_justification).
+2. Give, in chronological order, each transformation undergone up to the French word. For each step:
+   - date: the dating as it would be written in an exam paper (e.g. "Ve s.")
+   - period: century or interval in years (start, end), e.g. {{"start": 400, "end": 499}}
+   - form: the whole word AFTER the transformation, in Bourciez, between square brackets
+   - explanation: the phenomenon and its justification (why it applies here)
+3. Give the final form in Bourciez (final_form).
+
+Answer only in JSON conforming to the schema.""",
+    },
 }
 
 
