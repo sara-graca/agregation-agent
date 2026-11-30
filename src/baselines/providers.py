@@ -3,6 +3,7 @@
 PROVIDERS = {
     "groq": {
         "name": "qwen",  # output folder: data/baselines/<name>/
+        "api_key_env": "GROQ_API_KEY",
         "base_url": "https://api.groq.com/openai/v1",
         "model": "qwen/qwen3.8-27b",
         "stream": False,  # Groq doesn't allow streaming with json_schema
@@ -16,6 +17,7 @@ PROVIDERS = {
     },
     "openai": {
         "name": "chatgpt5",
+        "api_key_env": "OPENAI_API_KEY",
         "base_url": "https://api.openai.com/v1",
         "model": "gpt-5",  # check the exact id available on the account
         "stream": True,

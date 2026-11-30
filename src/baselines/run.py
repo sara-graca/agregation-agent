@@ -59,7 +59,9 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     log_path = out_dir / f"{args.split}.jsonl"
     log = load_log(log_path)
-    api_key = os.environ.get("API_KEY")
+    api_key = os.environ.get(prov["api_key_env"])
+    if not api_key:
+        sys.exit(f"Set the {prov['api_key_env']} environment variable first")
 
     todo = [e for e in entries
             if e["id"] not in log or (args.retry_errors and not log[e["id"]].get("prediction"))]
