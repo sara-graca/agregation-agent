@@ -1,0 +1,150 @@
+"""Run one config on a dataset split, then evaluate it; resumable.
+
+    python -m src.run configs/baseline_qwen.json --split dev
+
+The config (see configs/) says which provider, model and prompt to use, and where
+to save: data/<output>/<name>/, where output is "baselines" or "runs".
+That folder gets:
+    config.json                 copy of the config used, with the model and date
+    <split>_responses.jsonl     everything the API returned, one line per word
+    <split>_predictions.json    the parsed answers (input of evaluation.py)
+    <split>_evaluation.json     scores and error tags      (written by evaluation.py)
+    <split>_report.md           tables to read             (written by evaluation.py)
+
+Put the provider's API key in .env (e.g. GROQ_API_KEY=...; name in providers.py),
+or set it in the terminal: $env:GROQ_API_KEY = "...".
+Words already answered are skipped, so an interrupted run can simply be restarted.
+
+Options a config can add (missing options are off):
+    "reuse_responses": "baselines/qwen"   take the answers of that run instead of calling the API
+    "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
+"""
+
+import argparse
+import json
+import os
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+from .client import HTTPError, call
+from .convert import convert_prediction, leftover_symbols
+from .evaluation import evaluate_files
+from .prompts import build_messages
+from .providers import PROVIDERS
+from .schema import OUTPUT_SCHEMA
+
+ROOT = Path(__file__).resolve().parents[1]
+
+try:  # read API keys from the .env file at the project root, if python-dotenv is installed
+    from dotenv import load_dotenv
+    load_dotenv(ROOT / ".env")
+except ImportError:
+    pass
+
+
+def load_responses(path: Path) -> dict:
+    done = {}
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                rec = json.loads(line)
+                done[rec["id"]] = rec
+    return done
+
+
+def export_predictions(responses: dict, path: Path, convert_ipa: bool = False) -> list:
+    preds = [{"id": i, **r["prediction"]} for i, r in responses.items() if r.get("prediction")]
+    if convert_ipa:
+        preds = [convert_prediction(p) for p in preds]
+    path.write_text(json.dumps(preds, ensure_ascii=False, indent=2), encoding="utf-8")
+    return preds
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("config", help="path to a config file, e.g. configs/baseline_qwen.json")
+    ap.add_argument("--split", default="dev")
+    ap.add_argument("--retries", type=int, default=3)
+    ap.add_argument("--retry-errors", action="store_true", help="redo words logged with an error")
+    args = ap.parse_args()
+
+    config = json.loads(Path(args.config).read_text(encoding="utf-8"))
+    prov = PROVIDERS[config["provider"]]
+    # Settings missing from the config fall back to the provider's defaults
+    model = config.get("model", prov["model"])
+    sleep = config.get("sleep", prov["sleep"])
+    extra = config.get("extra", prov["extra"])
+    prompt = config.get("prompt", "v1")
+
+    out_dir = ROOT / "data" / config.get("output", "runs") / config["name"]
+    out_dir.mkdir(parents=True, exist_ok=True)
+    used = {**config, "model": model, "sleep": sleep, "extra": extra, "prompt": prompt,
+            "last_run": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    (out_dir / "config.json").write_text(json.dumps(used, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    gold_path = ROOT / f"data/dataset/phonetics/{args.split}.json"
+    entries = json.loads(gold_path.read_text(encoding="utf-8"))
+    responses_path = out_dir / f"{args.split}_responses.jsonl"
+    responses = load_responses(responses_path)
+
+    if config.get("reuse_responses"):
+        # no API call: copy the answers of an earlier run
+        source = ROOT / "data" / config["reuse_responses"] / f"{args.split}_responses.jsonl"
+        if not source.exists():
+            sys.exit(f"{source} not found: run that config on {args.split} first")
+        responses = load_responses(source)
+        responses_path.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
+        print(f"{config['name']} on {args.split}: reusing {len(responses)} answers from {config['reuse_responses']}")
+        entries = []  # nothing to send to the API
+
+    api_key = os.environ.get(prov["api_key_env"])
+    if entries and not api_key:
+        sys.exit(f"Set the {prov['api_key_env']} environment variable first")
+
+    todo = [e for e in entries
+            if e["id"] not in responses or (args.retry_errors and not responses[e["id"]].get("prediction"))]
+    if entries:
+        print(f"{config['name']} on {args.split}: {len(todo)} to do, {len(entries) - len(todo)} already done")
+
+    for n, e in enumerate(todo):
+        if n:
+            time.sleep(sleep)
+        messages = build_messages(prompt, e["etymon"], e["text_form"])
+        rec = {"id": e["id"], "model": model, "input": {"etymon": e["etymon"], "french": e["text_form"]}}
+        for attempt in range(args.retries):
+            try:
+                res = call(model, prov["base_url"], messages, OUTPUT_SCHEMA, api_key,
+                           stream=prov["stream"], extra=extra)
+                rec.update(res, prediction=None)  # keep raw output even if parsing fails
+                rec.update(prediction=json.loads(res["content"]), error=None)
+                break
+            except Exception as ex:  # network, HTTP, or invalid JSON
+                rec.update(prediction=None, error=f"{type(ex).__name__}: {ex}")
+                print(f"  {e['id']} attempt {attempt + 1} failed: {rec['error']}")
+                if isinstance(ex, HTTPError) and ex.code in (400, 401, 402, 403, 404):
+                    sys.exit("  not retryable (bad request, key, balance or model): stopping")
+                if attempt + 1 < args.retries:
+                    time.sleep(sleep * 2 ** (attempt + 1))
+        rec["timestamp"] = datetime.now(timezone.utc).isoformat()
+        responses[e["id"]] = rec
+        with responses_path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        print(f"[{n + 1}/{len(todo)}] {e['id']}: {'ok' if rec['prediction'] else 'ERROR'}")
+
+    pred_path = out_dir / f"{args.split}_predictions.json"
+    preds = export_predictions(responses, pred_path, config.get("convert_ipa", False))
+    print(f"{len(preds)} predictions -> {pred_path}")
+    if config.get("convert_ipa"):
+        gold = json.loads(gold_path.read_text(encoding="utf-8"))
+        left = leftover_symbols(preds, gold)
+        print("symbols left that the jury never uses:",
+              ", ".join(f"{c} ({n})" for c, n in sorted(left.items(), key=lambda x: -x[1])) or "none")
+    print()
+    if preds:
+        evaluate_files(gold_path, pred_path)
+
+
+if __name__ == "__main__":
+    main()

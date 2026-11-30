@@ -13,12 +13,15 @@ against the agrégation jury's answer. The jury's explanations are not evaluated
 - Every predicted step gets tags naming its errors (stress, ipa_symbol, ...).
 
 Usage (each file may hold a list of entries or a single entry):
-    python bourciez_evaluator.py dev.json predictions.json
+    python -m src.evaluation data/dataset/phonetics/dev.json data/baselines/qwen/dev_predictions.json
+Writes <split>_evaluation.json (all details) and <split>_report.md (tables to read)
+next to the predictions file. run.py calls this automatically at the end of a run.
 """
 
 from dataclasses import asdict, dataclass, field
 import itertools
 import json
+from pathlib import Path
 import sys
 import re
 import unicodedata
@@ -416,7 +419,7 @@ def score_transformations(
 
     # Check notation across all predicted steps
     missing_brackets = any(not _has_brackets(p) for p in preds)
-    ipa_steps = [i for i, p in enumerate(preds) if _detect_ipa(_strip_brackets(p))]
+    ipa_steps = [i + 1 for i, p in enumerate(preds) if _detect_ipa(_strip_brackets(p))]
 
     # Optimal 1-to-1 matching via Hungarian algorithm
     matches: List[Tuple[int, int, float]] = []
@@ -552,7 +555,12 @@ def periods_overlap(pred: dict, gold: dict) -> bool:
 
 
 def _units_no_parens(text: str) -> List[PhoneticUnit]:
-    return _parse_units(_strip_brackets(text).replace("(", "").replace(")", ""))[0]
+    """Letters of a form, without parentheses and without the IPA marks ˈ ˌ ː
+    (those are already tagged ipa_symbol, they should not also count as extra letters)."""
+    text = _strip_brackets(text)
+    for ch in "()ˈˌː":
+        text = text.replace(ch, "")
+    return _parse_units(text)[0]
 
 
 def _edit_distance(pred: str, ref: str) -> int:
@@ -612,17 +620,15 @@ def step_error_tags(pred: str, ref: str) -> List[str]:
 def _tag_steps(preds, refs, matches, date_ok):
     """
     Tags for every predicted step. Matched steps are compared with their gold step.
-    Wrong steps are compared with the closest gold step that was not found (by number
-    of letter edits); this pairing is only used for the tags, not for any score.
+    A wrong step is compared with its closest gold step (fewest letter edits; several
+    wrong steps can share one). This is only used for the tags, not for any score.
     """
     matched = {i: j for i, j, _ in matches}
-    left_p = [i for i in range(len(preds)) if i not in matched]
-    left_r = [j for j in range(len(refs)) if j not in matched.values()]
     compared = dict(matched)
-    if left_p and left_r:
-        dist = [[min(_edit_distance(preds[i], f) for f in _alternatives(refs[j])) for j in left_r] for i in left_p]
-        rows, cols = linear_sum_assignment(dist)
-        compared.update({left_p[a]: left_r[b] for a, b in zip(rows, cols)})
+    for i in range(len(preds)):
+        if i not in matched and refs:
+            compared[i] = min(range(len(refs)),
+                              key=lambda j: min(_edit_distance(preds[i], f) for f in _alternatives(refs[j])))
 
     steps, latest = [], -1
     for i, pred in enumerate(preds):
@@ -643,62 +649,189 @@ def _tag_steps(preds, refs, matches, date_ok):
                 tags.append("wrong_date")
         else:
             status = "wrong"
+            # nothing in common with any jury step: letter-by-letter tags would mean nothing
+            if _edit_distance(pred, gold_form) > max(len(_units_no_parens(pred)), len(_units_no_parens(gold_form))) / 2:
+                tags = _notation_tags(pred) + ["unrelated"]
         steps.append({"step": i + 1, "form": pred, "status": status, "gold_step": j + 1,
                       "gold_form": gold_form, "tags": tags})
     missing = [j + 1 for j in range(len(refs)) if j not in matched.values()]
     return steps, missing
 
 
-# one JSON entry, and the command line
+# one JSON entry, whole files, and the readable report
+
+def _form(forms: List[str]) -> str:
+    return " / ".join(forms)
+
 
 def score_entry(pred: dict, gold: dict) -> dict:
     gold_steps = merge_repeated_steps(gold["steps"])
     pred_steps = merge_repeated_steps(pred["steps"])
     etymon = score_etymon(pred.get("latin_form", ""), gold["latin_form"])
-    chain = score_transformations(
+    chain = asdict(score_transformations(
         [s["forms"][0] for s in pred_steps],
         [s["forms"] for s in gold_steps],
         gold_final_form=gold.get("final_form"),
         pred_periods=[s["period"] for s in pred_steps],
         ref_periods=[s["period"] for s in gold_steps],
-    )
-    return {"id": gold["id"], "etymon": asdict(etymon), "transformations": asdict(chain)}
+    ))
+    del chain["matches"]  # same information as "steps", in a less readable form
+    # original forms, when the predictions were converted (convert.py keeps them as *_raw)
+    raw = {s["form"]: s["form_raw"] for s in reversed(pred["steps"])
+           if s.get("form_raw") and s["form_raw"] != s.get("form")}
+    if pred.get("latin_form_raw") and pred["latin_form_raw"] != pred.get("latin_form"):
+        raw[pred["latin_form"]] = pred["latin_form_raw"]
+    return {
+        "id": gold["id"],
+        "word": f"{gold['etymon']} > {gold['text_form']}",
+        "latin_form": {"jury": gold["latin_form"], "model": pred.get("latin_form", "")},
+        "jury_steps": [_form(s["forms"]) for s in gold_steps],
+        "etymon": asdict(etymon),
+        "transformations": chain,
+        "original_forms": raw,
+    }
 
 
-def load_entries(path: str) -> Dict[str, dict]:
+def load_entries(path) -> Dict[str, dict]:
     """A JSON file holding either a list of entries or a single entry."""
     data = json.load(open(path, encoding="utf-8"))
     return {e["id"]: e for e in (data if isinstance(data, list) else [data])}
 
 
-def main(gold_path: str, pred_path: str, out_path: str = "evaluation_results.json") -> None:
+def summarise(results: List[dict], gold: Dict[str, dict]) -> dict:
+    def mean(key, part="transformations"):
+        vals = [r[part][key] for r in results if r[part][key] is not None]
+        return round(sum(vals) / len(vals), 3) if vals else None
+
+    tag_counts: Dict[str, int] = {}
+    for r in results:
+        for st in r["transformations"]["steps"]:
+            for name in {t.split(":")[0] for t in st["tags"]}:  # each kind once per step
+                tag_counts[name] = tag_counts.get(name, 0) + 1
+    return {
+        "entries_scored": len(results),
+        "entries_total": len(gold),
+        "no_prediction": [i for i in gold if i not in {r["id"] for r in results}],
+        "latin_form_correct": sum(not r["etymon"]["tags"] for r in results),
+        "final_form_correct": sum(r["transformations"]["final_form"] == 1.0 for r in results),
+        "exact_recall": mean("exact_recall"),
+        "exact_precision": mean("exact_precision"),
+        "recall": mean("recall"),
+        "precision": mean("precision"),
+        # order only means something when at least 2 steps were found
+        "order": (lambda v: round(sum(v) / len(v), 3) if v else None)(
+            [r["transformations"]["order"] for r in results
+             if sum(st["status"] in ("exact", "near") for st in r["transformations"]["steps"]) > 1]),
+        "date_accuracy": mean("date_accuracy"),
+        "etymon_score": mean("score", "etymon"),
+        "transformation_score": mean("score"),
+        "tag_counts": dict(sorted(tag_counts.items(), key=lambda x: -x[1])),
+    }
+
+
+def _fmt(x) -> str:
+    return "–" if x is None else f"{x:.2f}"
+
+
+def _with_raw(form: str, r: dict) -> str:
+    raw = r.get("original_forms", {}).get(form)
+    return f"{form} ← {raw}" if raw else form
+
+
+def write_report(results: List[dict], summary: dict, run: Optional[dict], split: str, path: Path) -> None:
+    title = run["name"] if run else path.parent.name
+    lines = [f"# {title} — {split}", ""]
+    if run:
+        lines += [f"Model `{run.get('model')}`, prompt `{run.get('prompt')}`, last run {run.get('last_run')}.", ""]
+        if run.get("change"):
+            lines += [f"Change from `{run.get('based_on')}`: {run['change']}", ""]
+
+    n = summary["entries_scored"]
+    lines += ["## Summary", "",
+              "| | |", "|---|---|",
+              f"| words scored | {n}/{summary['entries_total']} |",
+              f"| Latin form correct | {summary['latin_form_correct']}/{n} |",
+              f"| final form correct | {summary['final_form_correct']}/{n} |",
+              f"| jury steps found, exact (recall) | {_fmt(summary['exact_recall'])} |",
+              f"| model steps that are right, exact (precision) | {_fmt(summary['exact_precision'])} |",
+              f"| order (words with 2+ steps found) | {_fmt(summary['order'])} |",
+              f"| dates | {_fmt(summary['date_accuracy'])} |",
+              f"| weighted score: etymon / steps | {_fmt(summary['etymon_score'])} / {_fmt(summary['transformation_score'])} |",
+              "", "Errors (number of model steps with each tag): "
+              + (", ".join(f"{k} {v}" for k, v in summary["tag_counts"].items()) or "none"), ""]
+
+    lines += ["## Per word", "",
+              "| word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |",
+              "|---|---|---|---|---|---|---|---|"]
+    for r in results:
+        t = r["transformations"]
+        n_gold, n_pred = len(r["jury_steps"]), len(t["steps"])
+        n_found = sum(s["status"] == "exact" for s in t["steps"])
+        counts: Dict[str, int] = {}
+        for s in t["steps"]:
+            for name in {tag.split(":")[0] for tag in s["tags"]}:
+                counts[name] = counts.get(name, 0) + 1
+        main = ", ".join(k for k, _ in sorted(counts.items(), key=lambda x: -x[1])[:3]) or "–"
+        lines.append(f"| {r['word']} | {'✓' if not r['etymon']['tags'] else '✗'} | {n_found}/{n_gold} "
+                     f"| {n_found}/{n_pred} | {_fmt(t['order']) if n_found > 1 else '–'} "
+                     f"| {'✓' if t['final_form'] == 1.0 else '✗'} | {_fmt(t['date_accuracy'])} | {main} |")
+
+    for r in results:
+        t = r["transformations"]
+        lines += ["", f"## {r['word']} ({r['id']})", "",
+                  f"Latin form: jury {r['latin_form']['jury']}, model {_with_raw(r['latin_form']['model'], r)} "
+                  + ("✓" if not r["etymon"]["tags"] else "✗ " + ", ".join(r["etymon"]["tags"])), "",
+                  "| # | jury | model | |", "|---|---|---|---|"]
+        found = {s["gold_step"]: s for s in t["steps"] if s["status"] in ("exact", "near")}
+        for j, form in enumerate(r["jury_steps"], 1):
+            s = found.get(j)
+            if s is None:
+                lines.append(f"| {j} | {form} | | not found |")
+            else:
+                mark = "✓" if s["status"] == "exact" else "≈"
+                lines.append(f"| {j} | {form} | {_with_raw(s['form'], r)} (step {s['step']}) | {(mark + ' ' + ', '.join(s['tags'])).strip()} |")
+        wrong = [s for s in t["steps"] if s["status"] in ("wrong", "extra")]
+        if wrong:
+            lines += ["", "Model steps that match no jury step:", "",
+                      "| model step | form | closest jury step | errors |", "|---|---|---|---|"]
+            for s in wrong:
+                closest = f"{s['gold_step']}: {s['gold_form']}" if s["gold_step"] else "–"
+                lines.append(f"| {s['step']} | {_with_raw(s['form'], r)} | {closest} | {', '.join(s['tags'])} |")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def evaluate_files(gold_path, pred_path) -> dict:
+    """Scores every prediction, writes <split>_evaluation.json and <split>_report.md next to the predictions."""
+    gold_path, pred_path = Path(gold_path), Path(pred_path)
     gold = load_entries(gold_path)
     preds = load_entries(pred_path)
     results = [score_entry(preds[i], gold[i]) for i in gold if i in preds]
     if not results:
         sys.exit("no prediction matches a gold id")
 
-    def mean(key, part="transformations"):
-        vals = [r[part][key] for r in results if r[part][key] is not None]
-        return f"{sum(vals) / len(vals):.3f}" if vals else "-"
+    split = pred_path.name.split("_")[0] if "_" in pred_path.name else gold_path.stem
+    config_path = pred_path.parent / "config.json"
+    run = json.loads(config_path.read_text(encoding="utf-8")) if config_path.exists() else None
+    summary = summarise(results, gold)
 
-    print(f"entries scored: {len(results)}/{len(gold)}")
-    print(f"etymon score        {mean('score', 'etymon')}")
-    print(f"transformation score {mean('score')}  (before notation deductions: {mean('base_score')})")
-    print(f"recall    weighted {mean('recall')}   exact {mean('exact_recall')}")
-    print(f"precision weighted {mean('precision')}   exact {mean('exact_precision')}")
-    print(f"order {mean('order')}   final form {mean('final_form')}   dates {mean('date_accuracy')}")
-    tag_counts: Dict[str, int] = {}
-    for r in results:
-        for st in r["transformations"]["steps"]:
-            for t in st["tags"]:
-                name = t.split(":")[0]
-                tag_counts[name] = tag_counts.get(name, 0) + 1
-    if tag_counts:
-        print("error tags:", ", ".join(f"{k} {v}" for k, v in sorted(tag_counts.items(), key=lambda x: -x[1])))
-    json.dump(results, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    print(f"details per entry and per step: {out_path}")
+    eval_path = pred_path.parent / f"{split}_evaluation.json"
+    report_path = pred_path.parent / f"{split}_report.md"
+    output = {"run": run, "split": split, "summary": summary, "entries": results}
+    eval_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_report(results, summary, run, split, report_path)
+
+    n = summary["entries_scored"]
+    print(f"words scored {n}/{summary['entries_total']}   Latin form correct {summary['latin_form_correct']}/{n}"
+          f"   final form correct {summary['final_form_correct']}/{n}")
+    print(f"recall exact {_fmt(summary['exact_recall'])} (weighted {_fmt(summary['recall'])})   "
+          f"precision exact {_fmt(summary['exact_precision'])} (weighted {_fmt(summary['precision'])})")
+    print(f"order {_fmt(summary['order'])}   dates {_fmt(summary['date_accuracy'])}   "
+          f"weighted score etymon {_fmt(summary['etymon_score'])} / steps {_fmt(summary['transformation_score'])}")
+    if summary["tag_counts"]:
+        print("errors:", ", ".join(f"{k} {v}" for k, v in summary["tag_counts"].items()))
+    print(f"-> {eval_path}\n-> {report_path}")
+    return output
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    evaluate_files(*sys.argv[1:3])
