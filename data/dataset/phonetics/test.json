@@ -281,11 +281,7 @@
     "source": {
       "report": "2024_rapport_seconde.pdf",
       "pages": "35-36"
-    },
-    "uncertain_steps": [
-      11
-    ],
-    "reviewed": true
+    }
   },
   {
     "id": "2025_externe_phon_a",
@@ -693,11 +689,7 @@
     "source": {
       "report": "2025_rapport_seconde.pdf",
       "pages": "34-35"
-    },
-    "uncertain_steps": [
-      10
-    ],
-    "reviewed": true
+    }
   },
   {
     "id": "2026_externe_phon_a",
@@ -927,8 +919,6 @@
     "source": {
       "report": "2026_rapport_seconde.pdf",
       "pages": "46"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   }
 ]

@@ -225,9 +225,7 @@
     "source": {
       "report": "2016_rapport_seconde.pdf",
       "pages": "41"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   },
   {
     "id": "2017_externe_phon_a",
@@ -489,9 +487,7 @@
     "source": {
       "report": "2017_rapport_seconde.pdf",
       "pages": "41-42"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   },
   {
     "id": "2018_externe_phon_a",
@@ -786,9 +782,7 @@
     "source": {
       "report": "2018_rapport_seconde.pdf",
       "pages": "44"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   },
   {
     "id": "2019_externe_phon_a",
@@ -987,9 +981,7 @@
     "source": {
       "report": "2019_rapport_seconde.pdf",
       "pages": "30"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   },
   {
     "id": "2020_externe_phon_a",
@@ -1404,9 +1396,7 @@
     "source": {
       "report": "2020_rapport_seconde.pdf",
       "pages": "31-32"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   },
   {
     "id": "2021_externe_phon_a",
@@ -1591,11 +1581,7 @@
     "source": {
       "report": "2021_rapport_seconde.pdf",
       "pages": "25-26"
-    },
-    "uncertain_steps": [
-      1
-    ],
-    "reviewed": true
+    }
   },
   {
     "id": "2022_externe_phon_a",
@@ -1819,9 +1805,7 @@
     "source": {
       "report": "2022_rapport_seconde.pdf",
       "pages": "30-31"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   },
   {
     "id": "2023_externe_phon_a",
@@ -2116,8 +2100,6 @@
     "source": {
       "report": "2023_rapport_seconde.pdf",
       "pages": "31-33"
-    },
-    "uncertain_steps": [],
-    "reviewed": true
+    }
   }
 ]
