@@ -111,8 +111,9 @@ def main():
     for n, e in enumerate(todo):
         if n:
             time.sleep(sleep)
-        messages = build_messages(prompt, e["etymon"], e["text_form"])
-        rec = {"id": e["id"], "model": model, "input": {"etymon": e["etymon"], "french": e["text_form"]}}
+        messages = build_messages(prompt, e["etymon"], e["text_form"], e.get("modern_form", ""))
+        rec = {"id": e["id"], "model": model,
+               "input": {"etymon": e["etymon"], "french": e["text_form"], "modern": e.get("modern_form", "")}}
         for attempt in range(args.retries):
             try:
                 res = call(model, prov["base_url"], messages, OUTPUT_SCHEMA, api_key,

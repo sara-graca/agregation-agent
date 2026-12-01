@@ -24,20 +24,19 @@ Errors (number of model steps with each tag): unrelated 23, substituted_chars 20
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✗ | 1/13 | 1/10 | – | ✓ | 1.00 | unrelated, missing_chars, stress |
-| bonitate > bonté | ✗ | 1/15 | 1/7 | – | ✓ | 0.00 | diacritic, stress, substituted_chars |
-| pugnos > poinz | ✗ | 1/17 | 1/9 | – | ✓ | 0.00 | unrelated, missing_chars, substituted_chars |
+| bonitate > bonté | ✗ | 1/15 | 1/7 | – | ✓ | 0.00 | stress, diacritic, substituted_chars |
+| pugnos > poinz | ✗ | 1/17 | 1/9 | – | ✓ | 0.00 | unrelated, missing_chars, stress |
 | regem > rei | ✗ | 2/11 | 2/7 | 1.00 | ✓ | 1.00 | substituted_chars, missing_chars, unrelated |
 | peccatos > pechiez | ✓ | 0/24 | 0/5 | – | ✗ | – | substituted_chars, diacritic, missing_chars |
-| cinerem > cendre | ✗ | 1/10 | 1/6 | – | ✓ | 0.00 | substituted_chars, stress, extra_chars |
+| cinerem > cendre | ✗ | 1/10 | 1/6 | – | ✓ | 0.00 | stress, extra_chars, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/9 | – | ✗ | – | stress, substituted_chars, missing_chars |
-| calidum > chaut | ✗ | 1/16 | 1/7 | – | ✓ | 0.00 | unrelated, substituted_chars, stress |
+| calidum > chaut | ✗ | 1/16 | 1/7 | – | ✓ | 0.00 | unrelated, stress, substituted_chars |
 
 ## cantare > chanter (2016_externe_phon_a)
 
-Latin form: jury [kantáre], model [kántaRe] ← [ˈkantaʀe] ✗ stress, substituted_chars:1
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [kantáre] | [kántaRe] ← [ˈkantaʀe] | ✗ stress, substituted_chars:1 |
 | 1 | [kantáre] | | not found |
 | 2 | [k̮antáre] | | not found |
 | 3 | [t̮antáre] | | not found |
@@ -68,10 +67,9 @@ Model steps that match no jury step:
 
 ## bonitate > bonté (2017_externe_phon_a)
 
-Latin form: jury [bŏnĭtā́tĕ], model [bonítate] ← [boˈnitate] ✗ stress
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [bŏnĭtā́tĕ] | [bonítate] ← [boˈnitate] | ✗ stress |
 | 1 | [bǫnĭtátę] | | not found |
 | 2 | [bǫnẹtā́tę] | | not found |
 | 3 | [bǫntā́tę] | | not found |
@@ -101,10 +99,9 @@ Model steps that match no jury step:
 
 ## pugnos > poinz (2018_externe_phon_a)
 
-Latin form: jury [pŭ́ṅnōs], model [pgnǫ́s] ← [ˈpgnɔs] ✗ stress, diacritic:1, substituted_chars:1, missing_chars:1
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [pŭ́ṅnōs] | [pgnǫ́s] ← [ˈpgnɔs] | ✗ stress, diacritic:1, substituted_chars:1, missing_chars:1 |
 | 1 | [pŭ́ṅnọs] | | not found |
 | 2 | [pŭ́yn̮n̮ọs] | | not found |
 | 3 | [pọ́yn̮n̮ọs] | | not found |
@@ -138,10 +135,9 @@ Model steps that match no jury step:
 
 ## regem > rei (2019_externe_phon_a)
 
-Latin form: jury [rḗgem], model [rẹ́̄gēm] ← [ˈreːɡeːm] ✗ diacritic:1
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [rḗgem] | [rẹ́̄gēm] ← [ˈreːɡeːm] | ✗ diacritic:1 |
 | 1 | [rḗge] | | not found |
 | 2 | [rẹ́ge] | | not found |
 | 3 | [rẹ́yye] | | not found |
@@ -166,10 +162,9 @@ Model steps that match no jury step:
 
 ## peccatos > pechiez (2020_externe_phon_a)
 
-Latin form: jury [pekkā́tos], model [pekkátos] ✓
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [pekkā́tos] | [pekkátos] | ✓ |
 | 1 | [pẹkkā́tos] | | not found |
 | 2 | [pẹkkā́dos] | | not found |
 | 3 | [pẹkk̮ā́dos] | | not found |
@@ -207,10 +202,9 @@ Model steps that match no jury step:
 
 ## cinerem > cendre (2021_externe_phon_a)
 
-Latin form: jury [kĭ́nĕre(m)], model [kinę́ręm] ← [kiˈnɛrɛm] ✗ stress, diacritic:2
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [kĭ́nĕre(m)] | [kinę́ręm] ← [kiˈnɛrɛm] | ✗ stress, diacritic:2 |
 | 1 | [kẹ́nęrę] | | not found |
 | 2 | [t͜sẹ́ndrę] | | not found |
 | 3 | [tsẹ́ndrę] | | not found |
@@ -234,10 +228,9 @@ Model steps that match no jury step:
 
 ## meliorem > meillor (2022_externe_phon_a)
 
-Latin form: jury [melĭṓre(m)], model [męlíǫręm] ← [mɛlˈiɔrɛm] ✗ stress, diacritic:3
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [melĭṓre(m)] | [męlíǫręm] ← [mɛlˈiɔrɛm] | ✗ stress, diacritic:3 |
 | 1 | [melyṓre] | | not found |
 | 2 | [meyl̮yọ́re] / [mel̮ọ́re] | | not found |
 | 3 | [mẹyl̮yọ́re] / [mẹl̮ọ́re] | | not found |
@@ -267,10 +260,9 @@ Model steps that match no jury step:
 
 ## calidum > chaut (2023_externe_phon_a)
 
-Latin form: jury [kálĭdŭm], model [kalílidum] ← [ka.ˈlili.dum] ✗ stress, extra_chars:2
-
-| # | jury | model | |
+| # | jury | model | result |
 |---|---|---|---|
+| 0 (Latin) | [kálĭdŭm] | [kalílidum] ← [ka.ˈlili.dum] | ✗ stress, extra_chars:2 |
 | 1 | [kálĭdŭ(m)] | | not found |
 | 2 | [kál(ĭ)dŭ] | | not found |
 | 3 | [káłdŭ] | | not found |

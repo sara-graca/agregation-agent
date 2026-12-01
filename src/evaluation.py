@@ -778,10 +778,11 @@ def write_report(results: List[dict], summary: dict, run: Optional[dict], split:
 
     for r in results:
         t = r["transformations"]
+        latin_result = "✓" if not r["etymon"]["tags"] else "✗ " + ", ".join(r["etymon"]["tags"])
         lines += ["", f"## {r['word']} ({r['id']})", "",
-                  f"Latin form: jury {r['latin_form']['jury']}, model {_with_raw(r['latin_form']['model'], r)} "
-                  + ("✓" if not r["etymon"]["tags"] else "✗ " + ", ".join(r["etymon"]["tags"])), "",
-                  "| # | jury | model | |", "|---|---|---|---|"]
+                  "| # | jury | model | result |", "|---|---|---|---|",
+                  # step 0: the Latin etymon
+                  f"| 0 (Latin) | {r['latin_form']['jury']} | {_with_raw(r['latin_form']['model'], r)} | {latin_result} |"]
         found = {s["gold_step"]: s for s in t["steps"] if s["status"] in ("exact", "near")}
         for j, form in enumerate(r["jury_steps"], 1):
             s = found.get(j)

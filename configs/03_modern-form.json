@@ -1,0 +1,9 @@
+{
+  "name": "03_modern-form",
+  "based_on": "01_ipa-conversion",
+  "change": "the modern French word is added to the prompt (prompt v2), e.g. regem > rei (français moderne : roi)",
+  "output": "runs",
+  "provider": "groq",
+  "prompt": "v2",
+  "convert_ipa": true
+}

@@ -43,10 +43,19 @@ Answer only in JSON conforming to the schema.""",
     },
 }
 
+# v2: v1 + the modern French word, so that the target of the evolution is clear
+# (the exam gives the Old French form of the text, e.g. regem > rei, modern roi)
+PROMPTS["v2"] = {
+    "system": PROMPTS["v1"]["system"],
+    "user": PROMPTS["v1"]["user"].replace(
+        "{etymon} > {french}.", "{etymon} > {french} (français moderne : {modern})."),
+}
 
-def build_messages(version: str, etymon: str, french: str) -> list:
+
+def build_messages(version: str, etymon: str, french: str, modern: str = "") -> list:
+    """{modern} is only used by the prompt versions that contain it (v2)."""
     prompt = PROMPTS[version]
     return [
         {"role": "system", "content": prompt["system"]},
-        {"role": "user", "content": prompt["user"].format(etymon=etymon, french=french)},
+        {"role": "user", "content": prompt["user"].format(etymon=etymon, french=french, modern=modern)},
     ]
