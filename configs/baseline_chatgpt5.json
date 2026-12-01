@@ -1,0 +1,6 @@
+{
+  "name": "chatgpt5",
+  "output": "baselines",
+  "provider": "azure",
+  "prompt": "v1"
+}

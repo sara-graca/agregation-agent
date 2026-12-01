@@ -24,4 +24,13 @@ PROVIDERS = {
         "sleep": 1,
         "extra": {},
     },
+    "azure": {  # GPT-5 deployed on the user's Azure AI Foundry resource
+        "name": "chatgpt5",
+        "api_key_env": "AZURE_OPENAI_API_KEY",
+        "base_url": "https://manuelapacheco-de-andrade-5515-r.services.ai.azure.com/openai/v1",
+        "model": "gpt-5",  # Azure deployment name
+        "stream": True,
+        "sleep": 1,
+        "extra": {},
+    },
 }
