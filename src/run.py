@@ -129,7 +129,10 @@ def run_once(config: dict, split: str, run: int, args) -> None:
             except Exception as ex:  # network, HTTP, or invalid JSON
                 rec.update(prediction=None, error=f"{type(ex).__name__}: {ex}")
                 print(f"  {e['id']} attempt {attempt + 1} failed: {rec['error']}")
-                if isinstance(ex, HTTPError) and ex.code in (400, 401, 402, 403, 404):
+                # json_validate_failed (HTTP 400): the model's answer did not fit the JSON format.
+                # That is the model's fault, not the request's, so it is worth asking again.
+                bad_answer = isinstance(ex, HTTPError) and "json_validate_failed" in str(ex)
+                if isinstance(ex, HTTPError) and ex.code in (400, 401, 402, 403, 404) and not bad_answer:
                     sys.exit("  not retryable (bad request, key, balance or model): stopping")
                 if attempt + 1 < args.retries:
                     time.sleep(sleep * 2 ** (attempt + 1))

@@ -1,6 +1,6 @@
 # qwen — dev
 
-Model `qwen/qwen3.8-27b`, prompt `v1`, last run 2026-11-30T16:37:58+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v1`, last run 2026-12-02T13:34:20+00:00.
 
 ## Summary
 
@@ -21,13 +21,13 @@ Errors (number of model steps with each tag): ipa_symbol 53, unrelated 39, stres
 
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
-| cantare > chanter | ✗ | 0/13 | 0/10 | – | ✗ | – | ipa_symbol, unrelated, missing_chars |
+| cantare > chanter | ✗ | 0/13 | 0/10 | – | ✗ | – | ipa_symbol, unrelated, stress |
 | bonitate > bonté | ✗ | 0/15 | 0/7 | – | ✗ | – | ipa_symbol, unrelated, stress |
-| pugnos > poinz | ✗ | 0/17 | 0/9 | – | ✗ | – | ipa_symbol, unrelated, substituted_chars |
+| pugnos > poinz | ✗ | 0/17 | 0/9 | – | ✗ | – | ipa_symbol, unrelated, stress |
 | regem > rei | ✗ | 0/11 | 0/7 | – | ✗ | – | stress, ipa_symbol, substituted_chars |
 | peccatos > pechiez | ✓ | 0/24 | 0/5 | – | ✗ | – | ipa_symbol, unrelated, substituted_chars |
-| cinerem > cendre | ✗ | 0/10 | 0/7 | – | ✗ | – | ipa_symbol, unrelated, substituted_chars |
-| meliorem > meillor | ✗ | 0/12 | 0/9 | – | ✗ | – | ipa_symbol, unrelated, substituted_chars |
+| cinerem > cendre | ✗ | 0/10 | 0/7 | – | ✗ | – | ipa_symbol, unrelated, stress |
+| meliorem > meillor | ✗ | 0/12 | 0/9 | – | ✗ | – | ipa_symbol, unrelated, stress |
 | calidum > chaut | ✗ | 0/16 | 0/7 | – | ✗ | – | unrelated, ipa_symbol |
 
 ## cantare > chanter (2016_externe_phon_a)

@@ -15,9 +15,10 @@
       "reasoning_format": "parsed",
       "max_completion_tokens": 4000
     },
-    "last_run": "2026-12-02T12:31:35+00:00"
+    "last_run": "2026-12-02T13:57:32+00:00"
   },
   "split": "dev",
+  "run_number": 1,
   "summary": {
     "entries_scored": 8,
     "entries_total": 8,

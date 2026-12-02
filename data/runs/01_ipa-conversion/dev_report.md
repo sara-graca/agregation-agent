@@ -1,6 +1,6 @@
 # 01_ipa-conversion — dev
 
-Model `qwen/qwen3.8-27b`, prompt `v1`, last run 2026-12-02T12:31:35+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v1`, last run 2026-12-02T13:57:32+00:00.
 
 Change from `baselines/qwen`: same answers as the baseline (no new API call), with IPA symbols converted to Bourciez notation
 
@@ -28,7 +28,7 @@ Errors (number of model steps with each tag): unrelated 23, substituted_chars 20
 | pugnos > poinz | ✗ | 1/17 | 1/9 | – | ✓ | 0.00 | unrelated, missing_chars, stress |
 | regem > rei | ✗ | 2/11 | 2/7 | 1.00 | ✓ | 1.00 | substituted_chars, missing_chars, unrelated |
 | peccatos > pechiez | ✓ | 0/24 | 0/5 | – | ✗ | – | substituted_chars, diacritic, missing_chars |
-| cinerem > cendre | ✗ | 1/10 | 1/6 | – | ✓ | 0.00 | stress, extra_chars, substituted_chars |
+| cinerem > cendre | ✗ | 1/10 | 1/6 | – | ✓ | 0.00 | extra_chars, stress, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/9 | – | ✗ | – | stress, substituted_chars, missing_chars |
 | calidum > chaut | ✗ | 1/16 | 1/7 | – | ✓ | 0.00 | unrelated, stress, substituted_chars |
 

@@ -1,6 +1,6 @@
 # 02_prompt-english — dev
 
-Model `qwen/qwen3.8-27b`, prompt `v1-en`, last run 2026-11-30T17:46:18+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v1-en`, last run 2026-12-02T13:58:01+00:00.
 
 Change from `01_ipa-conversion`: instructions in English instead of French
 
@@ -26,7 +26,7 @@ Errors (number of model steps with each tag): unrelated 25, stress 18, substitut
 | cantare > chanter | ✓ | 1/13 | 1/8 | – | ✗ | 0.00 | stress, missing_chars, diacritic |
 | bonitate > bonté | ✗ | 0/15 | 0/2 | – | ✗ | – | unrelated, missing_brackets |
 | pugnos > poinz | ✗ | 0/17 | 0/8 | – | ✗ | – | unrelated, stress, substituted_chars |
-| regem > rei | ✗ | 1/11 | 1/6 | – | ✓ | 0.00 | diacritic, stress, extra_chars |
+| regem > rei | ✗ | 1/11 | 1/6 | – | ✓ | 0.00 | diacritic, extra_chars, stress |
 | peccatos > pechiez | ✓ | 0/24 | 0/9 | – | ✗ | – | unrelated, missing_chars, substituted_chars |
 | cinerem > cendre | ✗ | 1/10 | 1/13 | – | ✓ | 1.00 | stress, substituted_chars, unrelated |
 | meliorem > meillor | ✗ | 0/12 | 0/6 | – | ✗ | – | unrelated, missing_brackets, diacritic |
