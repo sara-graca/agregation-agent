@@ -1,6 +1,12 @@
-"""Run one config on a dataset split, then evaluate it; resumable.
+"""Run configs on a dataset split, then evaluate them; resumable.
 
     python -m src.run configs/baseline_qwen.json --split dev
+    python -m src.run configs/01_ipa-conversion.json configs/03_modern-form.json --repeats 3
+
+--repeats N runs each config N times (the model gives a different answer each time).
+Runs already done are skipped, so --repeats 3 on a config run once adds 2 more runs.
+Run 1 uses the file names below; runs 2, 3... add _run2, _run3 (dev_predictions_run2.json).
+After the runs, <split>_summary.md gives the scores of every run with their average.
 
 The config (see configs/) says which provider, model and prompt to use, and where
 to save: data/<output>/<name>/, where output is "baselines" or "runs".
@@ -10,6 +16,7 @@ That folder gets:
     <split>_predictions.json    the parsed answers (input of evaluation.py)
     <split>_evaluation.json     scores and error tags      (written by evaluation.py)
     <split>_report.md           tables to read             (written by evaluation.py)
+    <split>_summary.md          one line per run + average (written by evaluation.py)
 
 Put the provider's API key in .env (e.g. GROQ_API_KEY=...; name in providers.py),
 or set it in the terminal: $env:GROQ_API_KEY = "...".
@@ -17,6 +24,7 @@ Words already answered are skipped, so an interrupted run can simply be restarte
 
 Options a config can add (missing options are off):
     "reuse_responses": "baselines/qwen"   take the answers of that run instead of calling the API
+                                          (run 2 reuses that config's run 2, and so on)
     "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
 """
 
@@ -30,7 +38,7 @@ from pathlib import Path
 
 from .client import HTTPError, call
 from .convert import convert_prediction, leftover_symbols
-from .evaluation import evaluate_files
+from .evaluation import evaluate_files, write_runs_summary
 from .prompts import build_messages
 from .providers import PROVIDERS
 from .schema import OUTPUT_SCHEMA
@@ -62,21 +70,18 @@ def export_predictions(responses: dict, path: Path, convert_ipa: bool = False) -
     return preds
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("config", help="path to a config file, e.g. configs/baseline_qwen.json")
-    ap.add_argument("--split", default="dev")
-    ap.add_argument("--retries", type=int, default=3)
-    ap.add_argument("--retry-errors", action="store_true", help="redo words logged with an error")
-    args = ap.parse_args()
+def suffix(run: int) -> str:
+    return "" if run == 1 else f"_run{run}"
 
-    config = json.loads(Path(args.config).read_text(encoding="utf-8"))
+
+def run_once(config: dict, split: str, run: int, args) -> None:
     prov = PROVIDERS[config["provider"]]
     # Settings missing from the config fall back to the provider's defaults
     model = config.get("model", prov["model"])
     sleep = config.get("sleep", prov["sleep"])
     extra = config.get("extra", prov["extra"])
     prompt = config.get("prompt", "v1")
+    label = f"{config['name']} on {split}, run {run}"
 
     out_dir = ROOT / "data" / config.get("output", "runs") / config["name"]
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -84,19 +89,19 @@ def main():
             "last_run": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     (out_dir / "config.json").write_text(json.dumps(used, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    gold_path = ROOT / f"data/dataset/phonetics/{args.split}.json"
+    gold_path = ROOT / f"data/dataset/phonetics/{split}.json"
     entries = json.loads(gold_path.read_text(encoding="utf-8"))
-    responses_path = out_dir / f"{args.split}_responses.jsonl"
+    responses_path = out_dir / f"{split}_responses{suffix(run)}.jsonl"
     responses = load_responses(responses_path)
 
     if config.get("reuse_responses"):
-        # no API call: copy the answers of an earlier run
-        source = ROOT / "data" / config["reuse_responses"] / f"{args.split}_responses.jsonl"
+        # no API call: copy the answers of the same run of an earlier config
+        source = ROOT / "data" / config["reuse_responses"] / f"{split}_responses{suffix(run)}.jsonl"
         if not source.exists():
-            sys.exit(f"{source} not found: run that config on {args.split} first")
+            sys.exit(f"{source} not found: run {config['reuse_responses']} on {split} (run {run}) first")
         responses = load_responses(source)
         responses_path.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
-        print(f"{config['name']} on {args.split}: reusing {len(responses)} answers from {config['reuse_responses']}")
+        print(f"{label}: reusing {len(responses)} answers from {config['reuse_responses']}")
         entries = []  # nothing to send to the API
 
     api_key = os.environ.get(prov["api_key_env"])
@@ -106,7 +111,7 @@ def main():
     todo = [e for e in entries
             if e["id"] not in responses or (args.retry_errors and not responses[e["id"]].get("prediction"))]
     if entries:
-        print(f"{config['name']} on {args.split}: {len(todo)} to do, {len(entries) - len(todo)} already done")
+        print(f"{label}: {len(todo)} to do, {len(entries) - len(todo)} already done")
 
     for n, e in enumerate(todo):
         if n:
@@ -133,8 +138,10 @@ def main():
         with responses_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
         print(f"[{n + 1}/{len(todo)}] {e['id']}: {'ok' if rec['prediction'] else 'ERROR'}")
+        if n + 1 == len(todo):
+            time.sleep(sleep)  # leave the quota time to refill before the next run
 
-    pred_path = out_dir / f"{args.split}_predictions.json"
+    pred_path = out_dir / f"{split}_predictions{suffix(run)}.json"
     preds = export_predictions(responses, pred_path, config.get("convert_ipa", False))
     print(f"{len(preds)} predictions -> {pred_path}")
     if config.get("convert_ipa"):
@@ -145,6 +152,24 @@ def main():
     print()
     if preds:
         evaluate_files(gold_path, pred_path)
+    print()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("configs", nargs="+", help="one or more config files, e.g. configs/baseline_qwen.json")
+    ap.add_argument("--split", default="dev")
+    ap.add_argument("--repeats", type=int, default=1, help="number of runs of each config (default 1)")
+    ap.add_argument("--retries", type=int, default=3)
+    ap.add_argument("--retry-errors", action="store_true", help="redo words logged with an error")
+    args = ap.parse_args()
+
+    for path in args.configs:
+        config = json.loads(Path(path).read_text(encoding="utf-8"))
+        for run in range(1, args.repeats + 1):
+            run_once(config, args.split, run, args)
+        out_dir = ROOT / "data" / config.get("output", "runs") / config["name"]
+        write_runs_summary(out_dir, args.split)
 
 
 if __name__ == "__main__":

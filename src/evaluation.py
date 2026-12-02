@@ -15,7 +15,8 @@ against the agrégation jury's answer. The jury's explanations are not evaluated
 Usage (each file may hold a list of entries or a single entry):
     python -m src.evaluation data/dataset/phonetics/dev.json data/baselines/qwen/dev_predictions.json
 Writes <split>_evaluation.json (all details) and <split>_report.md (tables to read)
-next to the predictions file. run.py calls this automatically at the end of a run.
+next to the predictions file (dev_predictions_run2.json gives dev_evaluation_run2.json, ...).
+run.py calls this automatically at the end of a run.
 """
 
 from dataclasses import asdict, dataclass, field
@@ -740,7 +741,7 @@ def _with_raw(form: str, r: dict) -> str:
 
 def write_report(results: List[dict], summary: dict, run: Optional[dict], split: str, path: Path) -> None:
     title = run["name"] if run else path.parent.name
-    lines = [f"# {title} — {split}", ""]
+    lines = [f"# {title} — {split}", ""]  # split may read "dev, run 2"
     if run:
         lines += [f"Model `{run.get('model')}`, prompt `{run.get('prompt')}`, last run {run.get('last_run')}.", ""]
         if run.get("change"):
@@ -811,15 +812,20 @@ def evaluate_files(gold_path, pred_path) -> dict:
         sys.exit("no prediction matches a gold id")
 
     split = pred_path.name.split("_")[0] if "_" in pred_path.name else gold_path.stem
+    number = run_number(pred_path)
     config_path = pred_path.parent / "config.json"
     run = json.loads(config_path.read_text(encoding="utf-8")) if config_path.exists() else None
     summary = summarise(results, gold)
 
-    eval_path = pred_path.parent / f"{split}_evaluation.json"
-    report_path = pred_path.parent / f"{split}_report.md"
-    output = {"run": run, "split": split, "summary": summary, "entries": results}
+    # dev_predictions.json -> dev_evaluation.json; dev_predictions_run2.json -> dev_evaluation_run2.json
+    if "predictions" in pred_path.stem:
+        eval_path = pred_path.with_name(pred_path.stem.replace("predictions", "evaluation") + ".json")
+        report_path = pred_path.with_name(pred_path.stem.replace("predictions", "report") + ".md")
+    else:
+        eval_path, report_path = pred_path.with_name(f"{split}_evaluation.json"), pred_path.with_name(f"{split}_report.md")
+    output = {"run": run, "split": split, "run_number": number, "summary": summary, "entries": results}
     eval_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
-    write_report(results, summary, run, split, report_path)
+    write_report(results, summary, run, split if number == 1 else f"{split}, run {number}", report_path)
 
     n = summary["entries_scored"]
     print(f"words scored {n}/{summary['entries_total']}   Latin form correct {summary['latin_form_correct']}/{n}"
@@ -832,6 +838,59 @@ def evaluate_files(gold_path, pred_path) -> dict:
         print("errors:", ", ".join(f"{k} {v}" for k, v in summary["tag_counts"].items()))
     print(f"-> {eval_path}\n-> {report_path}")
     return output
+
+
+# several runs of one config
+
+def run_number(path: Path) -> int:
+    """dev_evaluation.json -> 1, dev_evaluation_run3.json -> 3"""
+    m = re.search(r"_run(\d+)$", path.stem)
+    return int(m.group(1)) if m else 1
+
+
+RUN_COLUMNS = [  # (title, key in the summary, shown as a fraction of the words)
+    ("Latin form correct", "latin_form_correct", True),
+    ("final form correct", "final_form_correct", True),
+    ("jury steps found", "exact_recall", False),
+    ("model steps right", "exact_precision", False),
+    ("order", "order", False),
+    ("dates", "date_accuracy", False),
+]
+
+
+def load_runs(folder: Path, split: str) -> List[dict]:
+    """The summaries of every run of one config, in run order."""
+    files = sorted(folder.glob(f"{split}_evaluation*.json"), key=run_number)
+    return [json.loads(f.read_text(encoding="utf-8"))["summary"] for f in files]
+
+
+def mean_and_range(runs: List[dict], key: str, fraction: bool) -> str:
+    vals = [r[key] for r in runs if r[key] is not None]
+    if not vals:
+        return "–"
+    if fraction:
+        n = runs[0]["entries_scored"]
+        mean = f"{sum(vals) / len(vals):.1f}/{n}"
+        return mean if len(vals) == 1 else f"{mean} ({min(vals)}–{max(vals)})"
+    mean = f"{sum(vals) / len(vals):.2f}"
+    return mean if len(vals) == 1 else f"{mean} ({min(vals):.2f}–{max(vals):.2f})"
+
+
+def write_runs_summary(folder: Path, split: str) -> None:
+    """<split>_summary.md: one line per run, then the average (and range) over the runs."""
+    runs = load_runs(folder, split)
+    if not runs:
+        return
+    lines = [f"# {folder.name} — {split}: {len(runs)} run(s)", "",
+             "| run | " + " | ".join(c[0] for c in RUN_COLUMNS) + " |",
+             "|---" * (len(RUN_COLUMNS) + 1) + "|"]
+    for i, r in enumerate(runs, 1):
+        cells = [f"{r[k]}/{r['entries_scored']}" if frac else _fmt(r[k]) for _, k, frac in RUN_COLUMNS]
+        lines.append(f"| {i} | " + " | ".join(cells) + " |")
+    lines.append("| **average (min–max)** | " + " | ".join(mean_and_range(runs, k, f) for _, k, f in RUN_COLUMNS) + " |")
+    path = folder / f"{split}_summary.md"
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"-> {path}")
 
 
 if __name__ == "__main__":
