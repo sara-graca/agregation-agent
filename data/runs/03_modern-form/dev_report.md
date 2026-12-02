@@ -1,6 +1,6 @@
 # 03_modern-form — dev
 
-Model `qwen/qwen3.8-27b`, prompt `v2`, last run 2026-12-01T09:29:29+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v2`, last run 2026-12-02T16:09:24+00:00.
 
 Change from `01_ipa-conversion`: the modern French word is added to the prompt (prompt v2), e.g. regem > rei (français moderne : roi)
 

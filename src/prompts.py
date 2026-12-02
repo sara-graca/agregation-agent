@@ -51,6 +51,25 @@ PROMPTS["v2"] = {
         "{etymon} > {french}.", "{etymon} > {french} (français moderne : {modern})."),
 }
 
+# v3: v1 + a short guide to the Bourciez notation, so that the model writes it itself
+# (used without the IPA conversion). The examples are modern French words that are
+# not in the dataset.
+NOTATION = """
+Notation de Bourciez à respecter (n'utilise aucun symbole de l'API) :
+- accent tonique : accent aigu sur la voyelle tonique, à chaque étape, même dans un monosyllabe : [amáre], [pę́R] (jamais ˈ)
+- quantité : macron pour une voyelle longue, brève pour une voyelle brève : [ā], [ĭ] (jamais ː)
+- voyelles fermées / ouvertes : ẹ, ọ / ę, ǫ (jamais e/ɛ, o/ɔ) ; e central : e̥ (jamais ə) ; œ̣ fermé, œ̨ ouvert ; u antérieur : ü (jamais y)
+- voyelles nasales : tilde sur la voyelle : [ã], [ę̃], [ǫ̃]
+- semi-voyelles : y (yod, jamais j), w, et i̯, u̯ dans les diphtongues
+- consonnes : š (jamais ʃ), ž (jamais ʒ), t͜š, d͜ž, n̮ et l̮ mouillés (jamais ɲ, ʎ), ṅ vélaire (jamais ŋ), k̮ et t̮ palatalisés, δ et θ spirantes, R uvulaire du français moderne (jamais ʁ)
+- pas de points ni d'espaces entre les syllabes
+Exemples : chat [šá], jour [žúR], ligne [lín̮], fille [fíy], pain [pę̃́]."""
+
+PROMPTS["v3"] = {  # built on v1: over three runs, v2 (modern form) did not help
+    "system": PROMPTS["v1"]["system"] + "\n" + NOTATION,
+    "user": PROMPTS["v1"]["user"],
+}
+
 
 def build_messages(version: str, etymon: str, french: str, modern: str = "") -> list:
     """{modern} is only used by the prompt versions that contain it (v2)."""
