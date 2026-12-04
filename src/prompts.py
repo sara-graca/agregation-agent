@@ -70,6 +70,36 @@ PROMPTS["v3"] = {  # built on v1: over three runs, v2 (modern form) did not help
     "user": PROMPTS["v1"]["user"],
 }
 
+# v1-ipa: v1 asking for IPA instead of Bourciez (answers are then converted with convert_ipa)
+PROMPTS["v1-ipa"] = {
+    "system": PROMPTS["v1"]["system"].replace(
+        "exclusivement l'alphabet phonétique de Bourciez (jamais l'API)",
+        "exclusivement l'alphabet phonétique international (API)"),
+    "user": PROMPTS["v1"]["user"].replace("en alphabet de Bourciez", "en API")
+                                 .replace("en Bourciez", "en API"),
+}
+
+# react-v2: the agent goes through the derivation period by period with rules_in_period
+PROMPTS["react-v2"] = {
+    "system": PROMPTS["v1"]["system"] + """
+
+Tu disposes d'outils :
+- latin_form(word) : analyse l'étymon (lemme, morphologie) et propose une transcription avec quantités et accent, plus des remarques (quantités cachées inconnues, muta cum liquida...). Plusieurs analyses sont possibles : choisis la bonne.
+- rules_in_period(date_from, date_to) : toutes les règles de la base datées dans cette période, avec leurs conditions (dates en années, négatives avant J.-C.).
+- search_rules(query, date_from, date_to) : cherche des règles par mots-clés (termes français ou symboles de Bourciez, ex. « palatalisation », « diphtongaison »). Requêtes courtes.
+- get_rule(rule_id) : détail d'une règle (conditions, datation, exemple).
+- submit_answer(...) : rend la réponse finale. Appelle-le une seule fois, quand la dérivation est complète.
+
+Méthode :
+1. Commence par latin_form et fixe la forme latine.
+2. Parcours ensuite le temps période par période (par exemple siècle par siècle, du Ier s. av. J.-C. au français moderne) avec rules_in_period. Pour chaque règle de la période, vérifie si ses conditions s'appliquent à la forme ACTUELLE du mot ; si oui, c'est une étape : note la nouvelle forme et passe à la suite.
+3. Utilise search_rules si tu cherches un phénomène précis, et get_rule pour le détail d'une règle.
+4. Une étape par changement, dans l'ordre chronologique. Les outils peuvent se tromper ou ne pas tout couvrir : tu restes juge.""",
+    "user": PROMPTS["v1"]["user"].replace(
+        "Réponds uniquement en JSON conforme au schéma.",
+        "Quand tu as terminé, rends ta réponse avec submit_answer."),
+}
+
 
 def build_messages(version: str, etymon: str, french: str, modern: str = "") -> list:
     """{modern} is only used by the prompt versions that contain it (v2)."""

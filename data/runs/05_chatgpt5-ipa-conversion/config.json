@@ -1,0 +1,14 @@
+{
+  "name": "05_chatgpt5-ipa-conversion",
+  "based_on": "baselines/chatgpt5",
+  "change": "same answers as the GPT-5 baseline (no new API call), with IPA symbols converted to Bourciez notation",
+  "output": "runs",
+  "provider": "azure",
+  "prompt": "v1",
+  "reuse_responses": "baselines/chatgpt5",
+  "convert_ipa": true,
+  "model": "gpt-5",
+  "sleep": 1,
+  "extra": {},
+  "last_run": "2026-12-01T17:17:22+00:00"
+}

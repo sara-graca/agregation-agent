@@ -17,22 +17,28 @@ class HTTPError(RuntimeError):
         self.code = code
 
 
-def call(model: str, base_url: str, messages: list, schema: dict,
+def call(model: str, base_url: str, messages: list, schema: Optional[dict],
          api_key: Optional[str] = None, stream: bool = True,
-         extra: Optional[dict] = None, timeout: int = 300) -> dict:
-    """Returns {content, reasoning, finish_reason, usage}. Raises on HTTP/network errors.
+         extra: Optional[dict] = None, timeout: int = 300,
+         tools: Optional[list] = None, tool_choice=None) -> dict:
+    """Returns {content, reasoning, tool_calls, finish_reason, usage}. Raises on HTTP/network errors.
 
+    `schema` (json_schema answer format) can be None, e.g. for the agent, whose answer
+    comes through a tool. `tools` are OpenAI-style function specs; `tool_calls` is then
+    a list of {id, name, arguments (JSON string)}, empty when the model called none.
     `extra` is merged into the request body (provider-specific params).
     With streaming, `timeout` is the max silence between two chunks.
     """
-    body = {
-        "model": model,
-        "messages": messages,
-        "response_format": {
+    body = {"model": model, "messages": messages}
+    if schema is not None:
+        body["response_format"] = {
             "type": "json_schema",
             "json_schema": {"name": "derivation", "strict": True, "schema": schema},
-        },
-    }
+        }
+    if tools:
+        body["tools"] = tools
+        if tool_choice:
+            body["tool_choice"] = tool_choice
     if stream:
         body.update(stream=True, stream_options={"include_usage": True})
     body.update(extra or {})
@@ -56,12 +62,15 @@ def _reasoning(d: dict) -> str:
 def _read_full(data: dict) -> dict:
     choice = data["choices"][0]
     msg = choice["message"]
+    calls = [{"id": c["id"], "name": c["function"]["name"], "arguments": c["function"].get("arguments") or "{}"}
+             for c in msg.get("tool_calls") or []]
     return {"content": msg.get("content") or "", "reasoning": _reasoning(msg) or None,
-            "finish_reason": choice.get("finish_reason"), "usage": data.get("usage")}
+            "tool_calls": calls, "finish_reason": choice.get("finish_reason"), "usage": data.get("usage")}
 
 
 def _read_stream(r) -> dict:
     content, reasoning, finish_reason, usage = [], [], None, None
+    calls = {}  # index -> {id, name, arguments}: tool calls arrive in pieces
     for raw in r:
         line = raw.decode("utf-8").strip()
         if not line.startswith("data:"):
@@ -75,6 +84,12 @@ def _read_stream(r) -> dict:
             delta = choice.get("delta") or {}
             content.append(delta.get("content") or "")
             reasoning.append(_reasoning(delta))
+            for tc in delta.get("tool_calls") or []:
+                c = calls.setdefault(tc.get("index", 0), {"id": "", "name": "", "arguments": ""})
+                c["id"] = tc.get("id") or c["id"]
+                fn = tc.get("function") or {}
+                c["name"] += fn.get("name") or ""
+                c["arguments"] += fn.get("arguments") or ""
             finish_reason = choice.get("finish_reason") or finish_reason
     return {"content": "".join(content), "reasoning": "".join(reasoning) or None,
-            "finish_reason": finish_reason, "usage": usage}
+            "tool_calls": [calls[i] for i in sorted(calls)], "finish_reason": finish_reason, "usage": usage}

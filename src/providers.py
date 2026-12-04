@@ -33,4 +33,15 @@ PROVIDERS = {
         "sleep": 1,
         "extra": {},
     },
+    "kaggle": {  # Qwen3-8B served from the user's Kaggle notebook (OpenAI-compatible, e.g. vLLM)
+        "name": "qwen3-8b-kaggle",
+        # the Cloudflare tunnel URL changes at each notebook restart: set it in .env
+        "base_url_env": "KAGGLE_BASE_URL",   # e.g. https://xxx.trycloudflare.com/v1
+        "api_key_env": "KAGGLE_API_KEY",     # optional: only if the server was started with a key
+        "api_key_optional": True,
+        "model": "qwen3:8b",            # the name the server gives in /v1/models
+        "stream": True,
+        "sleep": 0,       # our own server: no rate limit
+        "extra": {},
+    },
 }

@@ -105,7 +105,11 @@ def run_once(config: dict, split: str, run: int, args) -> None:
         entries = []  # nothing to send to the API
 
     api_key = os.environ.get(prov["api_key_env"])
-    if entries and not api_key:
+    if prov.get("base_url_env"):  # URL set in .env (e.g. a tunnel that changes at each restart)
+        prov = {**prov, "base_url": os.environ.get(prov["base_url_env"], "")}
+        if entries and not prov["base_url"]:
+            sys.exit(f"Set the {prov['base_url_env']} environment variable first")
+    if entries and not api_key and not prov.get("api_key_optional"):
         sys.exit(f"Set the {prov['api_key_env']} environment variable first")
 
     todo = [e for e in entries
@@ -121,6 +125,15 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                "input": {"etymon": e["etymon"], "french": e["text_form"], "modern": e.get("modern_form", "")}}
         for attempt in range(args.retries):
             try:
+                if config.get("agent"):
+                    from .agent import solve  # loads pycollatinus: only when needed
+                    res = solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
+                                config.get("max_turns", 15), config.get("turn_sleep", sleep),
+                                config.get("max_input_tokens"))
+                    rec.update(res, error=None if res["prediction"] else f"no answer ({res['finish']})")
+                    if res["prediction"]:
+                        break
+                    continue  # no answer within max_turns: try the word again
                 res = call(model, prov["base_url"], messages, OUTPUT_SCHEMA, api_key,
                            stream=prov["stream"], extra=extra)
                 rec.update(res, prediction=None)  # keep raw output even if parsing fails

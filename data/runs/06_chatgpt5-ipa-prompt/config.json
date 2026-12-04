@@ -1,0 +1,13 @@
+{
+  "name": "06_chatgpt5-ipa-prompt",
+  "based_on": "05_chatgpt5-ipa-conversion",
+  "change": "the prompt asks for IPA instead of Bourciez (prompt v1-ipa); answers converted to Bourciez",
+  "output": "runs",
+  "provider": "azure",
+  "prompt": "v1-ipa",
+  "convert_ipa": true,
+  "model": "gpt-5",
+  "sleep": 1,
+  "extra": {},
+  "last_run": "2026-12-01T18:30:09+00:00"
+}
