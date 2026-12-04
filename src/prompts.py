@@ -70,15 +70,6 @@ PROMPTS["v3"] = {  # built on v1: over three runs, v2 (modern form) did not help
     "user": PROMPTS["v1"]["user"],
 }
 
-# v1-ipa: v1 asking for IPA instead of Bourciez (answers are then converted with convert_ipa)
-PROMPTS["v1-ipa"] = {
-    "system": PROMPTS["v1"]["system"].replace(
-        "exclusivement l'alphabet phonétique de Bourciez (jamais l'API)",
-        "exclusivement l'alphabet phonétique international (API)"),
-    "user": PROMPTS["v1"]["user"].replace("en alphabet de Bourciez", "en API")
-                                 .replace("en Bourciez", "en API"),
-}
-
 # react-v2: the agent goes through the derivation period by period with rules_in_period
 PROMPTS["react-v2"] = {
     "system": PROMPTS["v1"]["system"] + """

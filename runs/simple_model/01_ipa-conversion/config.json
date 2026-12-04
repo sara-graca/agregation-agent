@@ -2,7 +2,7 @@
   "name": "01_ipa-conversion",
   "based_on": "baselines/qwen",
   "change": "same answers as the baseline (no new API call), with IPA symbols converted to Bourciez notation",
-  "output": "runs",
+  "output": "simple_model",
   "provider": "groq",
   "prompt": "v1",
   "reuse_responses": "baselines/qwen",

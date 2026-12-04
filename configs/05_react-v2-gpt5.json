@@ -1,8 +1,8 @@
 {
-  "name": "07_react-v2-chatgpt5",
-  "based_on": "baselines/chatgpt5",
+  "name": "05_react-v2-gpt5",
+  "based_on": "baselines/gpt5",
   "change": "ReAct agent with tools latin_form, rules_in_period, search_rules, get_rule; walks through the derivation period by period (prompt react-v2)",
-  "output": "runs",
+  "output": "agent",
   "provider": "azure",
   "prompt": "react-v2",
   "agent": true,

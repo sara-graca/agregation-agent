@@ -9,7 +9,8 @@ Run 1 uses the file names below; runs 2, 3... add _run2, _run3 (dev_predictions_
 After the runs, <split>_summary.md gives the scores of every run with their average.
 
 The config (see configs/) says which provider, model and prompt to use, and where
-to save: data/<output>/<name>/, where output is "baselines" or "runs".
+to save: runs/<output>/<name>/, where output is "baselines", "simple_model"
+(plain model, prompt and conversion experiments) or "agent".
 That folder gets:
     config.json                 copy of the config used, with the model and date
     <split>_responses.jsonl     everything the API returned, one line per word
@@ -23,7 +24,7 @@ or set it in the terminal: $env:GROQ_API_KEY = "...".
 Words already answered are skipped, so an interrupted run can simply be restarted.
 
 Options a config can add (missing options are off):
-    "reuse_responses": "baselines/qwen"   take the answers of that run instead of calling the API
+    "reuse_responses": "baselines/qwen"   take the answers of that run (runs/baselines/qwen) instead of calling the API
                                           (run 2 reuses that config's run 2, and so on)
     "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
 """
@@ -44,6 +45,16 @@ from .providers import PROVIDERS
 from .schema import OUTPUT_SCHEMA
 
 ROOT = Path(__file__).resolve().parents[1]
+RUNS = ROOT / "runs"
+OUTPUTS = ("baselines", "simple_model", "agent")
+
+
+def output_dir(config: dict) -> Path:
+    """runs/<output>/<name>/; output must be one of OUTPUTS."""
+    output = config.get("output")
+    if output not in OUTPUTS:
+        sys.exit(f"config {config['name']}: \"output\" must be one of {', '.join(OUTPUTS)} (got {output!r})")
+    return RUNS / output / config["name"]
 
 try:  # read API keys from the .env file at the project root, if python-dotenv is installed
     from dotenv import load_dotenv
@@ -83,7 +94,7 @@ def run_once(config: dict, split: str, run: int, args) -> None:
     prompt = config.get("prompt", "v1")
     label = f"{config['name']} on {split}, run {run}"
 
-    out_dir = ROOT / "data" / config.get("output", "runs") / config["name"]
+    out_dir = output_dir(config)
     out_dir.mkdir(parents=True, exist_ok=True)
     used = {**config, "model": model, "sleep": sleep, "extra": extra, "prompt": prompt,
             "last_run": datetime.now(timezone.utc).isoformat(timespec="seconds")}
@@ -96,7 +107,7 @@ def run_once(config: dict, split: str, run: int, args) -> None:
 
     if config.get("reuse_responses"):
         # no API call: copy the answers of the same run of an earlier config
-        source = ROOT / "data" / config["reuse_responses"] / f"{split}_responses{suffix(run)}.jsonl"
+        source = RUNS / config["reuse_responses"] / f"{split}_responses{suffix(run)}.jsonl"
         if not source.exists():
             sys.exit(f"{source} not found: run {config['reuse_responses']} on {split} (run {run}) first")
         responses = load_responses(source)
@@ -184,8 +195,7 @@ def main():
         config = json.loads(Path(path).read_text(encoding="utf-8"))
         for run in range(1, args.repeats + 1):
             run_once(config, args.split, run, args)
-        out_dir = ROOT / "data" / config.get("output", "runs") / config["name"]
-        write_runs_summary(out_dir, args.split)
+        write_runs_summary(output_dir(config), args.split)
 
 
 if __name__ == "__main__":

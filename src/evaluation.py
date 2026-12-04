@@ -13,7 +13,7 @@ against the agrégation jury's answer. The jury's explanations are not evaluated
 - Every predicted step gets tags naming its errors (stress, ipa_symbol, ...).
 
 Usage (each file may hold a list of entries or a single entry):
-    python -m src.evaluation data/dataset/phonetics/dev.json data/baselines/qwen/dev_predictions.json
+    python -m src.evaluation data/dataset/phonetics/dev.json runs/baselines/qwen/dev_predictions.json
 Writes <split>_evaluation.json (all details) and <split>_report.md (tables to read)
 next to the predictions file (dev_predictions_run2.json gives dev_evaluation_run2.json, ...).
 run.py calls this automatically at the end of a run.

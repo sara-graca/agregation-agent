@@ -1,8 +1,8 @@
-# 07_react-v2-chatgpt5 — dev
+# 05_react-v2-gpt5 — dev
 
 Model `gpt-5`, prompt `react-v2`, last run 2026-12-02T17:50:51+00:00.
 
-Change from `baselines/chatgpt5`: ReAct agent with tools latin_form, rules_in_period, search_rules, get_rule; walks through the derivation period by period (prompt react-v2)
+Change from `baselines/gpt5`: ReAct agent with tools latin_form, rules_in_period, search_rules, get_rule; walks through the derivation period by period (prompt react-v2)
 
 ## Summary
 

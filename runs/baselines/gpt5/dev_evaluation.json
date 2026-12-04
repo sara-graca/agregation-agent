@@ -1,17 +1,13 @@
 {
   "run": {
-    "name": "05_chatgpt5-ipa-conversion",
-    "based_on": "baselines/chatgpt5",
-    "change": "same answers as the GPT-5 baseline (no new API call), with IPA symbols converted to Bourciez notation",
-    "output": "runs",
+    "name": "gpt5",
+    "output": "baselines",
     "provider": "azure",
     "prompt": "v1",
-    "reuse_responses": "baselines/chatgpt5",
-    "convert_ipa": true,
     "model": "gpt-5",
     "sleep": 1,
     "extra": {},
-    "last_run": "2026-12-01T17:17:22+00:00"
+    "last_run": "2026-12-01T15:08:53+00:00"
   },
   "split": "dev",
   "summary": {
@@ -27,13 +23,14 @@
     "order": 1.0,
     "date_accuracy": 0.0,
     "etymon_score": 0.706,
-    "transformation_score": 0.047,
+    "transformation_score": 0.039,
     "tag_counts": {
-      "diacritic": 28,
-      "substituted_chars": 27,
-      "stress": 22,
-      "missing_chars": 9,
-      "unrelated": 5,
+      "substituted_chars": 31,
+      "stress": 25,
+      "diacritic": 25,
+      "missing_chars": 10,
+      "ipa_symbol": 10,
+      "unrelated": 4,
       "extra_chars": 4,
       "wrong_date": 3,
       "parentheses": 2,
@@ -474,13 +471,15 @@
         ]
       },
       "transformations": {
-        "score": 0.0655,
+        "score": 0.0,
         "base_score": 0.0655,
         "recall": 0.0909,
         "order": 0.0,
         "precision": 0.2,
         "final_form": 0.0,
-        "deductions": [],
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [3] (-0.30)"
+        ],
         "warnings": [],
         "exact_recall": 0.0909,
         "exact_precision": 0.2,
@@ -508,11 +507,12 @@
           },
           {
             "step": 3,
-            "form": "[réye]",
+            "form": "[réje]",
             "status": "wrong",
             "gold_step": 1,
             "gold_form": "[rḗge]",
             "tags": [
+              "ipa_symbol:j",
               "substituted_chars:1"
             ]
           },
@@ -551,9 +551,7 @@
           11
         ]
       },
-      "original_forms": {
-        "[réye]": "[réje]"
-      }
+      "original_forms": {}
     },
     {
       "id": "2020_externe_phon_a",
@@ -613,7 +611,9 @@
         "order": 0.0,
         "precision": 0.0,
         "final_form": 0.0,
-        "deductions": [],
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [3, 4, 5, 6, 7] (-0.30)"
+        ],
         "warnings": [],
         "exact_recall": 0.0,
         "exact_precision": 0.0,
@@ -645,46 +645,53 @@
           },
           {
             "step": 3,
-            "form": "[pek'kayọ́s]",
+            "form": "[pek'kajos]",
             "status": "wrong",
             "gold_step": 1,
             "gold_form": "[pẹkkā́tos]",
             "tags": [
+              "ipa_symbol:j",
               "stress",
-              "diacritic:2",
+              "diacritic:1",
               "substituted_chars:1",
               "extra_chars:1"
             ]
           },
           {
             "step": 4,
-            "form": "[pe'kayọ́s]",
+            "form": "[pe'kajos]",
             "status": "wrong",
             "gold_step": 1,
             "gold_form": "[pẹkkā́tos]",
             "tags": [
+              "ipa_symbol:j",
               "stress",
-              "diacritic:2",
+              "diacritic:1",
               "substituted_chars:2"
             ]
           },
           {
             "step": 5,
-            "form": "[pe'tšayọ́s]",
+            "form": "[pe'tšajos]",
             "status": "wrong",
             "gold_step": 4,
             "gold_form": "[pẹtt̮ā́dos]",
             "tags": [
-              "unrelated"
+              "ipa_symbol:j",
+              "stress",
+              "substituted_chars:3",
+              "extra_chars:1"
             ]
           },
           {
             "step": 6,
-            "form": "[petšáys]",
+            "form": "[petšajs]",
             "status": "wrong",
             "gold_step": 4,
             "gold_form": "[pẹtt̮ā́dos]",
             "tags": [
+              "ipa_symbol:j",
+              "stress",
               "diacritic:1",
               "substituted_chars:2",
               "missing_chars:1"
@@ -692,14 +699,15 @@
           },
           {
             "step": 7,
-            "form": "[petšyés]",
+            "form": "[petšjés]",
             "status": "wrong",
-            "gold_step": 19,
-            "gold_form": "[pe̥tšyẹ́ts]",
+            "gold_step": 16,
+            "gold_form": "[pẹtšíẹts]",
             "tags": [
+              "ipa_symbol:j",
               "stress",
               "diacritic:1",
-              "substituted_chars:1",
+              "substituted_chars:2",
               "missing_chars:1"
             ]
           }
@@ -731,13 +739,7 @@
           24
         ]
       },
-      "original_forms": {
-        "[petšyés]": "[petšjés]",
-        "[petšáys]": "[petšajs]",
-        "[pe'tšayọ́s]": "[pe'tšajos]",
-        "[pe'kayọ́s]": "[pe'kajos]",
-        "[pek'kayọ́s]": "[pek'kajos]"
-      }
+      "original_forms": {}
     },
     {
       "id": "2021_externe_phon_a",
@@ -967,7 +969,9 @@
         "order": 0.0,
         "precision": 0.0,
         "final_form": 0.0,
-        "deductions": [],
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [2, 3, 4, 5] (-0.30)"
+        ],
         "warnings": [],
         "exact_recall": 0.0,
         "exact_precision": 0.0,
@@ -986,46 +990,51 @@
           },
           {
             "step": 2,
-            "form": "[melyorẹ́]",
+            "form": "[meljore]",
             "status": "wrong",
             "gold_step": 1,
             "gold_form": "[melyṓre]",
             "tags": [
+              "ipa_symbol:j",
               "stress",
-              "diacritic:1"
+              "substituted_chars:1"
             ]
           },
           {
             "step": 3,
-            "form": "[mel̮orẹ́]",
-            "status": "wrong",
-            "gold_step": 2,
-            "gold_form": "[mel̮ọ́re]",
-            "tags": [
-              "stress",
-              "diacritic:2"
-            ]
-          },
-          {
-            "step": 4,
-            "form": "[meil̮orẹ́]",
+            "form": "[meʎore]",
             "status": "wrong",
             "gold_step": 1,
             "gold_form": "[melyṓre]",
             "tags": [
+              "ipa_symbol:ʎ",
               "stress",
-              "diacritic:1",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[meiʎore]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[melyṓre]",
+            "tags": [
+              "ipa_symbol:ʎ",
+              "stress",
               "substituted_chars:2"
             ]
           },
           {
             "step": 5,
-            "form": "[meil̮ọ́r]",
+            "form": "[meiʎor]",
             "status": "wrong",
-            "gold_step": 2,
-            "gold_form": "[mel̮ọ́re]",
+            "gold_step": 1,
+            "gold_form": "[melyṓre]",
             "tags": [
-              "extra_chars:1",
+              "ipa_symbol:ʎ",
+              "stress",
+              "substituted_chars:2",
               "missing_chars:1"
             ]
           }
@@ -1045,12 +1054,7 @@
           12
         ]
       },
-      "original_forms": {
-        "[meil̮ọ́r]": "[meiʎor]",
-        "[meil̮orẹ́]": "[meiʎore]",
-        "[mel̮orẹ́]": "[meʎore]",
-        "[melyorẹ́]": "[meljore]"
-      }
+      "original_forms": {}
     },
     {
       "id": "2023_externe_phon_a",

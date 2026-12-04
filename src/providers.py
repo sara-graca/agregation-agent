@@ -2,7 +2,7 @@
 
 PROVIDERS = {
     "groq": {
-        "name": "qwen",  # output folder: data/baselines/<name>/
+        "name": "qwen",  # output folder: runs/baselines/<name>/
         "api_key_env": "GROQ_API_KEY",
         "base_url": "https://api.groq.com/openai/v1",
         "model": "qwen/qwen3.8-27b",
@@ -16,7 +16,7 @@ PROVIDERS = {
         },
     },
     "openai": {
-        "name": "chatgpt5",
+        "name": "gpt5",
         "api_key_env": "OPENAI_API_KEY",
         "base_url": "https://api.openai.com/v1",
         "model": "gpt-5",  # check the exact id available on the account
@@ -25,7 +25,7 @@ PROVIDERS = {
         "extra": {},
     },
     "azure": {  # GPT-5 deployed on the user's Azure AI Foundry resource
-        "name": "chatgpt5",
+        "name": "gpt5",
         "api_key_env": "AZURE_OPENAI_API_KEY",
         "base_url": "https://manuelapacheco-de-andrade-5515-r.services.ai.azure.com/openai/v1",
         "model": "gpt-5",  # Azure deployment name

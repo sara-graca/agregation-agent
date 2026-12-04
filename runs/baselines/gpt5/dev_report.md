@@ -1,8 +1,6 @@
-# 05_chatgpt5-ipa-conversion — dev
+# gpt5 — dev
 
-Model `gpt-5`, prompt `v1`, last run 2026-12-01T17:17:22+00:00.
-
-Change from `baselines/chatgpt5`: same answers as the GPT-5 baseline (no new API call), with IPA symbols converted to Bourciez notation
+Model `gpt-5`, prompt `v1`, last run 2026-12-01T15:08:53+00:00.
 
 ## Summary
 
@@ -15,9 +13,9 @@ Change from `baselines/chatgpt5`: same answers as the GPT-5 baseline (no new API
 | model steps that are right, exact (precision) | 0.03 |
 | order (words with 2+ steps found) | 1.00 |
 | dates | 0.00 |
-| weighted score: etymon / steps | 0.71 / 0.05 |
+| weighted score: etymon / steps | 0.71 / 0.04 |
 
-Errors (number of model steps with each tag): diacritic 28, substituted_chars 27, stress 22, missing_chars 9, unrelated 5, extra_chars 4, wrong_date 3, parentheses 2, tie_bar 2
+Errors (number of model steps with each tag): substituted_chars 31, stress 25, diacritic 25, missing_chars 10, ipa_symbol 10, unrelated 4, extra_chars 4, wrong_date 3, parentheses 2, tie_bar 2
 
 ## Per word
 
@@ -25,12 +23,12 @@ Errors (number of model steps with each tag): diacritic 28, substituted_chars 27
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 0/13 | 0/6 | – | ✗ | – | stress, substituted_chars, missing_chars |
 | bonitate > bonté | ✓ | 0/15 | 0/6 | – | ✗ | – | diacritic, substituted_chars |
-| pugnos > poinz | ✗ | 0/17 | 0/5 | – | ✗ | – | unrelated, substituted_chars, diacritic |
+| pugnos > poinz | ✗ | 0/17 | 0/5 | – | ✗ | – | unrelated, substituted_chars, stress |
 | regem > rei | ✗ | 1/11 | 1/5 | – | ✗ | 0.00 | substituted_chars, wrong_date, diacritic |
-| peccatos > pechiez | ✗ | 0/24 | 0/7 | – | ✗ | – | diacritic, stress, substituted_chars |
+| peccatos > pechiez | ✗ | 0/24 | 0/7 | – | ✗ | – | stress, diacritic, ipa_symbol |
 | cinerem > cendre | ✗ | 0/10 | 0/11 | – | ✗ | – | substituted_chars, diacritic, stress |
-| meliorem > meillor | ✗ | 0/12 | 0/5 | – | ✗ | – | stress, diacritic, substituted_chars |
-| calidum > chaut | ✗ | 0/16 | 0/7 | – | ✗ | 0.00 | substituted_chars, wrong_date, parentheses |
+| meliorem > meillor | ✗ | 0/12 | 0/5 | – | ✗ | – | substituted_chars, stress, ipa_symbol |
+| calidum > chaut | ✗ | 0/16 | 0/7 | – | ✗ | 0.00 | substituted_chars, parentheses, wrong_date |
 
 ## cantare > chanter (2016_externe_phon_a)
 
@@ -149,7 +147,7 @@ Model steps that match no jury step:
 | model step | form | closest jury step | errors |
 |---|---|---|---|
 | 2 | [réǧe] | 1: [rḗge] | diacritic:1 |
-| 3 | [réye] ← [réje] | 1: [rḗge] | substituted_chars:1 |
+| 3 | [réje] | 1: [rḗge] | ipa_symbol:j, substituted_chars:1 |
 | 4 | [réie] | 1: [rḗge] | substituted_chars:1 |
 | 5 | [réi] | 1: [rḗge] | substituted_chars:1, missing_chars:1 |
 
@@ -189,11 +187,11 @@ Model steps that match no jury step:
 |---|---|---|---|
 | 1 | [pek'katos] | 1: [pẹkkā́tos] | stress, diacritic:1, extra_chars:1 |
 | 2 | [pek'kados] | 2: [pẹkkā́dos] | stress, diacritic:1, extra_chars:1 |
-| 3 | [pek'kayọ́s] ← [pek'kajos] | 1: [pẹkkā́tos] | stress, diacritic:2, substituted_chars:1, extra_chars:1 |
-| 4 | [pe'kayọ́s] ← [pe'kajos] | 1: [pẹkkā́tos] | stress, diacritic:2, substituted_chars:2 |
-| 5 | [pe'tšayọ́s] ← [pe'tšajos] | 4: [pẹtt̮ā́dos] | unrelated |
-| 6 | [petšáys] ← [petšajs] | 4: [pẹtt̮ā́dos] | diacritic:1, substituted_chars:2, missing_chars:1 |
-| 7 | [petšyés] ← [petšjés] | 19: [pe̥tšyẹ́ts] | stress, diacritic:1, substituted_chars:1, missing_chars:1 |
+| 3 | [pek'kajos] | 1: [pẹkkā́tos] | ipa_symbol:j, stress, diacritic:1, substituted_chars:1, extra_chars:1 |
+| 4 | [pe'kajos] | 1: [pẹkkā́tos] | ipa_symbol:j, stress, diacritic:1, substituted_chars:2 |
+| 5 | [pe'tšajos] | 4: [pẹtt̮ā́dos] | ipa_symbol:j, stress, substituted_chars:3, extra_chars:1 |
+| 6 | [petšajs] | 4: [pẹtt̮ā́dos] | ipa_symbol:j, stress, diacritic:1, substituted_chars:2, missing_chars:1 |
+| 7 | [petšjés] | 16: [pẹtšíẹts] | ipa_symbol:j, stress, diacritic:1, substituted_chars:2, missing_chars:1 |
 
 ## cinerem > cendre (2021_externe_phon_a)
 
@@ -250,10 +248,10 @@ Model steps that match no jury step:
 | model step | form | closest jury step | errors |
 |---|---|---|---|
 | 1 | [meliore] | 1: [melyṓre] | stress, substituted_chars:1 |
-| 2 | [melyorẹ́] ← [meljore] | 1: [melyṓre] | stress, diacritic:1 |
-| 3 | [mel̮orẹ́] ← [meʎore] | 2: [mel̮ọ́re] | stress, diacritic:2 |
-| 4 | [meil̮orẹ́] ← [meiʎore] | 1: [melyṓre] | stress, diacritic:1, substituted_chars:2 |
-| 5 | [meil̮ọ́r] ← [meiʎor] | 2: [mel̮ọ́re] | extra_chars:1, missing_chars:1 |
+| 2 | [meljore] | 1: [melyṓre] | ipa_symbol:j, stress, substituted_chars:1 |
+| 3 | [meʎore] | 1: [melyṓre] | ipa_symbol:ʎ, stress, substituted_chars:1, missing_chars:1 |
+| 4 | [meiʎore] | 1: [melyṓre] | ipa_symbol:ʎ, stress, substituted_chars:2 |
+| 5 | [meiʎor] | 1: [melyṓre] | ipa_symbol:ʎ, stress, substituted_chars:2, missing_chars:1 |
 
 ## calidum > chaut (2023_externe_phon_a)
 
