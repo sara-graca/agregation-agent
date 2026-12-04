@@ -1,7 +1,24 @@
-"""ReAct agent: the model calls tools (latin_form, rules_in_period, search_rules, get_rule) until it
-calls submit_answer, whose arguments follow OUTPUT_SCHEMA.
+"""ReAct agent built with LangGraph: the model calls tools (latin_form, rules_in_period,
+search_rules, get_rule) until it calls submit_answer, whose arguments follow OUTPUT_SCHEMA.
+
+The graph (print it with `python -m src.agent`):
+
+    START -> model -> tools  -> model ... -> END   (an accepted submit_answer ends the word)
+                   +-> nudge -> model               (the model answered without calling a tool)
+
+    model  one call to the model (client.py), with the tools of the config
+    tools  runs the tools it asked for; submit_answer is checked against OUTPUT_SCHEMA and,
+           if something is missing, the problem is sent back to the model
+    nudge  reminds the model to use the tools and to answer with submit_answer
+    The word stops after max_turns model calls without an accepted answer.
+
+LangGraph runs the loop; the model itself is called through client.py (not a LangChain
+model), so that the reasoning text, the retries and the provider settings (Groq, Ollama on
+Kaggle) stay exactly the same as in the simple runs.
 
 Used by run.py when a config has "agent": true. Optional config keys:
+    "tools": ["latin_form"] which tools the model gets (submit_answer is always given);
+                           default: all of them. Lets each tool's effect be measured.
     "max_turns": 15        model calls allowed for one word
     "turn_sleep": <s>      pause between two model calls (default: the provider's "sleep")
     "max_input_tokens": N  when the next request would be bigger (estimate), the model is told
@@ -10,7 +27,11 @@ Used by run.py when a config has "agent": true. Optional config keys:
 """
 
 import json
+import operator
 import time
+from typing import Annotated, Optional, TypedDict
+
+from langgraph.graph import END, START, StateGraph
 
 from .client import HTTPError, call
 from .schema import OUTPUT_SCHEMA
@@ -87,63 +108,147 @@ def _call_with_retry(retries: int, wait: float, **kw) -> dict:
 SUBMIT_ONLY = {"type": "function", "function": {"name": "submit_answer"}}
 
 
-def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
-          extra: dict, max_turns: int = 15, turn_sleep: float = 0,
-          max_input_tokens: int = None, call_retries: int = 5) -> dict:
-    """Runs the loop for one word. Returns {prediction, trace, usage, turns, finish}.
-    Each model call is retried up to call_retries times (waits 30 s or turn_sleep,
-    doubling each time); only then is the error raised (run.py retries the whole word)."""
-    messages = list(messages)
-    trace, usage = [], {"prompt_tokens": 0, "completion_tokens": 0}
-    last_usage, sent, forced = {}, 0, False  # sent: messages included in the last request
-    for turn in range(1, max_turns + 1):
+def select_tools(tool_names=None) -> tuple:
+    """The tool specs to send and the functions allowed, for the tools named in the config
+    (None = all). submit_answer is always included."""
+    unknown = set(tool_names or []) - set(FUNCTIONS)
+    if unknown:
+        raise ValueError(f"unknown tools in the config: {sorted(unknown)}; available: {sorted(FUNCTIONS)}")
+    names = set(FUNCTIONS) if tool_names is None else set(tool_names)
+    specs = [t for t in TOOLS if t["function"]["name"] in names or t["function"]["name"] == "submit_answer"]
+    return specs, {n: f for n, f in FUNCTIONS.items() if n in names}
+
+
+class State(TypedDict):
+    messages: Annotated[list, operator.add]   # the conversation, in OpenAI format
+    trace: Annotated[list, operator.add]      # one entry per model call (saved in the responses)
+    turns: int                                # model calls so far
+    forced: bool                              # only submit_answer is offered from now on
+    sent: int                                 # messages included in the last request
+    last_usage: dict                          # tokens of the last call
+    usage: dict                               # tokens of all calls
+    pending: list                             # tool calls of the last answer
+    prediction: Optional[dict]                # the accepted answer
+
+
+def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: dict,
+                max_turns: int = 15, turn_sleep: float = 0, max_input_tokens: int = None,
+                call_retries: int = 5, tool_names: list = None):
+    tools, functions = select_tools(tool_names)
+
+    def model_node(state: State) -> dict:
+        turn = state["turns"] + 1
         if turn > 1 and turn_sleep:
             time.sleep(turn_sleep)
+        added, forced = [], state["forced"]
         if (max_input_tokens and not forced and turn > 1
-                and _estimate_tokens(last_usage, messages[sent:]) > max_input_tokens):
+                and _estimate_tokens(state["last_usage"], state["messages"][state["sent"]:]) > max_input_tokens):
             forced = True
-            messages.append({"role": "user", "content": "Tu n'as plus de place pour d'autres outils : "
-                             "rends maintenant ta meilleure réponse complète avec submit_answer."})
-        sent = len(messages)
+            added.append({"role": "user", "content": "Tu n'as plus de place pour d'autres outils : "
+                          "rends maintenant ta meilleure réponse complète avec submit_answer."})
+        messages = state["messages"] + added
         print(f"    turn {turn}: waiting for the model...", end="", flush=True)
         t0 = time.time()
         res = _call_with_retry(call_retries, max(turn_sleep, 30), model=model, base_url=base_url,
                                messages=messages, schema=None, api_key=api_key, stream=stream,
-                               extra=extra, tools=TOOLS, tool_choice=SUBMIT_ONLY if forced else "required")
-        last_usage = res.get("usage") or {}
-        print(f" {time.time() - t0:.0f} s, {last_usage.get('prompt_tokens', '?')} tokens in, "
-              f"{last_usage.get('completion_tokens', '?')} out", flush=True)
-        for k in usage:
-            usage[k] += (res.get("usage") or {}).get(k) or 0
-        trace.append({"turn": turn, "content": res["content"], "reasoning": res["reasoning"],
-                      "tool_calls": res["tool_calls"], "finish_reason": res["finish_reason"],
-                      "forced_submit": forced})
-        if not res["tool_calls"]:
+                               extra=extra, tools=tools, tool_choice=SUBMIT_ONLY if forced else "required")
+        usage = res.get("usage") or {}
+        print(f" {time.time() - t0:.0f} s, {usage.get('prompt_tokens', '?')} tokens in, "
+              f"{usage.get('completion_tokens', '?')} out", flush=True)
+        if res["tool_calls"]:
+            answer = {"role": "assistant", "content": res["content"] or None, "tool_calls": [
+                {"id": c["id"], "type": "function", "function": {"name": c["name"], "arguments": c["arguments"]}}
+                for c in res["tool_calls"]]}
+        else:
             print(f"      no tool call; text: {(res['content'] or '')[:150]!r}", flush=True)
-            messages.append({"role": "assistant", "content": res["content"] or ""})
-            messages.append({"role": "user", "content": "Utilise les outils ; rends la réponse avec submit_answer."})
-            continue
-        messages.append({"role": "assistant", "content": res["content"] or None, "tool_calls": [
-            {"id": c["id"], "type": "function", "function": {"name": c["name"], "arguments": c["arguments"]}}
-            for c in res["tool_calls"]]})
-        for c in res["tool_calls"]:
+            answer = {"role": "assistant", "content": res["content"] or ""}
+        return {"messages": added + [answer], "turns": turn, "forced": forced, "sent": len(messages),
+                "last_usage": usage, "pending": res["tool_calls"],
+                "usage": {k: state["usage"][k] + (usage.get(k) or 0) for k in state["usage"]},
+                "trace": [{"turn": turn, "content": res["content"], "reasoning": res["reasoning"],
+                           "tool_calls": res["tool_calls"], "finish_reason": res["finish_reason"],
+                           "forced_submit": forced}]}
+
+    def tools_node(state: State) -> dict:
+        tool_messages, results = [], []
+        for c in state["pending"]:
             try:
                 args = json.loads(c["arguments"] or "{}")
                 if c["name"] == "submit_answer":
                     problem = _check_answer(args)
                     print(f"      submit_answer -> {problem or 'accepted'}", flush=True)
                     if not problem:
-                        return {"prediction": args, "trace": trace, "usage": usage, "turns": turn, "finish": "forced_submit" if forced else "submitted"}
+                        return {"prediction": args, "pending": [],
+                                "trace": [{"turn": state["turns"], "results": results}]}
                     out = {"error": f"invalid answer: {problem}. Fix it and call submit_answer again."}
-                elif c["name"] in FUNCTIONS:
-                    out = FUNCTIONS[c["name"]](args)
-                else:
-                    out = {"error": f"unknown tool '{c['name']}'"}
+                elif c["name"] in functions:
+                    out = functions[c["name"]](args)
+                else:  # a tool that does not exist, or was not given in this config
+                    out = {"error": f"unknown tool '{c['name']}'; available: {sorted(functions) + ['submit_answer']}"}
             except Exception as ex:  # bad JSON arguments, tool crash: tell the model
                 out = {"error": f"{type(ex).__name__}: {ex}"}
-            trace[-1].setdefault("results", []).append({"id": c["id"], "output": out})
+            results.append({"id": c["id"], "output": out})
             size = len(out) if isinstance(out, list) else ("error" if "error" in out else "ok")
             print(f"      {c['name']}({c['arguments'][:100]}) -> {size}", flush=True)
-            messages.append({"role": "tool", "tool_call_id": c["id"],
-                             "content": json.dumps(out, ensure_ascii=False)})
-    return {"prediction": None, "trace": trace, "usage": usage, "turns": max_turns, "finish": "max_turns"}
+            tool_messages.append({"role": "tool", "tool_call_id": c["id"],
+                                  "content": json.dumps(out, ensure_ascii=False)})
+        return {"messages": tool_messages, "pending": [],
+                "trace": [{"turn": state["turns"], "results": results}]}
+
+    def nudge_node(state: State) -> dict:
+        return {"messages": [{"role": "user", "content": "Utilise les outils ; rends la réponse avec submit_answer."}]}
+
+    def after_model(state: State) -> str:
+        if state["pending"]:
+            return "tools"
+        return "nudge" if state["turns"] < max_turns else END
+
+    def after_tools(state: State) -> str:
+        if state["prediction"] is not None or state["turns"] >= max_turns:
+            return END
+        return "model"
+
+    graph = StateGraph(State)
+    graph.add_node("model", model_node)
+    graph.add_node("tools", tools_node)
+    graph.add_node("nudge", nudge_node)
+    graph.add_edge(START, "model")
+    graph.add_conditional_edges("model", after_model, ["tools", "nudge", END])
+    graph.add_conditional_edges("tools", after_tools, ["model", END])
+    graph.add_edge("nudge", "model")
+    return graph.compile()
+
+
+def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
+          extra: dict, max_turns: int = 15, turn_sleep: float = 0,
+          max_input_tokens: int = None, call_retries: int = 5, tool_names: list = None) -> dict:
+    """Runs the graph for one word. Returns {prediction, trace, usage, turns, finish}.
+    Each model call is retried up to call_retries times (waits 30 s or turn_sleep,
+    doubling each time); only then is the error raised (run.py retries the whole word)."""
+    graph = build_graph(model, base_url, api_key, stream, extra, max_turns, turn_sleep,
+                        max_input_tokens, call_retries, tool_names)
+    start = {"messages": list(messages), "trace": [], "turns": 0, "forced": False, "sent": 0,
+             "last_usage": {}, "usage": {"prompt_tokens": 0, "completion_tokens": 0},
+             "pending": [], "prediction": None}
+    # each turn is at most 2 graph steps (model + tools or nudge)
+    final = graph.invoke(start, {"recursion_limit": 2 * max_turns + 5})
+
+    # same trace as before: the tool results go with the model call that asked for them
+    trace = []
+    for entry in final["trace"]:
+        if "results" in entry and trace and trace[-1]["turn"] == entry["turn"]:
+            if entry["results"]:
+                trace[-1]["results"] = entry["results"]
+        else:
+            trace.append(entry)
+    if final["prediction"] is not None:
+        finish = "forced_submit" if final["forced"] else "submitted"
+    else:
+        finish = "max_turns"
+    return {"prediction": final["prediction"], "trace": trace, "usage": final["usage"],
+            "turns": final["turns"], "finish": finish}
+
+
+if __name__ == "__main__":
+    # python -m src.agent : the graph as a Mermaid diagram (paste it on mermaid.live, or in the report)
+    print(build_graph("m", "u", "k", False, {}).get_graph().draw_mermaid())

@@ -91,6 +91,57 @@ Méthode :
         "Quand tu as terminé, rends ta réponse avec submit_answer."),
 }
 
+# v4: v1 + a clearer target (baseline prompt for qwen3-8b on Kaggle). The exam gives the word as written in the Old French text
+# (regem > rei), but the jury derives it down to its pronunciation in today's French (roi).
+# The modern word itself is NOT given (that would be more than the exam gives).
+PROMPTS["v4"] = {
+    "system": PROMPTS["v1"]["system"],
+    "user": PROMPTS["v1"]["user"]
+    .replace("{etymon} > {french}.\n",
+             "{etymon} > {french}.\n\n"
+             "« {french} » est la forme du mot telle qu'elle apparaît dans un texte d'ancien français : "
+             "si le mot a changé depuis, ce n'est qu'une étape. Poursuis l'évolution jusqu'à la "
+             "prononciation du mot en français contemporain.\n")
+    .replace("3. Donne la forme finale en Bourciez (final_form).",
+             "3. Donne la forme finale en Bourciez (final_form) : la prononciation du mot en français contemporain."),
+}
+
+# react-latin: v4 for an agent whose only tool is latin_form (plus submit_answer).
+# Compared with v4 (no agent), it measures the effect of the agent with the latin_form tool.
+PROMPTS["react-latin"] = {
+    "system": PROMPTS["v4"]["system"] + """
+
+Tu disposes d'outils :
+- latin_form(word) : analyse l'étymon (lemme, morphologie) et propose une transcription avec quantités et accent, plus des remarques (quantités cachées inconnues, muta cum liquida...). Plusieurs analyses sont possibles : choisis la bonne.
+- submit_answer(...) : rend la réponse finale. Appelle-le une seule fois, quand la dérivation est complète.
+
+Méthode :
+1. Commence par latin_form et fixe la forme latine. L'outil peut se tromper : tu restes juge.
+2. Dérive ensuite le mot toi-même, dans l'ordre chronologique, une étape par changement, jusqu'à la prononciation du français contemporain.
+3. Rends la réponse avec submit_answer.""",
+    "user": PROMPTS["v4"]["user"].replace(
+        "Réponds uniquement en JSON conforme au schéma.",
+        "Quand tu as terminé, rends ta réponse avec submit_answer."),
+}
+
+# react-rules: react-latin + the three rule tools (rules_in_period, search_rules, get_rule).
+# Compared with react-latin, it measures the effect of the rule tools. Only the tool list
+# and the method change; everything else is the same text.
+PROMPTS["react-rules"] = {
+    "system": PROMPTS["react-latin"]["system"]
+    .replace("""- submit_answer(...) : rend la réponse finale.""",
+             """- rules_in_period(date_from, date_to) : toutes les règles de la base datées dans cette période, avec leurs conditions (dates en années, négatives avant J.-C.).
+- search_rules(query, date_from, date_to) : cherche des règles par mots-clés (termes français ou symboles de Bourciez, ex. « palatalisation », « diphtongaison »). Requêtes courtes.
+- get_rule(rule_id) : détail d'une règle (conditions, datation, exemple).
+- submit_answer(...) : rend la réponse finale.""")
+    .replace("""2. Dérive ensuite le mot toi-même, dans l'ordre chronologique, une étape par changement, jusqu'à la prononciation du français contemporain.
+3. Rends la réponse avec submit_answer.""",
+             """2. Parcours ensuite le temps période par période (par exemple siècle par siècle, du Ier s. av. J.-C. au français contemporain) avec rules_in_period. Pour chaque règle de la période, vérifie si ses conditions s'appliquent à la forme ACTUELLE du mot ; si oui, c'est une étape : note la nouvelle forme et passe à la suite. Une étape par changement, jusqu'à la prononciation du français contemporain.
+3. Utilise search_rules si tu cherches un phénomène précis, et get_rule pour le détail d'une règle. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.
+4. Rends la réponse avec submit_answer."""),
+    "user": PROMPTS["react-latin"]["user"],
+}
+
 
 def build_messages(version: str, etymon: str, french: str, modern: str = "") -> list:
     """{modern} is only used by the prompt versions that contain it (v2)."""

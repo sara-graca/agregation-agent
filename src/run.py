@@ -27,6 +27,8 @@ Options a config can add (missing options are off):
     "reuse_responses": "baselines/qwen"   take the answers of that run (runs/baselines/qwen) instead of calling the API
                                           (run 2 reuses that config's run 2, and so on)
     "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
+    "agent": true                         answer with the agent (agent.py) instead of one call
+    "tools": ["latin_form"]               (agent only) the tools it gets; default all
 """
 
 import argparse
@@ -140,7 +142,7 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                     from .agent import solve  # loads pycollatinus: only when needed
                     res = solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
                                 config.get("max_turns", 15), config.get("turn_sleep", sleep),
-                                config.get("max_input_tokens"))
+                                config.get("max_input_tokens"), tool_names=config.get("tools"))
                     rec.update(res, error=None if res["prediction"] else f"no answer ({res['finish']})")
                     if res["prediction"]:
                         break
