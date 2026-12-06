@@ -1,6 +1,6 @@
 # agent_latin — dev
 
-Model `qwen3:8b`, prompt `react-latin`, last run 2026-12-04T20:36:54+00:00.
+Model `qwen3:8b`, prompt `react-latin`, last run 2026-12-05T21:52:40+00:00.
 
 Change from `simple_model/01_ipa-conversion-qwen3-8b`: agent with one tool, latin_form (prompt react-latin = v4 + the tool and the method)
 
@@ -27,8 +27,8 @@ Errors (number of model steps with each tag): stress 12, missing_chars 11, diacr
 | bonitate > bonté | ✓ | 0/15 | 0/4 | – | ✗ | – | diacritic, stress, missing_chars |
 | pugnos > poinz | ✓ | 0/17 | 0/2 | – | ✗ | – | unrelated |
 | regem > rei | ✓ | 0/11 | 0/2 | – | ✗ | – | missing_chars, substituted_chars, unrelated |
-| peccatos > pechiez | ✓ | 0/24 | 0/4 | – | ✗ | – | unrelated, stress, diacritic |
-| cinerem > cendre | ✗ | 0/10 | 0/4 | – | ✗ | – | diacritic, substituted_chars, stress |
+| peccatos > pechiez | ✓ | 0/24 | 0/4 | – | ✗ | – | unrelated, missing_chars, diacritic |
+| cinerem > cendre | ✗ | 0/10 | 0/4 | – | ✗ | – | diacritic, substituted_chars, missing_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/4 | – | ✗ | – | substituted_chars, missing_chars, diacritic |
 | calidum > chaut | ✗ | 1/16 | 1/5 | – | ✓ | 1.00 | stress, quantity, missing_chars |
 

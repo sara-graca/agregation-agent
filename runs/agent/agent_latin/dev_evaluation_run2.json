@@ -15,7 +15,7 @@
     "model": "qwen3:8b",
     "sleep": 0,
     "extra": {},
-    "last_run": "2026-12-04T21:10:02+00:00"
+    "last_run": "2026-12-05T21:52:40+00:00"
   },
   "split": "dev",
   "run_number": 2,
@@ -34,8 +34,8 @@
     "etymon_score": 0.8,
     "transformation_score": 0.0,
     "tag_counts": {
-      "stress": 15,
       "missing_chars": 15,
+      "stress": 15,
       "substituted_chars": 13,
       "diacritic": 8,
       "unrelated": 6,

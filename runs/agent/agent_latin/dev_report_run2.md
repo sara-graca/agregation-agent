@@ -1,6 +1,6 @@
 # agent_latin — dev, run 2
 
-Model `qwen3:8b`, prompt `react-latin`, last run 2026-12-04T21:10:02+00:00.
+Model `qwen3:8b`, prompt `react-latin`, last run 2026-12-05T21:52:40+00:00.
 
 Change from `simple_model/01_ipa-conversion-qwen3-8b`: agent with one tool, latin_form (prompt react-latin = v4 + the tool and the method)
 
@@ -17,19 +17,19 @@ Change from `simple_model/01_ipa-conversion-qwen3-8b`: agent with one tool, lati
 | dates | – |
 | weighted score: etymon / steps | 0.80 / 0.00 |
 
-Errors (number of model steps with each tag): stress 15, missing_chars 15, substituted_chars 13, diacritic 8, unrelated 6, extra_chars 3, quantity 1
+Errors (number of model steps with each tag): missing_chars 15, stress 15, substituted_chars 13, diacritic 8, unrelated 6, extra_chars 3, quantity 1
 
 ## Per word
 
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 0/13 | 0/3 | – | ✗ | – | stress, missing_chars, substituted_chars |
-| bonitate > bonté | ✗ | 0/15 | 0/3 | – | ✗ | – | diacritic, stress, missing_chars |
-| pugnos > poinz | ✓ | 0/17 | 0/4 | – | ✗ | – | missing_chars, substituted_chars, stress |
+| bonitate > bonté | ✗ | 0/15 | 0/3 | – | ✗ | – | diacritic, missing_chars, stress |
+| pugnos > poinz | ✓ | 0/17 | 0/4 | – | ✗ | – | missing_chars, substituted_chars, diacritic |
 | regem > rei | ✓ | 0/11 | 0/3 | – | ✗ | – | extra_chars, missing_chars, substituted_chars |
-| peccatos > pechiez | ✓ | 0/24 | 0/5 | – | ✗ | – | unrelated, stress, diacritic |
-| cinerem > cendre | ✗ | 0/10 | 0/3 | – | ✗ | – | substituted_chars, stress, diacritic |
-| meliorem > meillor | ✗ | 0/12 | 0/3 | – | ✗ | – | substituted_chars, stress, missing_chars |
+| peccatos > pechiez | ✓ | 0/24 | 0/5 | – | ✗ | – | unrelated, missing_chars, diacritic |
+| cinerem > cendre | ✗ | 0/10 | 0/3 | – | ✗ | – | substituted_chars, missing_chars, diacritic |
+| meliorem > meillor | ✗ | 0/12 | 0/3 | – | ✗ | – | substituted_chars, missing_chars, stress |
 | calidum > chaut | ✗ | 0/16 | 0/4 | – | ✗ | – | stress, missing_chars, quantity |
 
 ## cantare > chanter (2016_externe_phon_a)

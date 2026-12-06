@@ -1,6 +1,6 @@
 # agent_latin — dev, run 3
 
-Model `qwen3:8b`, prompt `react-latin`, last run 2026-12-04T21:33:35+00:00.
+Model `qwen3:8b`, prompt `react-latin`, last run 2026-12-05T21:52:40+00:00.
 
 Change from `simple_model/01_ipa-conversion-qwen3-8b`: agent with one tool, latin_form (prompt react-latin = v4 + the tool and the method)
 
@@ -23,13 +23,13 @@ Errors (number of model steps with each tag): stress 14, substituted_chars 13, m
 
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
-| cantare > chanter | ✓ | 0/13 | 0/3 | – | ✗ | – | stress, missing_chars, substituted_chars |
-| bonitate > bonté | ✓ | 0/15 | 0/4 | – | ✗ | – | diacritic, stress, substituted_chars |
+| cantare > chanter | ✓ | 0/13 | 0/3 | – | ✗ | – | missing_chars, stress, extra_chars |
+| bonitate > bonté | ✓ | 0/15 | 0/4 | – | ✗ | – | diacritic, stress, extra_chars |
 | pugnos > poinz | ✓ | 0/17 | 0/3 | – | ✗ | – | missing_chars, substituted_chars, quantity |
 | regem > rei | ✓ | 1/11 | 1/3 | – | ✗ | 0.00 | missing_chars, wrong_date, stress |
-| peccatos > pechiez | ✓ | 0/24 | 0/4 | – | ✗ | – | substituted_chars, unrelated, stress |
+| peccatos > pechiez | ✓ | 0/24 | 0/4 | – | ✗ | – | substituted_chars, unrelated, missing_chars |
 | cinerem > cendre | ✗ | 1/10 | 1/3 | – | ✓ | 0.00 | unrelated, wrong_date |
-| meliorem > meillor | ✗ | 0/12 | 0/4 | – | ✗ | – | substituted_chars, stress, missing_chars |
+| meliorem > meillor | ✗ | 0/12 | 0/4 | – | ✗ | – | substituted_chars, missing_chars, stress |
 | calidum > chaut | ✗ | 0/16 | 0/4 | – | ✗ | – | stress, quantity, substituted_chars |
 
 ## cantare > chanter (2016_externe_phon_a)

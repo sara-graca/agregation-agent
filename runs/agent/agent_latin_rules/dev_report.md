@@ -1,6 +1,6 @@
 # agent_latin_rules — dev
 
-Model `qwen3:8b`, prompt `react-rules`, last run 2026-12-04T22:07:54+00:00.
+Model `qwen3:8b`, prompt `react-rules`, last run 2026-12-06T10:09:41+00:00.
 
 Change from `agent/agent_latin`: the three rule tools are added (rules_in_period, search_rules, get_rule), with their description and a period-by-period method in the prompt (prompt react-rules)
 
@@ -25,12 +25,12 @@ Errors (number of model steps with each tag): unrelated 12, substituted_chars 8,
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 0/13 | 0/6 | – | ✗ | – | unrelated |
 | bonitate > bonté | ✓ | 0/15 | 0/1 | – | ✗ | – | diacritic |
-| pugnos > poinz | ✗ | 0/17 | 0/4 | – | ✗ | – | diacritic, substituted_chars, stress |
-| regem > rei | ✗ | 0/11 | 0/3 | – | ✗ | – | stress, substituted_chars, extra_chars |
-| peccatos > pechiez | ✓ | 0/24 | 0/3 | – | ✗ | – | unrelated, diacritic, substituted_chars |
+| pugnos > poinz | ✗ | 0/17 | 0/4 | – | ✗ | – | substituted_chars, diacritic, stress |
+| regem > rei | ✗ | 0/11 | 0/3 | – | ✗ | – | substituted_chars, stress, extra_chars |
+| peccatos > pechiez | ✓ | 0/24 | 0/3 | – | ✗ | – | unrelated, substituted_chars, diacritic |
 | cinerem > cendre | ✗ | 0/10 | 0/2 | – | ✗ | – | unrelated, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/4 | – | ✗ | – | missing_chars, stress, unrelated |
-| calidum > chaut | ✗ | 0/16 | 0/1 | – | ✗ | – | quantity, stress |
+| calidum > chaut | ✗ | 0/16 | 0/1 | – | ✗ | – | stress, quantity |
 
 ## cantare > chanter (2016_externe_phon_a)
 
