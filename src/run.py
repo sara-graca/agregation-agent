@@ -28,6 +28,8 @@ Options a config can add (missing options are off):
                                           (run 2 reuses that config's run 2, and so on)
     "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
     "agent": true                         answer with the agent (agent.py) instead of one call
+    "agent": "stepwise"                   answer with the step-by-step agent (agent_steps.py):
+                                          the code goes century by century through the rules
     "tools": ["latin_form"]               (agent only) the tools it gets; default all
 """
 
@@ -138,6 +140,15 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                "input": {"etymon": e["etymon"], "french": e["text_form"], "modern": e.get("modern_form", "")}}
         for attempt in range(args.retries):
             try:
+                if config.get("agent") == "stepwise":
+                    from .agent_steps import solve as solve_steps  # loads pycollatinus: only when needed
+                    res = solve_steps(messages, model, prov["base_url"], api_key, prov["stream"], extra,
+                                      word=f"{e['etymon']} > {e['text_form']}",
+                                      turn_sleep=config.get("turn_sleep", sleep))
+                    rec.update(res, error=None if res["prediction"] else "no answer")
+                    if res["prediction"]:
+                        break
+                    continue
                 if config.get("agent"):
                     from .agent import solve  # loads pycollatinus: only when needed
                     res = solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
