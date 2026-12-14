@@ -3,7 +3,7 @@
     "name": "04_notation-guide",
     "based_on": "baselines/qwen",
     "change": "a short guide to the Bourciez notation is added to prompt v1 (prompt v3); no IPA conversion, as in the baseline",
-    "output": "runs",
+    "output": "simple_model",
     "provider": "groq",
     "prompt": "v3",
     "convert_ipa": false,
@@ -14,16 +14,14 @@
       "reasoning_format": "parsed",
       "max_completion_tokens": 4000
     },
-    "last_run": "2026-12-02T16:54:38+00:00"
+    "last_run": "2026-12-14T11:15:30+00:00"
   },
   "split": "dev",
   "run_number": 1,
   "summary": {
-    "entries_scored": 7,
+    "entries_scored": 8,
     "entries_total": 8,
-    "no_prediction": [
-      "2018_externe_phon_a"
-    ],
+    "no_prediction": [],
     "latin_form_correct": 2,
     "final_form_correct": 0,
     "exact_recall": 0.0,
@@ -32,16 +30,16 @@
     "precision": 0.0,
     "order": null,
     "date_accuracy": null,
-    "etymon_score": 0.536,
+    "etymon_score": 0.55,
     "transformation_score": 0.0,
     "tag_counts": {
-      "unrelated": 40,
-      "substituted_chars": 16,
+      "unrelated": 45,
+      "substituted_chars": 18,
+      "missing_chars": 13,
       "stress": 12,
       "ipa_symbol": 12,
-      "missing_chars": 11,
+      "diacritic": 8,
       "extra_chars": 7,
-      "diacritic": 5,
       "quantity": 4
     }
   },
@@ -411,6 +409,169 @@
           13,
           14,
           15
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2018_externe_phon_a",
+      "word": "pugnos > poinz",
+      "latin_form": {
+        "jury": "[pŭ́ṅnōs]",
+        "model": "[púgnos]"
+      },
+      "jury_steps": [
+        "[pŭ́ṅnọs]",
+        "[pŭ́yn̮n̮ọs]",
+        "[pọ́yn̮n̮ọs]",
+        "[pọ́yn̮ọs]",
+        "[pọ́yn̮s]",
+        "[pọ́yn̮ts]",
+        "[pọ́i̯nts]",
+        "[pọ́ĩnts]",
+        "[pọ̃́ĩnts]",
+        "[pọ̃́ẹ̃nts]",
+        "[pṹẹ̃nts]",
+        "[pũẹ̃́nts]",
+        "[pwẹ̃́nts]",
+        "[pwẹ̃́ns]",
+        "[pwę̃́ns]",
+        "[pwę̃́n(s)]",
+        "[pwę̃́]"
+      ],
+      "etymon": {
+        "score": 0.65,
+        "deductions": [
+          "Segmental edits: 1 (-0.35)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'u' (0.00 penalty)",
+          "Quantity (long) omitted on 'o' (0.00 penalty)"
+        ],
+        "segmental_edits": 1,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "substituted_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[púɣnos]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "diacritic:1",
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[púnos]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "diacritic:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[púu̯os]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "diacritic:1",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[pnous]",
+            "status": "wrong",
+            "gold_step": 5,
+            "gold_form": "[pọ́yn̮s]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[pous]",
+            "status": "wrong",
+            "gold_step": 5,
+            "gold_form": "[pọ́yn̮s]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[pon]",
+            "status": "wrong",
+            "gold_step": 17,
+            "gold_form": "[pwę̃́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[poṍn]",
+            "status": "wrong",
+            "gold_step": 14,
+            "gold_form": "[pwẹ̃́ns]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[pṍn]",
+            "status": "wrong",
+            "gold_step": 17,
+            "gold_form": "[pwę̃́]",
+            "tags": [
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
         ]
       },
       "original_forms": {}

@@ -294,6 +294,94 @@
     ]
   },
   {
+    "id": "2019_externe_phon_a",
+    "accent_justification": "En latin classique, l'ictus se porte sur l'avant-dernière syllabe lorsque la syllabe finale est « lourde » (fermée par une consonne). Dans rēgem, la syllabe finale -gem est fermée par /m/, donc lourde ; l'ictus tombe sur la syllabe pénultième rē-. Le macron indique la longueur du /e/ de rē (vocalique longue) ; le brève celle de l'e bref de -gem.",
+    "final_form": "[ruá]",
+    "latin_form": "[rẹ̄gǝm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Palatalisation du /g/ Intervocalique : le /g/ de rang labio-vélaire se palatalise (pour devenir /ɟ/) entre deux voyelles ; la longueur du /e/ tonique est conservée sous le macron ; le /m/ codique est maintenu.",
+        "form": "[rẹ̄ɟǝm]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1
+      },
+      {
+        "date": "VIe-VIIe s.",
+        "explanation": "Amuïssement du /m/ codique (naso-septentrional) : la m coda syllabique tombe ; la quantitative long/brève devient une opposition timbrique au profit de la tonique longue.",
+        "form": "[rẹ̄ɟe]",
+        "period": {
+          "end": 699,
+          "start": 500
+        },
+        "step": 2
+      },
+      {
+        "date": "VIe-VIIe s.",
+        "explanation": "Assibilation primaire de /ɟ/ (gémision) : le palatal /ɟ/ intervocalique devient /ʃ/ ; la voyelle brève atone /e/ est maintenue.",
+        "form": "[rẹ̄ʃe]",
+        "period": {
+          "end": 699,
+          "start": 500
+        },
+        "step": 3
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Apocope des voyelles atones (naso-occidental) : la brève atone /e/ syllabe pénultième tombe ; la tonique ouverte moyenne /e/ se ferme en /ə/ (enchaînement e > ə, commun à l'évolution des e toniques méditerranéens).",
+        "form": "[rẹ́ə]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 4
+      },
+      {
+        "date": "VIIIe-IXe s.",
+        "explanation": "Amuïssement de /ʃ/ en position syllabique entre /r/ et /ə/ (position post-consonantique codique) : le /ʃ/ intervocalique est abandonné dans cette position de faiblesse.",
+        "form": "[rə́ə]",
+        "period": {
+          "end": 999,
+          "start": 800
+        },
+        "step": 5
+      },
+      {
+        "date": "Xe-XIe s.",
+        "explanation": "Assimilation de /r/ velarisé par /ə/ suivie : le /r/ reçoit un trait de labialisation ; le hiatus [rə́ə] s'accole en diphtongue [rua] (voyelle haute + schwa → diphtongue décroissante) ; la tonique tombe sur la première voyelle.",
+        "form": "[rúa]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 6
+      },
+      {
+        "date": "XIIe-XIIIe s.",
+        "explanation": "Monophtongaison normande des diphtongues croissantes en -a : la diphtongue [wa] (notée [ua] par assimilation) se monophtongoise en [o] ; la tonique reste sur ce segment.",
+        "form": "[ruó]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 7
+      },
+      {
+        "date": "XIVe-XVe s.",
+        "explanation": "Féodisation (frontisation) du /o/ non tonique : l'(/o/ atone se ferme en /u/ ; seul reste le /o/ tonique. Le mot français « roi » est [rua] avec /u/ non tonique et /o/ tonique.",
+        "form": "[ruá]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 8
+      }
+    ]
+  },
+  {
     "id": "2020_externe_phon_a",
     "accent_justification": "Le mot pēccātos se syllabique pēc.cā.tos ; la pénultième cā porte une voyelle longue (ā), la rendant lourde ; l'accent latin tombe donc sur la pénultième (règle de la pénultième lourde).",
     "final_form": "[pěší]é",

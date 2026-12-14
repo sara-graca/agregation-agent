@@ -1,6 +1,6 @@
 # 04_notation-guide — dev, run 2
 
-Model `qwen/qwen3.8-27b`, prompt `v3`, last run 2026-12-02T17:19:58+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v3`, last run 2026-12-14T11:16:46+00:00.
 
 Change from `baselines/qwen`: a short guide to the Bourciez notation is added to prompt v1 (prompt v3); no IPA conversion, as in the baseline
 
@@ -23,12 +23,12 @@ Errors (number of model steps with each tag): unrelated 43, substituted_chars 24
 
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
-| cantare > chanter | ✗ | 0/13 | 0/9 | – | ✗ | – | unrelated, ipa_symbol, stress |
-| bonitate > bonté | ✗ | 0/15 | 0/11 | – | ✗ | – | unrelated, stress, substituted_chars |
-| pugnos > poinz | ✗ | 0/17 | 0/10 | – | ✗ | – | unrelated, extra_chars, stress |
+| cantare > chanter | ✗ | 0/13 | 0/9 | – | ✗ | – | unrelated, ipa_symbol, substituted_chars |
+| bonitate > bonté | ✗ | 0/15 | 0/11 | – | ✗ | – | unrelated, substituted_chars, stress |
+| pugnos > poinz | ✗ | 0/17 | 0/10 | – | ✗ | – | unrelated, extra_chars, substituted_chars |
 | regem > rei | ✗ | 0/11 | 0/9 | – | ✗ | – | extra_chars, substituted_chars, diacritic |
 | peccatos > pechiez | ✗ | 0/24 | 0/6 | – | ✗ | – | diacritic, extra_chars, substituted_chars |
-| cinerem > cendre | ✗ | 0/10 | 0/11 | – | ✗ | – | unrelated, missing_chars, stress |
+| cinerem > cendre | ✗ | 0/10 | 0/11 | – | ✗ | – | unrelated, substituted_chars, missing_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/7 | – | ✗ | – | substituted_chars, ipa_symbol, missing_chars |
 | calidum > chaut | ✗ | 0/16 | 0/9 | – | ✗ | – | unrelated, stress, ipa_symbol |
 

@@ -1,6 +1,6 @@
 # 04_notation-guide — dev, run 3
 
-Model `qwen/qwen3.8-27b`, prompt `v3`, last run 2026-12-02T17:47:27+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v3`, last run 2026-12-14T11:16:46+00:00.
 
 Change from `baselines/qwen`: a short guide to the Bourciez notation is added to prompt v1 (prompt v3); no IPA conversion, as in the baseline
 
@@ -8,16 +8,16 @@ Change from `baselines/qwen`: a short guide to the Bourciez notation is added to
 
 | | |
 |---|---|
-| words scored | 7/8 |
-| Latin form correct | 1/7 |
-| final form correct | 0/7 |
+| words scored | 8/8 |
+| Latin form correct | 1/8 |
+| final form correct | 0/8 |
 | jury steps found, exact (recall) | 0.00 |
 | model steps that are right, exact (precision) | 0.00 |
 | order (words with 2+ steps found) | – |
 | dates | – |
-| weighted score: etymon / steps | 0.37 / 0.00 |
+| weighted score: etymon / steps | 0.33 / 0.00 |
 
-Errors (number of model steps with each tag): unrelated 36, substituted_chars 17, diacritic 10, missing_chars 10, stress 9, ipa_symbol 9, extra_chars 3
+Errors (number of model steps with each tag): unrelated 38, substituted_chars 23, stress 13, ipa_symbol 12, diacritic 10, missing_chars 10, extra_chars 3
 
 ## Per word
 
@@ -26,6 +26,7 @@ Errors (number of model steps with each tag): unrelated 36, substituted_chars 17
 | cantare > chanter | ✗ | 0/13 | 0/15 | – | ✗ | – | unrelated, substituted_chars, stress |
 | bonitate > bonté | ✓ | 0/15 | 0/7 | – | ✗ | – | diacritic, substituted_chars, missing_chars |
 | pugnos > poinz | ✗ | 0/17 | 0/5 | – | ✗ | – | substituted_chars, diacritic, missing_chars |
+| regem > rei | ✗ | 0/11 | 0/8 | – | ✗ | – | substituted_chars, stress, ipa_symbol |
 | peccatos > pechiez | ✗ | 0/24 | 0/5 | – | ✗ | – | unrelated, ipa_symbol |
 | cinerem > cendre | ✗ | 0/10 | 0/6 | – | ✗ | – | unrelated |
 | meliorem > meillor | ✗ | 0/12 | 0/9 | – | ✗ | – | unrelated, ipa_symbol |
@@ -135,6 +136,36 @@ Model steps that match no jury step:
 | 3 | [pwãs] | 14: [pwẹ̃́ns] | stress, substituted_chars:1, missing_chars:1 |
 | 4 | [pwãzs̠] | 14: [pwẹ̃́ns] | unrelated |
 | 5 | [pwã] | 17: [pwę̃́] | stress, substituted_chars:1 |
+
+## regem > rei (2019_externe_phon_a)
+
+| # | jury | model | result |
+|---|---|---|---|
+| 0 (Latin) | [rḗgem] | [rẹ̄gǝm] | ✗ stress, diacritic:1, substituted_chars:1 |
+| 1 | [rḗge] | | not found |
+| 2 | [rẹ́ge] | | not found |
+| 3 | [rẹ́yye] | | not found |
+| 4 | [rẹ́y] | | not found |
+| 5 | [rẹ́i̯] | | not found |
+| 6 | [rǫ́i̯] | | not found |
+| 7 | [rúẹ̯] | | not found |
+| 8 | [rwẹ́] | | not found |
+| 9 | [rwę́] | | not found |
+| 10 | [Rwę́] | | not found |
+| 11 | [Rwá] | | not found |
+
+Model steps that match no jury step:
+
+| model step | form | closest jury step | errors |
+|---|---|---|---|
+| 1 | [rẹ̄ɟǝm] | 2: [rẹ́ge] | unrelated |
+| 2 | [rẹ̄ɟe] | 2: [rẹ́ge] | stress, substituted_chars:1 |
+| 3 | [rẹ̄ʃe] | 2: [rẹ́ge] | ipa_symbol:ʃ, stress, substituted_chars:1 |
+| 4 | [rẹ́ə] | 4: [rẹ́y] | ipa_symbol:ə, substituted_chars:1 |
+| 5 | [rə́ə] | 4: [rẹ́y] | ipa_symbol:ə, unrelated |
+| 6 | [rúa] | 7: [rúẹ̯] | substituted_chars:1 |
+| 7 | [ruó] | 7: [rúẹ̯] | stress, substituted_chars:1 |
+| 8 | [ruá] | 7: [rúẹ̯] | stress, substituted_chars:1 |
 
 ## peccatos > pechiez (2020_externe_phon_a)
 

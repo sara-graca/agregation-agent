@@ -236,6 +236,124 @@
     ]
   },
   {
+    "id": "2018_externe_phon_a",
+    "accent_justification": "L'accent tonique latin est à base fixe : il porte sur l'antépénultième syllabe (paroxytone) lorsque la syllabe finale est brève, ou sur la pénultième (proparoxytone) lorsque celle-ci est brève. La syllabe finale -nos est brève (syllabe ouverte, voyelle brève o), mais la pénultième -gn- est une syllabe brève (voyelle brève u suivie d'un groupe). En réalité, la structure syllabique est PUG-NOS : la voyelle u est brève en position close (suivie de gn), et o est brève en position ouverte. La pénultième est donc brève, d'où accent tonique sur l'antépénultième : PÚG-NOS. Cependant, dans la tradition d'accentuation latine, « pugna » est paroxytone : PÚG-num. J'applique l'accent sur la voyelle u : [púgnos].",
+    "final_form": "[pán]",
+    "latin_form": "[púgnos]",
+    "steps": [
+      {
+        "date": "Ve s. (fin d'antiquité)",
+        "explanation": "Œcoumène latine vulgaire. Le groupe lateral n̮ est dégeminé en position post-vocalique. La consonne occlusive g intervocalique se spirantise en [ɣ], notée ɣ dans l'alphabet de Bourciez. Le n précédant la consonne spirante reste nasal alvéolaire [n̮]. La diphtongue du latin classique n'est pas encore constituée : on a encore u brève.",
+        "form": "[púɣnos]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1
+      },
+      {
+        "date": "VIe s.",
+        "explanation": "La spirante [ɣ] voquée intervocalique, en position affaiblie, tombe (chute des spirantes intervocaliques, phénomène général en gallo-roman). Loss of intervocalic ɣ. La syllabe devient ouverte /-ɣ-/, mais le contexte reste en position close pour la voyelle u qui était déjà brève. On obtient [púnos] (ou [púnos] par propagation).",
+        "form": "[púnos]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 2
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "La voyelle brève u à base haute (u) en position tonique, en milieu gallo-roman, se diphthongise en [u̯o] par assourdisssement et ouverture : c'est la diphthongisation des brèves u i en position tonique (phénomène latin ≥ gallo-roman : *putus > putois, *luna > lune, etc.). La séquence u̯o se prononce [u̯o]. La voyelle o finale reste brève.",
+        "form": "[púu̯os]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 3
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "La diphtongue [u̯o] en position tonique se monoptongise en [ou] (spécifique du gallo-roman, cf. *lotio > loie, *mutuus > mou). La séquence u̯o se contracte en [ou]. Les voyelles non toniques sont conservées : [pnouos] (restes du n̮ en amphihiatus). En réalité, le n̮ post-vocalique s'est déjà simplifié. On note : [pnous], simplification du /n/ non tonique.",
+        "form": "[pnous]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 4
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Simplification des groupes consonantiques : le /n/ post-vocalique en position non-tonique, en amphihiatus (entre deux voyelles au sens large), se simplifie. Le /n/ se conserve car il est pré-vocalique mais non tonique. Règle de simplification : pn > pn (conservé car n est pré-vocalique, pas post-vocalique ouvrant). La voyelle o non tonique se relâche : [ous] > [ous].",
+        "form": "[pnous]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 5
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "Simplification de [pn] (groupe non prévu en syllabe ouverte) : le /n/ se propage régressivement sur la consonne précédente, produisant un groupe simplifié. En réalité, en vieux français, le groupe [pn] se simplifie en [n] par assimilation : la consonne occlusive partitive tombe, le n demeure pré-vocalique. [pno] > [po]. Le n de [pn] s'assimile à la consonne orale p, puis la p se nasalise : [pm] > [ŋn]... Modification simplifiée : [p] + [n] > [ŋɲ]... Correction : en vieux-ancien français, /pn/ se réduit à [n̮] dans «point/poing». Donc [pnous] > [pous] (disparition du n̮, la p est suivie directement de ou). Le [n̮] intervocalique s'efface : p + n̮ + ou > p + ou.",
+        "form": "[pous]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 6
+      },
+      {
+        "date": "Xe–XIe s.",
+        "explanation": "La diphtongue [ou] en position tonique se moune (passage en voyelle nasale ouveuse). En français, la séquence [ous] > [on] par nasalisation : les voyelles suivies de /s/ (résidu de -s latin, ou /z/) en position finale donnent [õ] (nasale) car le /s/ se nasale en /z/, puis la voyelle oralement et la consonne nasale fusionnent. [ous] > [on] (nasale + n). C'est le processus par lequel les *-us latins donnent -on/-an/-en français moderne. La diphtongue [ou] s'ouvre et se nasalise : [pous] > [pon] (avec [õ] nasale fermée).",
+        "form": "[pon]",
+        "period": {
+          "end": 1099,
+          "start": 900
+        },
+        "step": 7
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "La nasale fermée [õ] (type « -on » de « chien », « point ») est conservée. Le /s/ final a disparu (chute du /s/ final, phénomène général en français). La longueur de voyelle : la voyelle est longue en position tonique devant nasale (compensation). On note [poṍn] : la voyelle nasale longue [õ] (avec brève pour marquer la longueur) devant [n].",
+        "form": "[poṍn]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 8
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "La diphtongue [ou] en position tonique s'ouvre et donne [on] : c'est la loi gallo-romane de la diphthongisation des brèves toniques i u. La séquence [ou] > [on] (ouverture et fermeture en diphtongue ou). En réalité, le passage [ou] > [o] > [õ] s'opère. Le [n] du groupe [pn] s'est perdu. On a [pṍn] (semplesse nausale). Le [u̯] sature et s'ouvre : [põn].",
+        "form": "[pṍn]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 9
+      },
+      {
+        "date": "XIVe s.",
+        "explanation": "La séquence [õn] (nasale fermée + n) se simplifie : le /n/ se prononce, la nasale se simplifie. Le [õ] se stabilise comme nasale fermée. Orthographe « poinz » > « point » / « poing ». Le [õ] s'ouvre à [ǫ̃] en certaines positions, mais « point » conserve [ã] (nasale antérieure) : [pon] > [pṍn] > [põn] (conservation de la nasale du type « point »).",
+        "form": "[pṍn]",
+        "period": {
+          "end": 1399,
+          "start": 1300
+        },
+        "step": 10
+      },
+      {
+        "date": "XVIIIe s. (français moderne)",
+        "explanation": "La nasale [õ] (du type « point », « poing ») est conservée. Le [n] final reste d'articulation. La voyelle longue [õ] (avec brève de longueur). Prononciation moderne : [pɔ̃] ou [pɔ̃́] selon la tradition de notation. En Bourciez, la nasale fermée du type « point » se note [õ] (avec tilde). Le mot se prononce [pṍn] (« poing ») : p + ṍ (nasale fermée longue) + n. Le /u̯/ résiduel a complètement disparu. Tonalité d'accent sur la syllabe unique.",
+        "form": "[pṍn]",
+        "period": {
+          "end": 1800,
+          "start": 1700
+        },
+        "step": 11
+      }
+    ]
+  },
+  {
     "id": "2019_externe_phon_a",
     "accent_justification": "En latin, l'accent est quantitatif et tombe sur la pénultième si celle-ci est « lourde » (voyelle longue ou diphtongue, ou syllabe fermée par deux consonnes), sinon sur l'avant-pénultième. Dans rĕgĕm, la pénultième est formée par la voyelle brève ĕ suivie d'une seule consonne (g), donc syllabe ouverte et légère ; l'accent tombe donc sur l'avant-pénultième, ici la syllabe rĕ-. Le mot n'étant que dissyllabique, rĕ- est à la fois l'avant-pénultième et la syllabe initiale : accent tonique sur rĕ́gem.",
     "final_form": "[Rɛ́]",

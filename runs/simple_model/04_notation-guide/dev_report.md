@@ -1,6 +1,6 @@
 # 04_notation-guide — dev
 
-Model `qwen/qwen3.8-27b`, prompt `v3`, last run 2026-12-02T16:54:38+00:00.
+Model `qwen/qwen3.8-27b`, prompt `v3`, last run 2026-12-14T11:15:30+00:00.
 
 Change from `baselines/qwen`: a short guide to the Bourciez notation is added to prompt v1 (prompt v3); no IPA conversion, as in the baseline
 
@@ -8,16 +8,16 @@ Change from `baselines/qwen`: a short guide to the Bourciez notation is added to
 
 | | |
 |---|---|
-| words scored | 7/8 |
-| Latin form correct | 2/7 |
-| final form correct | 0/7 |
+| words scored | 8/8 |
+| Latin form correct | 2/8 |
+| final form correct | 0/8 |
 | jury steps found, exact (recall) | 0.00 |
 | model steps that are right, exact (precision) | 0.00 |
 | order (words with 2+ steps found) | – |
 | dates | – |
-| weighted score: etymon / steps | 0.54 / 0.00 |
+| weighted score: etymon / steps | 0.55 / 0.00 |
 
-Errors (number of model steps with each tag): unrelated 40, substituted_chars 16, stress 12, ipa_symbol 12, missing_chars 11, extra_chars 7, diacritic 5, quantity 4
+Errors (number of model steps with each tag): unrelated 45, substituted_chars 18, missing_chars 13, stress 12, ipa_symbol 12, diacritic 8, extra_chars 7, quantity 4
 
 ## Per word
 
@@ -25,11 +25,12 @@ Errors (number of model steps with each tag): unrelated 40, substituted_chars 16
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 0/13 | 0/8 | – | ✗ | – | unrelated, missing_chars, stress |
 | bonitate > bonté | ✗ | 0/15 | 0/13 | – | ✗ | – | unrelated, diacritic, stress |
+| pugnos > poinz | ✗ | 0/17 | 0/8 | – | ✗ | – | unrelated, diacritic, substituted_chars |
 | regem > rei | ✗ | 0/11 | 0/8 | – | ✗ | – | unrelated, quantity, substituted_chars |
 | peccatos > pechiez | ✗ | 0/24 | 0/5 | – | ✗ | – | missing_chars, substituted_chars, diacritic |
-| cinerem > cendre | ✗ | 0/10 | 0/12 | – | ✗ | – | unrelated, ipa_symbol, stress |
+| cinerem > cendre | ✗ | 0/10 | 0/12 | – | ✗ | – | unrelated, ipa_symbol, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/8 | – | ✗ | – | unrelated, ipa_symbol, missing_chars |
-| calidum > chaut | ✓ | 0/16 | 0/9 | – | ✗ | – | unrelated, extra_chars, ipa_symbol |
+| calidum > chaut | ✓ | 0/16 | 0/9 | – | ✗ | – | unrelated, extra_chars, substituted_chars |
 
 ## cantare > chanter (2016_externe_phon_a)
 
@@ -101,6 +102,42 @@ Model steps that match no jury step:
 | 11 | [bɔ̃] | 15: [bǫ̃tẹ́] | unrelated |
 | 12 | [bõ] | 15: [bǫ̃tẹ́] | unrelated |
 | 13 | [bɔ̃] | 15: [bǫ̃tẹ́] | unrelated |
+
+## pugnos > poinz (2018_externe_phon_a)
+
+| # | jury | model | result |
+|---|---|---|---|
+| 0 (Latin) | [pŭ́ṅnōs] | [púgnos] | ✗ substituted_chars:1 |
+| 1 | [pŭ́ṅnọs] | | not found |
+| 2 | [pŭ́yn̮n̮ọs] | | not found |
+| 3 | [pọ́yn̮n̮ọs] | | not found |
+| 4 | [pọ́yn̮ọs] | | not found |
+| 5 | [pọ́yn̮s] | | not found |
+| 6 | [pọ́yn̮ts] | | not found |
+| 7 | [pọ́i̯nts] | | not found |
+| 8 | [pọ́ĩnts] | | not found |
+| 9 | [pọ̃́ĩnts] | | not found |
+| 10 | [pọ̃́ẹ̃nts] | | not found |
+| 11 | [pṹẹ̃nts] | | not found |
+| 12 | [pũẹ̃́nts] | | not found |
+| 13 | [pwẹ̃́nts] | | not found |
+| 14 | [pwẹ̃́ns] | | not found |
+| 15 | [pwę̃́ns] | | not found |
+| 16 | [pwę̃́n(s)] | | not found |
+| 17 | [pwę̃́] | | not found |
+
+Model steps that match no jury step:
+
+| model step | form | closest jury step | errors |
+|---|---|---|---|
+| 1 | [púɣnos] | 1: [pŭ́ṅnọs] | diacritic:1, substituted_chars:1 |
+| 2 | [púnos] | 1: [pŭ́ṅnọs] | diacritic:1, missing_chars:1 |
+| 3 | [púu̯os] | 1: [pŭ́ṅnọs] | diacritic:1, substituted_chars:1, missing_chars:1 |
+| 4 | [pnous] | 5: [pọ́yn̮s] | unrelated |
+| 5 | [pous] | 5: [pọ́yn̮s] | unrelated |
+| 6 | [pon] | 17: [pwę̃́] | unrelated |
+| 7 | [poṍn] | 14: [pwẹ̃́ns] | unrelated |
+| 8 | [pṍn] | 17: [pwę̃́] | unrelated |
 
 ## regem > rei (2019_externe_phon_a)
 
