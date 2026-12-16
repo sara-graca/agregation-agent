@@ -143,6 +143,42 @@ PROMPTS["react-rules"] = {
 }
 
 
+# react-rules-ex: react-rules + one worked example (sancta > sainte, jury report 2014, after G. Zink).
+# The word is outside the dataset (2016-2026) and not in the examples of rules.csv.
+# The example shows, at each step, the rule and why its conditions hold or not, because the
+# model applied rules without checking their conditions. Only the example is added.
+EXAMPLE_SANCTA = """
+
+Exemple de dérivation (un autre mot, pour montrer la méthode ; ne le recopie pas) : sancta > sainte.
+Forme latine : [sáṅkta] (accent sur le a ; ṅ vélaire devant k).
+
+- Règle finale_proparox (V finale > e̥ ; condition : voyelle finale des proparoxytons ; début IIIe s.). Vérification : l'accent est sur l'avant-dernière syllabe, le mot n'est pas un proparoxyton → ne s'applique pas.
+- IIe-IVe s. : [sáṅkta]. Le bouleversement du système vocalique ne change pas le timbre de a ; la voyelle tonique est entravée (syllabe fermée par ṅ), donc pas de diphtongaison.
+- IIIe s. : [sáṅχta]. k se spirantise devant t. Aucune règle de la base ne décrit ce changement : une étape peut exister sans règle.
+- IIIe s. : [sáṅyt'a]. t, consonne d'avant, attire χ jusqu'à yod ; au contact du yod, t se palatalise légèrement.
+- IIIe s. : [sáyn̮yt'a]. Le yod palatalise ṅ en n̮, et un yod de transition apparaît devant. Règle yod_transition (V + C̮ > V y C̮ ; condition : consonne palatalisée intervocalique). Vérification : n̮ est suivi d'une consonne, il n'est pas intervocalique → la règle ne correspond pas exactement ; le changement a pourtant lieu ici. Les règles peuvent être incomplètes : tu restes juge.
+- Règle amuis_fin (V > Ø ; condition : voyelle finale atone autre que a ; VIIe s.). Vérification : la voyelle finale est a → ne s'applique pas.
+- VIIe s. : [sái̯nte̥]. Trois règles s'appliquent :
+  depal (n̮ implosif > i̯n ; condition : consonne palatalisée, sauf n̮ intervocalique). Vérification : n̮ est devant t, donc implosif → s'applique ; t' se dépalatalise aussi.
+  coalesc_y (V + y > V i̯ ; condition : yod devant consonne ; VIIe s. devant n̮ implosif). Vérification : le yod est entre a et n̮ implosif → s'applique : diphtongue ai̯ ; le second yod s'efface.
+  affaib_fin (a > e̥ ; condition : a final). Vérification : la finale est a → s'applique.
+- Règle nasal_a (a + n/m > ã ; condition : a devant consonne nasale ; XIe s.). Vérification : ici a n'est pas directement devant n, il est le premier élément de la diphtongue ai̯ → ne s'applique pas telle quelle ; ce sont les règles de nasalisation des diphtongues qui s'appliquent.
+- Xe s. : [sáĩnte̥]. Règle nasal_diph_2 (V i̯ + n > V ĩ ; condition : second élément d'une diphtongue devant consonne nasale). Vérification : ai̯ est devant n → s'applique.
+- XIe s. : [sãĩnte̥]. Règle nasal_diph_1 (premier élément de diphtongue + Ṽ > Ṽ ; condition : le second élément est déjà nasalisé). Vérification : ĩ est nasal depuis le Xe s. → s'applique.
+- XIIe s. : [sẹĩnte̥]. Règle ai_e (ai̯ > ẹi̯ > ę ; condition : diphtongue ai). Vérification : la diphtongue est ai → s'applique : au contact de i, a se ferme de deux degrés.
+- XIIIe s. : [sẹnte̥]. Monophtongaison par perte de l'élément plus fermé (suite de ai_e).
+- XIIIe s. : [sęnte̥]. Ouverture (en langue populaire ; au XVIe s. en langue savante).
+- XVe s. : [sęntœ]. Règle e_central_oe (e̥ > œ ; condition : e̥ central final ou initial). Vérification : e̥ est final → s'applique.
+- XVIIe s. : [sętǝ]. Règle denasal (Ṽ + n implosive > Ṽ ; condition : voyelle nasale + consonne nasale). Vérification : n est devant t, donc implosif → la consonne nasale tombe, la voyelle garde sa nasalité et s'allonge ; œ se réduit à ǝ.
+
+Fais de même : pour chaque règle de la période, cite son changement et sa condition, vérifie la condition sur la forme ACTUELLE du mot, et n'applique la règle que si elle est remplie."""
+
+PROMPTS["react-rules-ex"] = {
+    "system": PROMPTS["react-rules"]["system"] + EXAMPLE_SANCTA,
+    "user": PROMPTS["react-rules"]["user"],
+}
+
+
 def build_messages(version: str, etymon: str, french: str, modern: str = "") -> list:
     """{modern} is only used by the prompt versions that contain it (v2)."""
     prompt = PROMPTS[version]
