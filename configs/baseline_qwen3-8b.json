@@ -1,6 +1,0 @@
-{
-  "name": "qwen3-8b",
-  "output": "baselines",
-  "provider": "kaggle",
-  "prompt": "v4"
-}
