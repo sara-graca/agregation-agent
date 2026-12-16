@@ -1,6 +1,6 @@
 # agent_stepwise — dev
 
-Model `qwen3:8b`, prompt `v4`, last run 2026-12-14T16:18:47+00:00.
+Model `qwen3:8b`, prompt `v4`, last run 2026-12-14T19:52:36+00:00.
 
 Change from `agent/agent_latin_rules`: same tools (latin_form and the rules), but the code drives the derivation: latin_form first, then century by century the model only says which rules of that century apply to the current form (agent_steps.py)
 
@@ -24,13 +24,13 @@ Errors (number of model steps with each tag): stress 27, diacritic 18, substitut
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 1/13 | 1/8 | – | ✗ | 1.00 | stress, substituted_chars, missing_chars |
-| bonitate > bonté | ✓ | 0/15 | 0/6 | – | ✗ | – | diacritic, substituted_chars, stress |
+| bonitate > bonté | ✓ | 0/15 | 0/6 | – | ✗ | – | diacritic, stress, substituted_chars |
 | pugnos > poinz | ✗ | 0/17 | 0/5 | – | ✗ | – | unrelated, substituted_chars, stress |
 | regem > rei | ✗ | 0/11 | 0/3 | – | ✗ | – | diacritic, stress, unrelated |
-| peccatos > pechiez | ✗ | 0/24 | 0/2 | – | ✗ | – | diacritic, substituted_chars, stress |
+| peccatos > pechiez | ✗ | 0/24 | 0/2 | – | ✗ | – | diacritic, stress, substituted_chars |
 | cinerem > cendre | ✗ | 0/10 | 0/5 | – | ✗ | – | unrelated, diacritic, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/8 | – | ✗ | – | missing_chars, stress, diacritic |
-| calidum > chaut | ✗ | 0/16 | 0/3 | – | ✗ | – | quantity, stress, substituted_chars |
+| calidum > chaut | ✗ | 0/16 | 0/3 | – | ✗ | – | stress, quantity, substituted_chars |
 
 ## cantare > chanter (2016_externe_phon_a)
 

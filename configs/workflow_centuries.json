@@ -1,5 +1,5 @@
 {
-  "name": "agent_stepwise",
+  "name": "workflow_centuries",
   "based_on": "agent/agent_latin_rules",
   "change": "same tools (latin_form and the rules), but the code drives the derivation: latin_form first, then century by century the model only says which rules of that century apply to the current form (agent_steps.py)",
   "output": "agent",
