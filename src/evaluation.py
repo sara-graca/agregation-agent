@@ -849,10 +849,10 @@ def run_number(path: Path) -> int:
 
 
 RUN_COLUMNS = [  # (title, key in the summary, shown as a fraction of the words)
-    ("Latin form correct", "latin_form_correct", True),
-    ("final form correct", "final_form_correct", True),
-    ("jury steps found", "exact_recall", False),
-    ("model steps right", "exact_precision", False),
+    ("Latin form", "latin_form_correct", True),
+    ("final form", "final_form_correct", True),
+    ("recall", "exact_recall", False),
+    ("precision", "exact_precision", False),
     ("order", "order", False),
     ("dates", "date_accuracy", False),
 ]
