@@ -142,6 +142,32 @@ PROMPTS["react-rules"] = {
     "user": PROMPTS["react-latin"]["user"],
 }
 
+# react-period: react-rules without search_rules and get_rule (never called in agent_latin_rules).
+# Reference for the next experiments; everything else is the same text.
+PROMPTS["react-period"] = {
+    "system": PROMPTS["react-rules"]["system"]
+    .replace("""- search_rules(query, date_from, date_to) : cherche des règles par mots-clés (termes français ou symboles de Bourciez, ex. « palatalisation », « diphtongaison »). Requêtes courtes.
+- get_rule(rule_id) : détail d'une règle (conditions, datation, exemple).
+""", "")
+    .replace("""3. Utilise search_rules si tu cherches un phénomène précis, et get_rule pour le détail d'une règle. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.
+4. Rends""", """3. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.
+4. Rends"""),
+    "user": PROMPTS["react-rules"]["user"],
+}
+
+# react-check: react-period + check_step (src/tools/check.py), which checks each step the model
+# writes (notation, what changed, agreement with the rule's change). Only the tool and one
+# sentence of the method are added.
+PROMPTS["react-check"] = {
+    "system": PROMPTS["react-period"]["system"]
+    .replace("""- submit_answer(...) : rend la réponse finale.""",
+             """- check_step(previous_form, new_form, rule_id) : vérifie une étape avant de la garder : notation (crochets, Bourciez, un seul accent tonique), ce qui a changé entre les deux formes, et si ce changement correspond à la règle. Ne vérifie pas les conditions de la règle.
+- submit_answer(...) : rend la réponse finale.""")
+    .replace("""si oui, c'est une étape : note la nouvelle forme et passe à la suite.""",
+             """si oui, c'est une étape : écris la nouvelle forme, vérifie-la avec check_step et corrige-la tant que check_step signale un problème, puis passe à la suite."""),
+    "user": PROMPTS["react-period"]["user"],
+}
+
 
 def build_messages(version: str, etymon: str, french: str, modern: str = "") -> list:
     """{modern} is only used by the prompt versions that contain it (v2)."""

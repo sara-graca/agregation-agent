@@ -28,6 +28,12 @@ Options a config can add (missing options are off):
                                           (run 2 reuses that config's run 2, and so on)
     "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
     "agent": true                         answer with the agent (agent.py) instead of one call
+    "agent": "century"                    century by century, with a check_step loop in each (agent_century.py)
+    "agent": "team"                       century by century, with a selector, a reviewer and a writer (agent_team.py)
+    "filter_rules": true                  (agent "team" only) hide the rules whose sounds are not in the word
+    "thinking": ["writer"]                (agent "team" only) the agents that think; the others don't
+    "force_conditions": true              (agent "team" only) the reviewer must check at least one condition
+    "plan_century": true                  (agent "team" only) the selector gives the century's whole list at once
     "agent": "stepwise"                   answer with the step-by-step agent (agent_steps.py):
                                           the code goes century by century through the rules
     "tools": ["latin_form"]               (agent only) the tools it gets; default all
@@ -140,11 +146,17 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                "input": {"etymon": e["etymon"], "french": e["text_form"], "modern": e.get("modern_form", "")}}
         for attempt in range(args.retries):
             try:
-                if config.get("agent") == "stepwise":
-                    from .agent_steps import solve as solve_steps  # loads pycollatinus: only when needed
+                if config.get("agent") in ("stepwise", "century", "team"):
+                    if config["agent"] == "team":  # loads pycollatinus: only when needed
+                        from .agent_team import solve as solve_steps
+                    elif config["agent"] == "century":
+                        from .agent_century import solve as solve_steps
+                    else:
+                        from .agent_steps import solve as solve_steps
                     res = solve_steps(messages, model, prov["base_url"], api_key, prov["stream"], extra,
                                       word=f"{e['etymon']} > {e['text_form']}",
-                                      turn_sleep=config.get("turn_sleep", sleep))
+                                      turn_sleep=config.get("turn_sleep", sleep),
+                                      **{k: config[k] for k in ("filter_rules", "thinking", "force_conditions", "plan_century") if k in config})
                     rec.update(res, error=None if res["prediction"] else "no answer")
                     if res["prediction"]:
                         break

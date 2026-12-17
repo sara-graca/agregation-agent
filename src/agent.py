@@ -26,6 +26,7 @@ Used by run.py when a config has "agent": true. Optional config keys:
                            For Groq's free plan (8K tokens/min, input + output), N ~ 5000.
 """
 
+import copy
 import json
 import operator
 import time
@@ -36,6 +37,7 @@ from langgraph.graph import END, START, StateGraph
 from .client import HTTPError, call
 from .schema import OUTPUT_SCHEMA
 from .tools.latin import latin_form
+from .tools.check import check_step
 from .tools.rules import get_rule, rules_in_period, search_rules
 
 
@@ -43,6 +45,16 @@ def _fn(name, description, properties, required):
     return {"type": "function", "function": {
         "name": name, "description": description,
         "parameters": {"type": "object", "properties": properties, "required": required}}}
+
+
+def _submit_properties() -> dict:
+    """OUTPUT_SCHEMA without the step number: the model writes the steps in order and
+    the code numbers them (_number_steps). Asking for it made every first answer fail."""
+    props = copy.deepcopy(OUTPUT_SCHEMA["properties"])
+    item = props["steps"]["items"]
+    item["properties"].pop("step")
+    item["required"] = [k for k in item["required"] if k != "step"]
+    return props
 
 
 TOOLS = [
@@ -54,8 +66,13 @@ TOOLS = [
         {"query": {"type": "string"}, "date_from": {"type": "integer"}, "date_to": {"type": "integer"}}, []),
     _fn("get_rule", "Full description of one rule (conditions, dates, rule it follows, example).",
         {"rule_id": {"type": "string"}}, ["rule_id"]),
+    _fn("check_step", "Check one step before keeping it: notation (brackets, Bourciez, one stressed vowel), what changed between the two forms, and whether that change matches the rule's 'change' field. It does not check the rule's conditions. Returns ok, problems, warnings and the diff.",
+        {"previous_form": {"type": "string", "description": "the whole form before the change, e.g. [kantáre]"},
+         "new_form": {"type": "string", "description": "the whole form after the change, e.g. [k̮antáre]"},
+         "rule_id": {"type": "string", "description": "the id of the rule applied (from rules_in_period)"}},
+        ["previous_form", "new_form"]),
     _fn("submit_answer", "Give the final answer. Call it once, when the derivation is complete.",
-        OUTPUT_SCHEMA["properties"], OUTPUT_SCHEMA["required"]),
+        _submit_properties(), OUTPUT_SCHEMA["required"]),
 ]
 
 FUNCTIONS = {
@@ -63,7 +80,17 @@ FUNCTIONS = {
     "rules_in_period": lambda a: rules_in_period(a["date_from"], a["date_to"]),
     "search_rules": lambda a: search_rules(a.get("query", ""), a.get("date_from"), a.get("date_to")),
     "get_rule": lambda a: get_rule(a["rule_id"]),
+    "check_step": lambda a: check_step(a["previous_form"], a["new_form"], a.get("rule_id", "")),
 }
+
+
+def _number_steps(ans: dict) -> dict:
+    """Sets each step's "step" to its position (1, 2, 3...), whatever the model wrote."""
+    if isinstance(ans.get("steps"), list):
+        for i, st in enumerate(ans["steps"]):
+            if isinstance(st, dict):
+                st["step"] = i + 1
+    return ans
 
 
 def _check_answer(ans: dict) -> str:
@@ -175,6 +202,7 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
             try:
                 args = json.loads(c["arguments"] or "{}")
                 if c["name"] == "submit_answer":
+                    args = _number_steps(args)
                     problem = _check_answer(args)
                     print(f"      submit_answer -> {problem or 'accepted'}", flush=True)
                     if not problem:

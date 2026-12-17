@@ -5,3 +5,6 @@ data/raw
 __pycache__/
 HANDOFF.md
 .env
+
+# LaTeX build output
+report/build/
