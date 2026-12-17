@@ -1,7 +1,8 @@
 """Run configs on a dataset split, then evaluate them; resumable.
 
-    python -m src.run configs/baseline_qwen.json --split dev
-    python -m src.run configs/01_ipa-conversion.json configs/03_modern-form.json --repeats 3
+    python -m src.run configs/qwen27b_baseline.json --split dev
+    python -m src.run configs/qwen27b_ipa-conversion.json configs/qwen27b_modern-form.json --repeats 3
+    python -m src.run configs/qwen8b_workflow-centuries.json --workers 3   # 3 words at once (Kaggle)
 
 --repeats N runs each config N times (the model gives a different answer each time).
 Runs already done are skipped, so --repeats 3 on a config run once adds 2 more runs.
@@ -24,7 +25,7 @@ or set it in the terminal: $env:GROQ_API_KEY = "...".
 Words already answered are skipped, so an interrupted run can simply be restarted.
 
 Options a config can add (missing options are off):
-    "reuse_responses": "baselines/qwen"   take the answers of that run (runs/baselines/qwen) instead of calling the API
+    "reuse_responses": "baselines/qwen27b"   take the answers of that run (runs/baselines/qwen27b) instead of calling the API
                                           (run 2 reuses that config's run 2, and so on)
     "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
     "agent": true                         answer with the agent (agent.py) instead of one call
@@ -40,6 +41,7 @@ Options a config can add (missing options are off):
 """
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import os
 import sys
@@ -138,9 +140,8 @@ def run_once(config: dict, split: str, run: int, args) -> None:
     if entries:
         print(f"{label}: {len(todo)} to do, {len(entries) - len(todo)} already done")
 
-    for n, e in enumerate(todo):
-        if n:
-            time.sleep(sleep)
+    def answer_word(e) -> dict:
+        """One word: the model call(s), with retries. Returns the record to save."""
         messages = build_messages(prompt, e["etymon"], e["text_form"], e.get("modern_form", ""))
         rec = {"id": e["id"], "model": model,
                "input": {"etymon": e["etymon"], "french": e["text_form"], "modern": e.get("modern_form", "")}}
@@ -186,12 +187,31 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                 if attempt + 1 < args.retries:
                     time.sleep(sleep * 2 ** (attempt + 1))
         rec["timestamp"] = datetime.now(timezone.utc).isoformat()
-        responses[e["id"]] = rec
+        return rec
+
+    def save(rec, done) -> None:
+        responses[rec["id"]] = rec
         with responses_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-        print(f"[{n + 1}/{len(todo)}] {e['id']}: {'ok' if rec['prediction'] else 'ERROR'}")
-        if n + 1 == len(todo):
-            time.sleep(sleep)  # leave the quota time to refill before the next run
+        print(f"[{done}/{len(todo)}] {rec['id']}: {'ok' if rec['prediction'] else 'ERROR'}", flush=True)
+
+    if args.workers <= 1:
+        for n, e in enumerate(todo):
+            if n:
+                time.sleep(sleep)
+            save(answer_word(e), n + 1)
+            if n + 1 == len(todo):
+                time.sleep(sleep)  # leave the quota time to refill before the next run
+    elif todo:
+        # several words at once (only useful on your own server, e.g. Ollama on Kaggle with
+        # OLLAMA_NUM_PARALLEL set): each word is still answered independently, as before
+        if sleep:
+            print(f"  note: --workers {args.workers} ignores the {sleep} s pause between words; "
+                  "a rate-limited API (Groq) may refuse the extra requests")
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            futures = [pool.submit(answer_word, e) for e in todo]
+            for done, fut in enumerate(as_completed(futures), 1):
+                save(fut.result(), done)  # one thread writes: no two lines mixed up in the file
 
     pred_path = out_dir / f"{split}_predictions{suffix(run)}.json"
     preds = export_predictions(responses, pred_path, config.get("convert_ipa", False))
@@ -209,11 +229,13 @@ def run_once(config: dict, split: str, run: int, args) -> None:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("configs", nargs="+", help="one or more config files, e.g. configs/baseline_qwen.json")
+    ap.add_argument("configs", nargs="+", help="one or more config files, e.g. configs/qwen27b_baseline.json")
     ap.add_argument("--split", default="dev")
     ap.add_argument("--repeats", type=int, default=1, help="number of runs of each config (default 1)")
     ap.add_argument("--retries", type=int, default=3)
     ap.add_argument("--retry-errors", action="store_true", help="redo words logged with an error")
+    ap.add_argument("--workers", type=int, default=1,
+                    help="words answered at the same time (default 1); for your own server, e.g. Kaggle")
     args = ap.parse_args()
 
     for path in args.configs:
