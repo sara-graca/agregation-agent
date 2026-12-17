@@ -219,3 +219,22 @@ def build_messages(version: str, etymon: str, french: str, modern: str = "") -> 
         {"role": "system", "content": prompt["system"]},
         {"role": "user", "content": prompt["user"].format(etymon=etymon, french=french, modern=modern)},
     ]
+# react-period-write: react-period-ex + write_form (the forms are written by a separate model
+# call). Steps that no rule describes are skipped, so they are removed from the example.
+PROMPTS["react-period-write"] = {
+    "system": (PROMPTS["react-period-ex"]["system"]
+        .replace("- submit_answer(...)",
+                 "- write_form(current_form, rule_id) : écrit la forme entière du mot après l'application "
+                 "de la règle à la forme actuelle ; renvoie la nouvelle forme.\n- submit_answer(...)")
+        .replace("si oui, c'est une étape : note la nouvelle forme et passe à la suite.",
+                 "si oui, c'est une étape : appelle write_form avec la forme ACTUELLE et l'id de la règle ; "
+                 "la forme renvoyée devient la forme actuelle. N'écris une étape que si une règle de la base "
+                 "la décrit.")
+        .replace("- IIIe s. : [sáṅχta]. k se spirantise devant t. Aucune règle de la base ne décrit ce changement : "
+                 "une étape peut exister sans règle.\n", "")
+        .replace("- IIIe s. : [sáṅyt'a]. t, consonne d'avant, attire χ jusqu'à yod ; au contact du yod, "
+                 "t se palatalise légèrement.\n", "")
+        .replace("- XIIIe s. : [sẹnte̥]. Monophtongaison par perte de l'élément plus fermé (suite de ai_e).\n", "")
+        .replace("- XIIIe s. : [sęnte̥]. Ouverture (en langue populaire ; au XVIe s. en langue savante).\n", "")),
+    "user": PROMPTS["react-period-ex"]["user"],
+}
