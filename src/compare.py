@@ -4,6 +4,8 @@
     python -m src.compare --split test
 
 Prints the table and writes it to runs/comparison_<split>.md, ready for the report.
+Rows are grouped by model (the start of the name: qwen27b, qwen8b, gpt5...),
+baseline first, then the other runs of that model.
 """
 
 import argparse
@@ -17,14 +19,21 @@ def main():
     ap.add_argument("--split", default="dev")
     args = ap.parse_args()
 
+    rows = []
+    for rank, group in enumerate(OUTPUTS):  # baselines, simple_model, agent
+        for folder in (RUNS / group).glob("*/"):
+            runs = load_runs(folder, args.split)
+            if not runs:
+                continue
+            name = folder.name
+            model = name.split("_")[0]          # qwen27b_ipa-conversion -> qwen27b
+            label = f"{name} (baseline)" if group == "baselines" else name
+            cells = [mean_and_range(runs, k, f) for _, k, f in RUN_COLUMNS]
+            rows.append(((model, rank, name), f"| {label} | {len(runs)} | " + " | ".join(cells) + " |"))
+
     lines = ["| config | runs | " + " | ".join(c[0] for c in RUN_COLUMNS) + " |",
              "|---" * (len(RUN_COLUMNS) + 2) + "|"]
-    for group in OUTPUTS:
-        for folder in sorted((RUNS / group).glob("*/")):
-            runs = load_runs(folder, args.split)
-            if runs:
-                lines.append(f"| {group}/{folder.name} | {len(runs)} | "
-                             + " | ".join(mean_and_range(runs, k, f) for _, k, f in RUN_COLUMNS) + " |")
+    lines += [row for _, row in sorted(rows)]
     table = "\n".join(lines) + "\n"
     print(table)
     path = RUNS / f"comparison_{args.split}.md"
