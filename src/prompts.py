@@ -199,6 +199,13 @@ Forme latine : [sáṅkta] (accent sur le a ; ṅ vélaire devant k).
 
 Fais de même : pour chaque règle de la période, cite son changement et sa condition, vérifie la condition sur la forme ACTUELLE du mot, et n'applique la règle que si elle est remplie."""
 
+# react-period-ex: react-period (latin_form + rules_in_period only) + the same worked example.
+PROMPTS["react-period-ex"] = {
+    "system": PROMPTS["react-period"]["system"] + EXAMPLE_SANCTA,
+    "user": PROMPTS["react-period"]["user"],
+}
+
+
 PROMPTS["react-rules-ex"] = {
     "system": PROMPTS["react-rules"]["system"] + EXAMPLE_SANCTA,
     "user": PROMPTS["react-rules"]["user"],
