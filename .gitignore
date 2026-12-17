@@ -8,3 +8,7 @@ HANDOFF.md
 
 # LaTeX build output
 report/build/
+
+# kept local only
+report/
+.vscode/

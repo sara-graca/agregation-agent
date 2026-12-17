@@ -38,7 +38,7 @@ from .client import HTTPError, call
 from .schema import OUTPUT_SCHEMA
 from .tools.latin import latin_form
 from .tools.check import check_step
-from .tools.rules import get_rule, rules_in_period, search_rules
+from .tools.rules import BY_ID, get_rule, rules_in_period, search_rules
 
 
 def _fn(name, description, properties, required):
@@ -71,6 +71,10 @@ TOOLS = [
          "new_form": {"type": "string", "description": "the whole form after the change, e.g. [k̮antáre]"},
          "rule_id": {"type": "string", "description": "the id of the rule applied (from rules_in_period)"}},
         ["previous_form", "new_form"]),
+    _fn("write_form", "Writes the whole form of the word after applying one rule (its 'change' field) to the current form. Returns the new form.",
+        {"current_form": {"type": "string", "description": "the whole current form, e.g. [kantā́rĕ]"},
+         "rule_id": {"type": "string", "description": "the id of the rule to apply (from rules_in_period)"}},
+        ["current_form", "rule_id"]),
     _fn("submit_answer", "Give the final answer. Call it once, when the derivation is complete.",
         _submit_properties(), OUTPUT_SCHEMA["required"]),
 ]
@@ -81,7 +85,36 @@ FUNCTIONS = {
     "search_rules": lambda a: search_rules(a.get("query", ""), a.get("date_from"), a.get("date_to")),
     "get_rule": lambda a: get_rule(a["rule_id"]),
     "check_step": lambda a: check_step(a["previous_form"], a["new_form"], a.get("rule_id", "")),
+    "write_form": None,  # needs the model: built in build_graph (_writer)
 }
+
+WRITER_SYSTEM = ("Tu es un spécialiste de phonétique historique du français, préparant l'agrégation. "
+                 "Tu utilises exclusivement l'alphabet phonétique de Bourciez (jamais l'API).")
+NEW_FORM_SCHEMA = {"type": "object", "properties": {"new_form": {"type": "string"}},
+                   "required": ["new_form"], "additionalProperties": False}
+
+
+def _writer(ask):
+    """write_form(current_form, rule_id): two calls to the model, without thinking.
+    1. write: free text (the model explains, then writes the form; tested: right every time,
+       while asking for the form alone was wrong ~60% of the time);
+    2. extract: copy the final form out of that text (schema with new_form only).
+    The rule is given by its 'change' field only (no conditions, no date)."""
+    def write_form(a):
+        rule = BY_ID.get(a["rule_id"])
+        if rule is None:
+            return {"error": f"unknown rule id '{a['rule_id']}' (use the ids given by rules_in_period)"}
+        text = ask([{"role": "system", "content": WRITER_SYSTEM},
+                    {"role": "user", "content": f"Écris la forme entière du mot {a['current_form']} après "
+                                                f"l'application de ce changement, en Bourciez : {rule['change']}"}], None)
+        ext = ask([{"role": "system", "content": WRITER_SYSTEM},
+                   {"role": "user", "content": f"Voici une réponse sur un changement phonétique :\n\n{text}\n\n"
+                                               "Recopie exactement la forme finale complète du mot, entre crochets, "
+                                               "sans rien modifier."}], NEW_FORM_SCHEMA)
+        form = json.loads(ext)["new_form"].strip()
+        return {"new_form": form, "_writer_text": text}
+    return write_form
+
 
 
 def _number_steps(ans: dict) -> dict:
@@ -162,6 +195,17 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
                 max_turns: int = 15, turn_sleep: float = 0, max_input_tokens: int = None,
                 call_retries: int = 5, tool_names: list = None):
     tools, functions = select_tools(tool_names)
+    if "write_form" in functions:
+        def ask_writer(msgs, schema):
+            params = dict(extra or {})
+            params["reasoning_effort"] = "none"   # the writer does not think
+            print("        write_form: waiting...", end="", flush=True)
+            r = _call_with_retry(call_retries, max(turn_sleep, 30), model=model, base_url=base_url,
+                                 messages=msgs, schema=schema, api_key=api_key, stream=stream,
+                                 extra=params, timeout=120)
+            print(" done", flush=True)
+            return r["content"] or ""
+        functions["write_form"] = _writer(ask_writer)
 
     def model_node(state: State) -> dict:
         turn = state["turns"] + 1
@@ -216,6 +260,8 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
             except Exception as ex:  # bad JSON arguments, tool crash: tell the model
                 out = {"error": f"{type(ex).__name__}: {ex}"}
             results.append({"id": c["id"], "output": out})
+            if isinstance(out, dict) and "_writer_text" in out:
+                out = {k: v for k, v in out.items() if k != "_writer_text"}
             size = len(out) if isinstance(out, list) else ("error" if "error" in out else "ok")
             print(f"      {c['name']}({c['arguments'][:100]}) -> {size}", flush=True)
             tool_messages.append({"role": "tool", "tool_call_id": c["id"],
