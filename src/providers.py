@@ -44,4 +44,14 @@ PROVIDERS = {
         "sleep": 0,       # our own server: no rate limit
         "extra": {},
     },
+    "none": {  # no model at all (the rule engine): nothing to call, no key
+        "name": "rules",
+        "api_key_env": "NO_API_KEY",
+        "api_key_optional": True,
+        "base_url": "",
+        "model": "none (rules.csv)",
+        "stream": False,
+        "sleep": 0,
+        "extra": {},
+    },
 }

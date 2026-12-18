@@ -35,6 +35,8 @@ Options a config can add (missing options are off):
     "thinking": ["writer"]                (agent "team" only) the agents that think; the others don't
     "force_conditions": true              (agent "team" only) the reviewer must check at least one condition
     "plan_century": true                  (agent "team" only) the selector gives the century's whole list at once
+    "agent": "rules"                      no model: the rules of rules.csv applied by code (rule_engine.py);
+                                          use it with "provider": "none"
     "agent": "stepwise"                   answer with the step-by-step agent (agent_steps.py):
                                           the code goes century by century through the rules
     "tools": ["latin_form"]               (agent only) the tools it gets; default all
@@ -147,8 +149,10 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                "input": {"etymon": e["etymon"], "french": e["text_form"], "modern": e.get("modern_form", "")}}
         for attempt in range(args.retries):
             try:
-                if config.get("agent") in ("stepwise", "century", "team"):
-                    if config["agent"] == "team":  # loads pycollatinus: only when needed
+                if config.get("agent") in ("stepwise", "century", "team", "rules"):
+                    if config["agent"] == "rules":  # no model: the rules of rules.csv as code
+                        from .rule_engine import solve as solve_steps
+                    elif config["agent"] == "team":  # loads pycollatinus: only when needed
                         from .agent_team import solve as solve_steps
                     elif config["agent"] == "century":
                         from .agent_century import solve as solve_steps
