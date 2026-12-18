@@ -10,6 +10,7 @@ Tools (the same functions the agents call, in src/tools/):
     search_rules     sound changes found by keywords
     get_rule         one sound change in full
     check_step       checks one step of a derivation (notation, what changed, the rule)
+    derive_with_rules  the whole derivation by the rule engine (no model)
 
 Check it with the MCP Inspector:  npx @modelcontextprotocol/inspector python -m src.mcp_server
 """
@@ -75,6 +76,15 @@ def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
     that change matches the rule. It does not check the rule's conditions."""
     from .tools.check import check_step as tool
     return tool(previous_form, new_form, rule_id)
+
+
+@server.tool()
+def derive_with_rules(word: str) -> dict:
+    """The whole derivation of a Latin word (e.g. 'cantare') to modern French by the rule engine:
+    the sound changes of the rule table applied in chronological order, without any language model.
+    Returns the Latin form, every step (date, form, rule) and the final form."""
+    from .rule_engine import derive
+    return derive(word)
 
 
 if __name__ == "__main__":
