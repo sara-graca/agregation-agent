@@ -1,6 +1,6 @@
 # qwen14b_agent-latin-rules — dev
 
-Model `qwen3:14b`, prompt `react-rules`, last run 2026-12-17T20:12:00+00:00.
+Model `qwen3:14b`, prompt `react-rules`, last run 2026-12-18T13:08:33+00:00.
 
 Change from `agent/qwen8b_agent-latin-rules`: same agent, bigger model: qwen3:14b instead of qwen3:8b
 
@@ -24,13 +24,13 @@ Errors (number of model steps with each tag): missing_chars 15, stress 14, diacr
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 3/13 | 3/5 | 1.00 | ✗ | 0.67 | substituted_chars, wrong_date, stress |
-| bonitate > bonté | ✓ | 1/15 | 1/4 | – | ✓ | 0.00 | diacritic, stress, missing_chars |
-| pugnos > poinz | ✓ | 0/17 | 0/2 | – | ✗ | – | diacritic, missing_chars, stress |
-| regem > rei | ✓ | 0/11 | 0/4 | – | ✗ | – | missing_chars, substituted_chars, stress |
-| peccatos > pechiez | ✓ | 0/24 | 0/3 | – | ✗ | – | unrelated, diacritic, missing_chars |
-| cinerem > cendre | ✗ | 1/10 | 1/4 | – | ✓ | 0.00 | diacritic, missing_chars, substituted_chars |
-| meliorem > meillor | ✗ | 0/12 | 0/3 | – | ✗ | – | diacritic, missing_chars, stress |
-| calidum > chaut | ✗ | 0/16 | 0/5 | – | ✗ | – | missing_chars, stress, quantity |
+| bonitate > bonté | ✓ | 1/15 | 1/4 | – | ✓ | 0.00 | stress, diacritic, missing_chars |
+| pugnos > poinz | ✓ | 0/17 | 0/2 | – | ✗ | – | missing_chars, diacritic, stress |
+| regem > rei | ✓ | 0/11 | 0/4 | – | ✗ | – | substituted_chars, missing_chars, stress |
+| peccatos > pechiez | ✓ | 0/24 | 0/3 | – | ✗ | – | unrelated, stress, missing_chars |
+| cinerem > cendre | ✗ | 1/10 | 1/4 | – | ✓ | 0.00 | substituted_chars, missing_chars, diacritic |
+| meliorem > meillor | ✗ | 0/12 | 0/3 | – | ✗ | – | stress, missing_chars, diacritic |
+| calidum > chaut | ✗ | 0/16 | 0/5 | – | ✗ | – | stress, missing_chars, quantity |
 
 ## cantare > chanter (2016_externe_phon_a)
 
