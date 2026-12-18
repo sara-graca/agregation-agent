@@ -238,3 +238,32 @@ PROMPTS["react-period-write"] = {
         .replace("- XIIIe s. : [sęnte̥]. Ouverture (en langue populaire ; au XVIe s. en langue savante).\n", "")),
     "user": PROMPTS["react-period-ex"]["user"],
 }
+
+# react-period-table: react-period-write, but the code keeps the derivation (step table):
+# start fixes the Latin form, each write_form saves a step, finish builds the answer.
+PROMPTS["react-period-table"] = {
+    "system": (PROMPTS["react-period-write"]["system"]
+        .replace("- write_form(current_form, rule_id) : écrit la forme entière du mot après l'application "
+                 "de la règle à la forme actuelle ; renvoie la nouvelle forme.\n- submit_answer(...) : rend la "
+                 "réponse finale. Appelle-le une seule fois, quand la dérivation est complète.",
+                 "- start(latin_form, accent_justification) : fixe la forme latine choisie et justifie l'accent. "
+                 "Elle devient la forme actuelle.\n"
+                 "- write_form(rule_id, explanation) : applique la règle à la forme actuelle, enregistre l'étape "
+                 "(datée par la règle) et renvoie la nouvelle forme actuelle.\n"
+                 "- finish() : termine ; la réponse est construite à partir des étapes enregistrées. "
+                 "Appelle-le une seule fois, quand la dérivation est complète.")
+        .replace("1. Commence par latin_form et fixe la forme latine.",
+                 "1. Commence par latin_form, puis fixe la forme latine avec start.")
+        .replace("appelle write_form avec la forme ACTUELLE et l'id de la règle ; la forme renvoyée devient "
+                 "la forme actuelle.",
+                 "appelle write_form avec l'id de la règle et une phrase qui explique pourquoi elle s'applique ; "
+                 "la forme renvoyée devient la forme actuelle.")
+        .replace("4. Rends la réponse avec submit_answer.", "4. Termine avec finish.")),
+    "user": """Retrace l'évolution phonétique du latin au français moderne : {etymon} > {french}.
+
+« {french} » est la forme du mot telle qu'elle apparaît dans un texte d'ancien français : si le mot a changé depuis, ce n'est qu'une étape. Poursuis l'évolution jusqu'à la prononciation du mot en français contemporain.
+
+1. Transcris l'étymon latin en alphabet de Bourciez, entre crochets, avec l'accent tonique (latin_form), et fixe-le avec start en justifiant la place de l'accent.
+2. Parcours les règles dans l'ordre chronologique ; pour chaque règle qui s'applique, appelle write_form.
+3. Quand le mot a atteint sa prononciation en français contemporain, termine avec finish.""",
+}

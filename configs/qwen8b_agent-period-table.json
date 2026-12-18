@@ -1,0 +1,13 @@
+{
+  "name": "qwen8b_agent-period-table",
+  "based_on": "agent/qwen8b_agent-period-write",
+  "change": "step table kept by the code: start(latin_form, accent_justification) fixes the Latin form, write_form(rule_id, explanation) writes and saves each step (dated by its rule), finish() builds the answer from the saved steps; the model never copies forms (prompt react-period-table)",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "react-period-table",
+  "agent": true,
+  "tools": ["latin_form", "rules_in_period"],
+  "step_table": true,
+  "max_turns": 15,
+  "convert_ipa": true
+}

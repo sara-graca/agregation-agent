@@ -37,6 +37,10 @@ def _by_date(r):
     return (start is None, start or 0)
 
 
+# TODO (to deal with): search_rules should NOT be used in new runs. The model almost never called it
+# (agent-latin-rules), so the period runs use only rules_in_period. Kept only because older configs
+# still use it (qwen8b/qwen14b_agent-latin-rules, gpt5_agent-rules, qwen8b_agent-latin-rules-ex).
+# Decide: archive those configs and delete it, or keep it.
 def search_rules(query: str = "", date_from: int = None, date_to: int = None, limit: int = 15) -> list:
     """Rules containing at least one word of `query` (case-insensitive) in their id, name,
     change or conditions, best first (most query words found), and whose dates overlap
@@ -65,6 +69,10 @@ def rules_in_period(date_from: int, date_to: int) -> list:
     return [{k: r[k] for k in keys if r[k]} for r in found]
 
 
+# TODO (to deal with): get_rule should NOT be used in new runs. The model almost never called it
+# (agent-latin-rules), so the period runs use only rules_in_period. Kept only because older configs
+# still use it (qwen8b/qwen14b_agent-latin-rules, gpt5_agent-rules, qwen8b_agent-latin-rules-ex).
+# Decide: archive those configs and delete it, or keep it.
 def get_rule(rule_id: str, show_dev_examples: bool = False) -> dict:
     """Full rule (conditions, dates, rule it comes after, example)."""
     r = BY_ID.get(rule_id)
