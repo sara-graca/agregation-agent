@@ -238,3 +238,15 @@ PROMPTS["react-period-write"] = {
         .replace("- XIIIe s. : [sęnte̥]. Ouverture (en langue populaire ; au XVIe s. en langue savante).\n", "")),
     "user": PROMPTS["react-period-ex"]["user"],
 }
+
+
+# react-rules-check: react-rules + check_step (the same two changes as react-check made to react-period)
+PROMPTS["react-rules-check"] = {
+    "system": PROMPTS["react-rules"]["system"]
+    .replace("""- submit_answer(...) : rend la réponse finale.""",
+             """- check_step(previous_form, new_form, rule_id) : vérifie une étape avant de la garder : notation (crochets, Bourciez, un seul accent tonique), ce qui a changé entre les deux formes, et si ce changement correspond à la règle. Ne vérifie pas les conditions de la règle.
+- submit_answer(...) : rend la réponse finale.""")
+    .replace("""si oui, c'est une étape : note la nouvelle forme et passe à la suite.""",
+             """si oui, c'est une étape : écris la nouvelle forme, vérifie-la avec check_step et corrige-la tant que check_step signale un problème, puis passe à la suite."""),
+    "user": PROMPTS["react-rules"]["user"],
+}
