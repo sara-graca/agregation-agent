@@ -1,7 +1,7 @@
 """Run configs on a dataset split, then evaluate them; resumable.
 
     python -m src.run configs/qwen27b_baseline.json --split dev
-    python -m src.run configs/qwen27b_ipa-conversion.json configs/qwen27b_modern-form.json --repeats 3
+    python -m src.run configs/qwen27b_ipa-conversion.json configs/qwen8b_ipa-conversion.json --repeats 3
     python -m src.run configs/qwen8b_workflow-centuries.json --workers 3   # 3 words at once (Kaggle)
 
 --repeats N runs each config N times (the model gives a different answer each time).
@@ -29,12 +29,6 @@ Options a config can add (missing options are off):
                                           (run 2 reuses that config's run 2, and so on)
     "convert_ipa": true                   convert IPA symbols in the answers to Bourciez (convert.py)
     "agent": true                         answer with the agent (agent.py) instead of one call
-    "agent": "century"                    century by century, with a check_step loop in each (agent_century.py)
-    "agent": "team"                       century by century, with a selector, a reviewer and a writer (agent_team.py)
-    "filter_rules": true                  (agent "team" only) hide the rules whose sounds are not in the word
-    "thinking": ["writer"]                (agent "team" only) the agents that think; the others don't
-    "force_conditions": true              (agent "team" only) the reviewer must check at least one condition
-    "plan_century": true                  (agent "team" only) the selector gives the century's whole list at once
     "agent": "rules"                      no model: the rules of rules.csv applied by code (rule_engine.py);
                                           use it with "provider": "none"
     "agent": "stepwise"                   answer with the step-by-step agent (agent_steps.py):
@@ -149,19 +143,14 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                "input": {"etymon": e["etymon"], "french": e["text_form"], "modern": e.get("modern_form", "")}}
         for attempt in range(args.retries):
             try:
-                if config.get("agent") in ("stepwise", "century", "team", "rules"):
+                if config.get("agent") in ("stepwise", "rules"):
                     if config["agent"] == "rules":  # no model: the rules of rules.csv as code
                         from .rule_engine import solve as solve_steps
-                    elif config["agent"] == "team":  # loads pycollatinus: only when needed
-                        from .agent_team import solve as solve_steps
-                    elif config["agent"] == "century":
-                        from .agent_century import solve as solve_steps
-                    else:
+                    else:  # loads pycollatinus: only when needed
                         from .agent_steps import solve as solve_steps
                     res = solve_steps(messages, model, prov["base_url"], api_key, prov["stream"], extra,
                                       word=f"{e['etymon']} > {e['text_form']}",
-                                      turn_sleep=config.get("turn_sleep", sleep),
-                                      **{k: config[k] for k in ("filter_rules", "thinking", "force_conditions", "plan_century") if k in config})
+                                      turn_sleep=config.get("turn_sleep", sleep))
                     rec.update(res, error=None if res["prediction"] else "no answer")
                     if res["prediction"]:
                         break

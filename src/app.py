@@ -145,7 +145,7 @@ def prediction_html(pred: dict) -> str:
 
 def trace_html(rec: dict) -> str:
     """Every model call of one word. Works for the ReAct agent (turn / tool_calls / results)
-    and for the century, team and stepwise versions (node / input / check)."""
+    and for the stepwise version (node / input / check)."""
     usage = rec.get("usage") or {}
     head = [f"<b>{esc(rec['input']['etymon'])} &gt; {esc(rec['input']['french'])}</b>",
             f"model {esc(str(rec.get('model', '')))}",
@@ -257,19 +257,13 @@ def solve_word(config: dict, etymon: str, french: str) -> dict:
     messages = build_messages(config.get("prompt", "v1"), etymon, french, "")
     rec = {"id": "", "model": model, "input": {"etymon": etymon, "french": french}}
     kind = config.get("agent")
-    if kind in ("stepwise", "century", "team", "rules"):
+    if kind in ("stepwise", "rules"):
         if kind == "rules":
             from .rule_engine import solve
-        elif kind == "team":
-            from .agent_team import solve
-        elif kind == "century":
-            from .agent_century import solve
         else:
             from .agent_steps import solve
         rec.update(solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
-                         word=f"{etymon} > {french}", turn_sleep=config.get("turn_sleep", sleep),
-                         **{k: config[k] for k in ("filter_rules", "thinking", "force_conditions", "plan_century")
-                            if k in config}))
+                         word=f"{etymon} > {french}", turn_sleep=config.get("turn_sleep", sleep)))
     elif kind:
         from .agent import solve
         rec.update(solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
