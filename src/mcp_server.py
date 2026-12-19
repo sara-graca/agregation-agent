@@ -7,8 +7,6 @@ Cursor, an agent framework...).
 Tools (the same functions the agents call, in src/tools/):
     latin_form       analyses a Latin word: lemma, morphology, quantities, stress
     rules_in_period  the sound changes dated in a period
-    search_rules     sound changes found by keywords
-    get_rule         one sound change in full
     check_step       checks one step of a derivation (notation, what changed, the rule)
     derive_with_rules  the whole derivation by the rule engine (no model)
 
@@ -52,21 +50,6 @@ def rules_in_period(date_from: int, date_to: int) -> list:
     dates. Years, negative before Christ: e.g. 400 to 499 for the 5th century."""
     from .tools.rules import rules_in_period as tool
     return tool(date_from, date_to)
-
-
-@server.tool()
-def search_rules(query: str = "", date_from: int = None, date_to: int = None) -> list:
-    """Search the sound-change rules by keywords, in French or Bourciez symbols
-    (e.g. 'palatalisation', 'diphtongaison', 'ẹ'), optionally within a period. Best matches first."""
-    from .tools.rules import search_rules as tool
-    return tool(query, date_from, date_to)
-
-
-@server.tool()
-def get_rule(rule_id: str) -> dict:
-    """One sound-change rule in full: change, conditions, dates, the rule it follows, example."""
-    from .tools.rules import get_rule as tool
-    return tool(rule_id)
 
 
 @server.tool()

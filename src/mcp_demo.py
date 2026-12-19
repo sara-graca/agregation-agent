@@ -23,7 +23,7 @@ async def main():
             tools = (await session.list_tools()).tools
             print("Tools:", ", ".join(t.name for t in tools), "\n")
             for name, args in [("latin_form", {"word": "cantare"}),
-                               ("search_rules", {"query": "palatalisation", "date_from": 100, "date_to": 499}),
+                               ("rules_in_period", {"date_from": 400, "date_to": 499}),
                                ("check_step", {"previous_form": "[kantáre]", "new_form": "[k̮antáre]",
                                                "rule_id": "palat_ka"})]:
                 print(f"{name}({json.dumps(args, ensure_ascii=False)})")

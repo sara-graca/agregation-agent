@@ -1,5 +1,5 @@
-"""ReAct agent built with LangGraph: the model calls tools (latin_form, rules_in_period,
-search_rules, get_rule) until it calls submit_answer, whose arguments follow OUTPUT_SCHEMA.
+"""ReAct agent built with LangGraph: the model calls tools (latin_form, rules_in_period...)
+until it calls submit_answer, whose arguments follow OUTPUT_SCHEMA.
 
 The graph (print it with `python -m src.agent`):
 
@@ -21,9 +21,6 @@ Used by run.py when a config has "agent": true. Optional config keys:
                            default: all of them. Lets each tool's effect be measured.
     "max_turns": 15        model calls allowed for one word
     "turn_sleep": <s>      pause between two model calls (default: the provider's "sleep")
-    "max_input_tokens": N  when the next request would be bigger (estimate), the model is told
-                           to submit now and only submit_answer is offered (default: no limit).
-                           For Groq's free plan (8K tokens/min, input + output), N ~ 5000.
 """
 
 import copy
@@ -38,7 +35,7 @@ from .client import HTTPError, call
 from .schema import OUTPUT_SCHEMA
 from .tools.latin import latin_form
 from .tools.check import check_step
-from .tools.rules import BY_ID, _year, get_rule, rules_in_period, search_rules
+from .tools.rules import BY_ID, rules_in_period
 
 
 def _fn(name, description, properties, required):
@@ -62,11 +59,6 @@ TOOLS = [
         {"word": {"type": "string", "description": "the Latin etymon, e.g. cantare"}}, ["word"]),
     _fn("rules_in_period", "Every sound-change rule whose dates overlap the period (with its conditions), plus undated rules. Dates are years (negative = BC). Use it to go through the derivation period by period, e.g. century by century.",
         {"date_from": {"type": "integer"}, "date_to": {"type": "integer"}}, ["date_from", "date_to"]),
-    # TODO: search_rules and get_rule should not be used in new runs (see the note in tools/rules.py).
-    _fn("search_rules", "Search the sound-change rules by keywords (French terms or Bourciez symbols, e.g. 'palatalisation' or 'diphtongaison'). A rule is found if it contains at least one word of query; best matches first. Short queries work best. Dates are years (negative = BC).",
-        {"query": {"type": "string"}, "date_from": {"type": "integer"}, "date_to": {"type": "integer"}}, []),
-    _fn("get_rule", "Full description of one rule (conditions, dates, rule it follows, example).",
-        {"rule_id": {"type": "string"}}, ["rule_id"]),
     _fn("check_step", "Check one step before keeping it: notation (brackets, Bourciez, one stressed vowel), what changed between the two forms, and whether that change matches the rule's 'change' field. It does not check the rule's conditions. Returns ok, problems, warnings and the diff.",
         {"previous_form": {"type": "string", "description": "the whole form before the change, e.g. [kantáre]"},
          "new_form": {"type": "string", "description": "the whole form after the change, e.g. [k̮antáre]"},
@@ -80,25 +72,9 @@ TOOLS = [
         _submit_properties(), OUTPUT_SCHEMA["required"]),
 ]
 
-# step-table version ("step_table": true): the code keeps the derivation (start, then one step
-# per write_form) and builds the answer at finish; the model never copies forms.
-TABLE_TOOLS = [
-    _fn("start", "Fix the Latin form chosen (among latin_form's analyses) and justify the stress. Call it once, before write_form.",
-        {"latin_form": {"type": "string", "description": "the Latin form chosen, e.g. [kantā́rĕ]"},
-         "accent_justification": {"type": "string"}}, ["latin_form", "accent_justification"]),
-    _fn("write_form", "Apply one rule to the current form: writes the new form, saves it as the next step (dated by the rule) and returns it.",
-        {"rule_id": {"type": "string", "description": "the id of the rule to apply (from rules_in_period)"},
-         "explanation": {"type": "string", "description": "why the rule applies here, in one sentence"}},
-        ["rule_id", "explanation"]),
-    _fn("finish", "End the derivation: the answer is built from the saved steps. Call it once, when the derivation is complete.",
-        {}, []),
-]
-
 FUNCTIONS = {
     "latin_form": lambda a: latin_form(a["word"]),
     "rules_in_period": lambda a: rules_in_period(a["date_from"], a["date_to"]),
-    "search_rules": lambda a: search_rules(a.get("query", ""), a.get("date_from"), a.get("date_to")),
-    "get_rule": lambda a: get_rule(a["rule_id"]),
     "check_step": lambda a: check_step(a["previous_form"], a["new_form"], a.get("rule_id", "")),
     "write_form": None,  # needs the model: built in build_graph (_writer)
 }
@@ -119,44 +95,6 @@ def _write(ask, current_form, change):
                                            "Recopie exactement la forme finale complète du mot, entre crochets, "
                                            "sans rien modifier."}], NEW_FORM_SCHEMA)
     return json.loads(ext)["new_form"].strip(), text
-
-
-def _table_tools(ask):
-    """start / write_form(rule_id, explanation) / finish sharing one memory (one word).
-    Returns (functions, memory); memory["answer"] is set by finish."""
-    mem = {"latin_form": None, "accent_justification": None, "steps": [], "answer": None}
-
-    def current():
-        return mem["steps"][-1]["form"] if mem["steps"] else mem["latin_form"]
-
-    def start(a):
-        mem["latin_form"] = a["latin_form"].strip()
-        mem["accent_justification"] = a["accent_justification"]
-        return {"forme_actuelle": current()}
-
-    def write_form(a):
-        if mem["latin_form"] is None:
-            return {"error": "call start first (Latin form and accent justification)"}
-        rule = BY_ID.get(a["rule_id"])
-        if rule is None:
-            return {"error": f"unknown rule id '{a['rule_id']}' (use the ids given by rules_in_period)"}
-        form, text = _write(ask, current(), rule["change"])
-        start_y, end_y = _year(rule["date_start"]), _year(rule["date_end"])
-        mem["steps"].append({"step": len(mem["steps"]) + 1, "date": rule["date_label"] or "",
-                             "period": {"start": start_y if start_y is not None else 0,
-                                        "end": end_y if end_y is not None else (start_y or 0)},
-                             "form": form, "explanation": a["explanation"], "rule_id": rule["id"]})
-        return {"forme_actuelle": form, "_writer_text": text}
-
-    def finish(a):
-        if mem["latin_form"] is None:
-            return {"error": "call start first"}
-        steps = [{k: v for k, v in st.items() if k != "rule_id"} for st in mem["steps"]]
-        mem["answer"] = {"latin_form": mem["latin_form"], "accent_justification": mem["accent_justification"],
-                         "steps": steps, "final_form": current()}
-        return {"ok": True}
-
-    return {"start": start, "write_form": write_form, "finish": finish}, mem
 
 
 def _writer(ask):
@@ -205,13 +143,6 @@ def _check_answer(ans: dict) -> str:
     return ""
 
 
-def _estimate_tokens(last_usage: dict, new_messages: list) -> int:
-    """Size of the next request: the last request + its answer (exact, from usage)
-    + the messages added since (about 3 characters per token for this text)."""
-    known = (last_usage.get("prompt_tokens") or 0) + (last_usage.get("completion_tokens") or 0)
-    return known + sum(len(json.dumps(m, ensure_ascii=False)) for m in new_messages) // 3
-
-
 def _call_with_retry(retries: int, wait: float, **kw) -> dict:
     """call() with retries, so that one refused request doesn't throw away the turns done.
     Retried: rate limits (429), server errors (5xx), network errors, and Groq's 400
@@ -247,19 +178,16 @@ class State(TypedDict):
     messages: Annotated[list, operator.add]   # the conversation, in OpenAI format
     trace: Annotated[list, operator.add]      # one entry per model call (saved in the responses)
     turns: int                                # model calls so far
-    forced: bool                              # only submit_answer is offered from now on
-    sent: int                                 # messages included in the last request
-    last_usage: dict                          # tokens of the last call
     usage: dict                               # tokens of all calls
     pending: list                             # tool calls of the last answer
     prediction: Optional[dict]                # the accepted answer
 
 
 def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: dict,
-                max_turns: int = 15, turn_sleep: float = 0, max_input_tokens: int = None,
-                call_retries: int = 5, tool_names: list = None, step_table: bool = False):
+                max_turns: int = 15, turn_sleep: float = 0,
+                call_retries: int = 5, tool_names: list = None):
     tools, functions = select_tools(tool_names)
-    if "write_form" in functions or step_table:
+    if "write_form" in functions:
         def ask_writer(msgs, schema):
             params = dict(extra or {})
             params["reasoning_effort"] = "none"   # the writer does not think
@@ -270,30 +198,15 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
             print(" done", flush=True)
             return r["content"] or ""
         functions["write_form"] = _writer(ask_writer)
-    mem = None
-    if step_table:   # start / write_form / finish replace write_form and submit_answer
-        table_fns, mem = _table_tools(ask_writer)
-        tools = [t for t in tools if t["function"]["name"] not in ("write_form", "submit_answer")] + TABLE_TOOLS
-        functions.pop("write_form", None)
-        functions.update(table_fns)
-    end_tool = "finish" if step_table else "submit_answer"
-
     def model_node(state: State) -> dict:
         turn = state["turns"] + 1
         if turn > 1 and turn_sleep:
             time.sleep(turn_sleep)
-        added, forced = [], state["forced"]
-        if (max_input_tokens and not forced and turn > 1
-                and _estimate_tokens(state["last_usage"], state["messages"][state["sent"]:]) > max_input_tokens):
-            forced = True
-            added.append({"role": "user", "content": "Tu n'as plus de place pour d'autres outils : "
-                          f"rends maintenant ta réponse avec {end_tool}."})
-        messages = state["messages"] + added
         print(f"    turn {turn}: waiting for the model...", end="", flush=True)
         t0 = time.time()
         res = _call_with_retry(call_retries, max(turn_sleep, 30), model=model, base_url=base_url,
-                               messages=messages, schema=None, api_key=api_key, stream=stream,
-                               extra=extra, tools=tools, tool_choice={"type": "function", "function": {"name": end_tool}} if forced else "required")
+                               messages=state["messages"], schema=None, api_key=api_key, stream=stream,
+                               extra=extra, tools=tools, tool_choice="required")
         usage = res.get("usage") or {}
         print(f" {time.time() - t0:.0f} s, {usage.get('prompt_tokens', '?')} tokens in, "
               f"{usage.get('completion_tokens', '?')} out", flush=True)
@@ -304,12 +217,10 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
         else:
             print(f"      no tool call; text: {(res['content'] or '')[:150]!r}", flush=True)
             answer = {"role": "assistant", "content": res["content"] or ""}
-        return {"messages": added + [answer], "turns": turn, "forced": forced, "sent": len(messages),
-                "last_usage": usage, "pending": res["tool_calls"],
+        return {"messages": [answer], "turns": turn, "pending": res["tool_calls"],
                 "usage": {k: state["usage"][k] + (usage.get(k) or 0) for k in state["usage"]},
                 "trace": [{"turn": turn, "content": res["content"], "reasoning": res["reasoning"],
-                           "tool_calls": res["tool_calls"], "finish_reason": res["finish_reason"],
-                           "forced_submit": forced}]}
+                           "tool_calls": res["tool_calls"], "finish_reason": res["finish_reason"]}]}
 
     def tools_node(state: State) -> dict:
         tool_messages, results = [], []
@@ -326,12 +237,8 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
                     out = {"error": f"invalid answer: {problem}. Fix it and call submit_answer again."}
                 elif c["name"] in functions:
                     out = functions[c["name"]](args)
-                    if c["name"] == "finish" and mem is not None and mem["answer"] is not None:
-                        print(f"      finish -> {len(mem['answer']['steps'])} steps", flush=True)
-                        return {"prediction": mem["answer"], "pending": [],
-                                "trace": [{"turn": state["turns"], "results": results + [{"id": c["id"], "output": out}]}]}
                 else:  # a tool that does not exist, or was not given in this config
-                    out = {"error": f"unknown tool '{c['name']}'; available: {sorted(set(functions) | {end_tool})}"}
+                    out = {"error": f"unknown tool '{c['name']}'; available: {sorted(set(functions) | {"submit_answer"})}"}
             except Exception as ex:  # bad JSON arguments, tool crash: tell the model
                 out = {"error": f"{type(ex).__name__}: {ex}"}
             results.append({"id": c["id"], "output": out})
@@ -345,7 +252,7 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
                 "trace": [{"turn": state["turns"], "results": results}]}
 
     def nudge_node(state: State) -> dict:
-        return {"messages": [{"role": "user", "content": f"Utilise les outils ; termine avec {end_tool}."}]}
+        return {"messages": [{"role": "user", "content": f"Utilise les outils ; termine avec submit_answer."}]}
 
     def after_model(state: State) -> str:
         if state["pending"]:
@@ -366,22 +273,19 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
     graph.add_conditional_edges("model", after_model, ["tools", "nudge", END])
     graph.add_conditional_edges("tools", after_tools, ["model", END])
     graph.add_edge("nudge", "model")
-    compiled = graph.compile()
-    compiled.memory = mem   # step table (None without step_table), read by solve
-    return compiled
+    return graph.compile()
 
 
 def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
           extra: dict, max_turns: int = 15, turn_sleep: float = 0,
-          max_input_tokens: int = None, call_retries: int = 5, tool_names: list = None,
-          step_table: bool = False) -> dict:
+          call_retries: int = 5, tool_names: list = None) -> dict:
     """Runs the graph for one word. Returns {prediction, trace, usage, turns, finish}.
     Each model call is retried up to call_retries times (waits 30 s or turn_sleep,
     doubling each time); only then is the error raised (run.py retries the whole word)."""
     graph = build_graph(model, base_url, api_key, stream, extra, max_turns, turn_sleep,
-                        max_input_tokens, call_retries, tool_names, step_table)
-    start = {"messages": list(messages), "trace": [], "turns": 0, "forced": False, "sent": 0,
-             "last_usage": {}, "usage": {"prompt_tokens": 0, "completion_tokens": 0},
+                        call_retries, tool_names)
+    start = {"messages": list(messages), "trace": [], "turns": 0,
+             "usage": {"prompt_tokens": 0, "completion_tokens": 0},
              "pending": [], "prediction": None}
     # each turn is at most 2 graph steps (model + tools or nudge)
     final = graph.invoke(start, {"recursion_limit": 2 * max_turns + 5})
@@ -395,15 +299,9 @@ def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
         else:
             trace.append(entry)
     if final["prediction"] is not None:
-        finish = "forced_submit" if final["forced"] else "submitted"
+        finish = "submitted"
     else:
         finish = "max_turns"
-        mem = graph.memory
-        if mem is not None and mem["latin_form"] is not None:   # no finish: keep the steps saved so far
-            final["prediction"] = {"latin_form": mem["latin_form"], "accent_justification": mem["accent_justification"],
-                                   "steps": [{k: v for k, v in st.items() if k != "rule_id"} for st in mem["steps"]],
-                                   "final_form": mem["steps"][-1]["form"] if mem["steps"] else mem["latin_form"]}
-            finish = "max_turns_table"
     return {"prediction": final["prediction"], "trace": trace, "usage": final["usage"],
             "turns": final["turns"], "finish": finish}
 

@@ -159,8 +159,7 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                     from .agent import solve  # loads pycollatinus: only when needed
                     res = solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
                                 config.get("max_turns", 15), config.get("turn_sleep", sleep),
-                                config.get("max_input_tokens"), tool_names=config.get("tools"),
-                                step_table=config.get("step_table", False))
+                                tool_names=config.get("tools"))
                     rec.update(res, error=None if res["prediction"] else f"no answer ({res['finish']})")
                     if res["prediction"]:
                         break

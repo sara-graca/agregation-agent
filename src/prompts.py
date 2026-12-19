@@ -70,27 +70,6 @@ PROMPTS["v3"] = {  # built on v1: over three runs, v2 (modern form) did not help
     "user": PROMPTS["v1"]["user"],
 }
 
-# react-v2: the agent goes through the derivation period by period with rules_in_period
-PROMPTS["react-v2"] = {
-    "system": PROMPTS["v1"]["system"] + """
-
-Tu disposes d'outils :
-- latin_form(word) : analyse l'étymon (lemme, morphologie) et propose une transcription avec quantités et accent, plus des remarques (quantités cachées inconnues, muta cum liquida...). Plusieurs analyses sont possibles : choisis la bonne.
-- rules_in_period(date_from, date_to) : toutes les règles de la base datées dans cette période, avec leurs conditions (dates en années, négatives avant J.-C.).
-- search_rules(query, date_from, date_to) : cherche des règles par mots-clés (termes français ou symboles de Bourciez, ex. « palatalisation », « diphtongaison »). Requêtes courtes.
-- get_rule(rule_id) : détail d'une règle (conditions, datation, exemple).
-- submit_answer(...) : rend la réponse finale. Appelle-le une seule fois, quand la dérivation est complète.
-
-Méthode :
-1. Commence par latin_form et fixe la forme latine.
-2. Parcours ensuite le temps période par période (par exemple siècle par siècle, du Ier s. av. J.-C. au français moderne) avec rules_in_period. Pour chaque règle de la période, vérifie si ses conditions s'appliquent à la forme ACTUELLE du mot ; si oui, c'est une étape : note la nouvelle forme et passe à la suite.
-3. Utilise search_rules si tu cherches un phénomène précis, et get_rule pour le détail d'une règle.
-4. Une étape par changement, dans l'ordre chronologique. Les outils peuvent se tromper ou ne pas tout couvrir : tu restes juge.""",
-    "user": PROMPTS["v1"]["user"].replace(
-        "Réponds uniquement en JSON conforme au schéma.",
-        "Quand tu as terminé, rends ta réponse avec submit_answer."),
-}
-
 # v4: v1 + a clearer target (baseline prompt for qwen3-8b on Kaggle). The exam gives the word as written in the Old French text
 # (regem > rei), but the jury derives it down to its pronunciation in today's French (roi).
 # The modern word itself is NOT given (that would be more than the exam gives).
@@ -124,35 +103,19 @@ Méthode :
         "Quand tu as terminé, rends ta réponse avec submit_answer."),
 }
 
-# react-rules: react-latin + the three rule tools (rules_in_period, search_rules, get_rule).
-# Compared with react-latin, it measures the effect of the rule tools. Only the tool list
-# and the method change; everything else is the same text.
-PROMPTS["react-rules"] = {
+# react-period: react-latin + the rule tool rules_in_period. Compared with react-latin, it measures
+# the effect of the rules. Only the tool list and the method change; everything else is the same text.
+PROMPTS["react-period"] = {
     "system": PROMPTS["react-latin"]["system"]
     .replace("""- submit_answer(...) : rend la réponse finale.""",
              """- rules_in_period(date_from, date_to) : toutes les règles de la base datées dans cette période, avec leurs conditions (dates en années, négatives avant J.-C.).
-- search_rules(query, date_from, date_to) : cherche des règles par mots-clés (termes français ou symboles de Bourciez, ex. « palatalisation », « diphtongaison »). Requêtes courtes.
-- get_rule(rule_id) : détail d'une règle (conditions, datation, exemple).
 - submit_answer(...) : rend la réponse finale.""")
     .replace("""2. Dérive ensuite le mot toi-même, dans l'ordre chronologique, une étape par changement, jusqu'à la prononciation du français contemporain.
 3. Rends la réponse avec submit_answer.""",
              """2. Parcours ensuite le temps période par période (par exemple siècle par siècle, du Ier s. av. J.-C. au français contemporain) avec rules_in_period. Pour chaque règle de la période, vérifie si ses conditions s'appliquent à la forme ACTUELLE du mot ; si oui, c'est une étape : note la nouvelle forme et passe à la suite. Une étape par changement, jusqu'à la prononciation du français contemporain.
-3. Utilise search_rules si tu cherches un phénomène précis, et get_rule pour le détail d'une règle. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.
+3. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.
 4. Rends la réponse avec submit_answer."""),
     "user": PROMPTS["react-latin"]["user"],
-}
-
-# react-period: react-rules without search_rules and get_rule (never called in agent_latin_rules).
-# Reference for the next experiments; everything else is the same text.
-PROMPTS["react-period"] = {
-    "system": PROMPTS["react-rules"]["system"]
-    .replace("""- search_rules(query, date_from, date_to) : cherche des règles par mots-clés (termes français ou symboles de Bourciez, ex. « palatalisation », « diphtongaison »). Requêtes courtes.
-- get_rule(rule_id) : détail d'une règle (conditions, datation, exemple).
-""", "")
-    .replace("""3. Utilise search_rules si tu cherches un phénomène précis, et get_rule pour le détail d'une règle. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.
-4. Rends""", """3. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.
-4. Rends"""),
-    "user": PROMPTS["react-rules"]["user"],
 }
 
 # react-check: react-period + check_step (src/tools/check.py), which checks each step the model
@@ -169,7 +132,7 @@ PROMPTS["react-check"] = {
 }
 
 
-# react-rules-ex: react-rules + one worked example (sancta > sainte, jury report 2014, after G. Zink).
+# EXAMPLE_SANCTA: one worked example (sancta > sainte, jury report 2014, after G. Zink).
 # The word is outside the dataset (2016-2026) and not in the examples of rules.csv.
 # The example shows, at each step, the rule and why its conditions hold or not, because the
 # model applied rules without checking their conditions. Only the example is added.
@@ -206,12 +169,6 @@ PROMPTS["react-period-ex"] = {
 }
 
 
-PROMPTS["react-rules-ex"] = {
-    "system": PROMPTS["react-rules"]["system"] + EXAMPLE_SANCTA,
-    "user": PROMPTS["react-rules"]["user"],
-}
-
-
 def build_messages(version: str, etymon: str, french: str, modern: str = "") -> list:
     """{modern} is only used by the prompt versions that contain it (v2)."""
     prompt = PROMPTS[version]
@@ -237,44 +194,4 @@ PROMPTS["react-period-write"] = {
         .replace("- XIIIe s. : [sẹnte̥]. Monophtongaison par perte de l'élément plus fermé (suite de ai_e).\n", "")
         .replace("- XIIIe s. : [sęnte̥]. Ouverture (en langue populaire ; au XVIe s. en langue savante).\n", "")),
     "user": PROMPTS["react-period-ex"]["user"],
-}
-
-# react-period-table: react-period-write, but the code keeps the derivation (step table):
-# start fixes the Latin form, each write_form saves a step, finish builds the answer.
-PROMPTS["react-period-table"] = {
-    "system": (PROMPTS["react-period-write"]["system"]
-        .replace("- write_form(current_form, rule_id) : écrit la forme entière du mot après l'application "
-                 "de la règle à la forme actuelle ; renvoie la nouvelle forme.\n- submit_answer(...) : rend la "
-                 "réponse finale. Appelle-le une seule fois, quand la dérivation est complète.",
-                 "- start(latin_form, accent_justification) : fixe la forme latine choisie et justifie l'accent. "
-                 "Elle devient la forme actuelle.\n"
-                 "- write_form(rule_id, explanation) : applique la règle à la forme actuelle, enregistre l'étape "
-                 "(datée par la règle) et renvoie la nouvelle forme actuelle.\n"
-                 "- finish() : termine ; la réponse est construite à partir des étapes enregistrées. "
-                 "Appelle-le une seule fois, quand la dérivation est complète.")
-        .replace("1. Commence par latin_form et fixe la forme latine.",
-                 "1. Commence par latin_form, puis fixe la forme latine avec start.")
-        .replace("appelle write_form avec la forme ACTUELLE et l'id de la règle ; la forme renvoyée devient "
-                 "la forme actuelle.",
-                 "appelle write_form avec l'id de la règle et une phrase qui explique pourquoi elle s'applique ; "
-                 "la forme renvoyée devient la forme actuelle.")
-        .replace("4. Rends la réponse avec submit_answer.", "4. Termine avec finish.")),
-    "user": """Retrace l'évolution phonétique du latin au français moderne : {etymon} > {french}.
-
-« {french} » est la forme du mot telle qu'elle apparaît dans un texte d'ancien français : si le mot a changé depuis, ce n'est qu'une étape. Poursuis l'évolution jusqu'à la prononciation du mot en français contemporain.
-
-1. Transcris l'étymon latin en alphabet de Bourciez, entre crochets, avec l'accent tonique (latin_form), et fixe-le avec start en justifiant la place de l'accent.
-2. Parcours les règles dans l'ordre chronologique ; pour chaque règle qui s'applique, appelle write_form.
-3. Quand le mot a atteint sa prononciation en français contemporain, termine avec finish.""",
-}
-
-# react-rules-check: react-rules + check_step (the same two changes as react-check made to react-period)
-PROMPTS["react-rules-check"] = {
-    "system": PROMPTS["react-rules"]["system"]
-    .replace("""- submit_answer(...) : rend la réponse finale.""",
-             """- check_step(previous_form, new_form, rule_id) : vérifie une étape avant de la garder : notation (crochets, Bourciez, un seul accent tonique), ce qui a changé entre les deux formes, et si ce changement correspond à la règle. Ne vérifie pas les conditions de la règle.
-- submit_answer(...) : rend la réponse finale.""")
-    .replace("""si oui, c'est une étape : note la nouvelle forme et passe à la suite.""",
-             """si oui, c'est une étape : écris la nouvelle forme, vérifie-la avec check_step et corrige-la tant que check_step signale un problème, puis passe à la suite."""),
-    "user": PROMPTS["react-rules"]["user"],
 }
