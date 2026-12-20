@@ -1,8 +1,8 @@
 # qwen14b_agent-period-ex — dev, run 2
 
-Model `qwen3:14b`, prompt `react-period-ex`, last run 2026-12-20T00:28:37+00:00.
+Model `qwen3:14b`, prompt `react-period-ex`, last run 2026-12-20T12:30:07+00:00.
 
-Change from `agent/qwen14b_agent-period`: one worked example (sancta > sainte) added to the prompt (prompt react-period-ex); replaces qwen14b_agent-latin-rules-ex, which also had search_rules and get_rule
+Change from `react/loop2/qwen14b_agent-period`: one worked example (sancta > sainte) added to the prompt (prompt react-period-ex); replaces qwen14b_agent-latin-rules-ex, which also had search_rules and get_rule
 
 ## Summary
 
@@ -28,7 +28,7 @@ Errors (number of model steps with each tag): substituted_chars 23, diacritic 14
 | pugnos > poinz | ✓ | 0/17 | 0/5 | – | ✗ | – | diacritic, substituted_chars, stress |
 | regem > rei | ✓ | 0/11 | 0/5 | – | ✗ | – | substituted_chars, stress, diacritic |
 | peccatos > pechiez | ✓ | 0/24 | 0/4 | – | ✗ | – | substituted_chars, diacritic, missing_chars |
-| cinerem > cendre | ✗ | 0/10 | 0/5 | – | ✗ | – | substituted_chars, missing_chars, unrelated |
+| cinerem > cendre | ✗ | 0/10 | 0/5 | – | ✗ | – | missing_chars, substituted_chars, unrelated |
 | meliorem > meillor | ✗ | 0/12 | 0/6 | – | ✗ | – | missing_chars, substituted_chars, extra_chars |
 | calidum > chaut | ✓ | 0/16 | 0/8 | – | ✗ | 1.00 | substituted_chars, missing_chars, extra_chars |
 

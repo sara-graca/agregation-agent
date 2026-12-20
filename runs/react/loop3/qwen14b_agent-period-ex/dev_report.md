@@ -1,8 +1,8 @@
 # qwen14b_agent-period-ex — dev
 
-Model `qwen3:14b`, prompt `react-period-ex`, last run 2026-12-19T22:48:05+00:00.
+Model `qwen3:14b`, prompt `react-period-ex`, last run 2026-12-20T12:30:06+00:00.
 
-Change from `agent/qwen14b_agent-period`: one worked example (sancta > sainte) added to the prompt (prompt react-period-ex); replaces qwen14b_agent-latin-rules-ex, which also had search_rules and get_rule
+Change from `react/loop2/qwen14b_agent-period`: one worked example (sancta > sainte) added to the prompt (prompt react-period-ex); replaces qwen14b_agent-latin-rules-ex, which also had search_rules and get_rule
 
 ## Summary
 
@@ -27,8 +27,8 @@ Errors (number of model steps with each tag): unrelated 11, diacritic 9, stress 
 | bonitate > bonté | ✓ | 0/15 | 0/6 | – | ✗ | – | diacritic, unrelated, missing_chars |
 | pugnos > poinz | ✓ | 0/17 | 0/4 | – | ✗ | – | unrelated, diacritic, missing_chars |
 | regem > rei | ✓ | 0/11 | 0/2 | – | ✗ | – | extra_chars, substituted_chars |
-| peccatos > pechiez | ✓ | 0/24 | 0/3 | – | ✗ | – | unrelated, substituted_chars, diacritic |
-| cinerem > cendre | ✗ | 0/10 | 0/5 | – | ✗ | – | unrelated, substituted_chars, diacritic |
+| peccatos > pechiez | ✓ | 0/24 | 0/3 | – | ✗ | – | unrelated, diacritic, missing_chars |
+| cinerem > cendre | ✗ | 0/10 | 0/5 | – | ✗ | – | unrelated, diacritic, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/3 | – | ✗ | – | substituted_chars, stress, diacritic |
 | calidum > chaut | ✗ | 0/16 | 0/1 | – | ✗ | – | quantity, stress |
 

@@ -3,7 +3,7 @@
     "name": "qwen8b_agent-period-ex",
     "based_on": "agent/qwen8b_agent-latin-rules-ex",
     "change": "only latin_form and rules_in_period (search_rules and get_rule removed, from the tools and the prompt); same worked example (sancta > sainte) (prompt react-period-ex)",
-    "output": "agent",
+    "output": "react/loop3",
     "provider": "kaggle",
     "prompt": "react-period-ex",
     "agent": true,
@@ -16,7 +16,7 @@
     "model": "qwen3:8b",
     "sleep": 0,
     "extra": {},
-    "last_run": "2026-12-17T16:51:14+00:00"
+    "last_run": "2026-12-20T12:35:36+00:00"
   },
   "split": "dev",
   "run_number": 1,

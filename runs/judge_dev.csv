@@ -1843,3 +1843,177 @@ gpt5_agent-period,3,calidum,7,[tšałt],[tšau̯t],"Vocalisation de ł devant co
 gpt5_agent-period,3,calidum,8,[tšau̯t],[tšau̯],Amuïssement de t final après voyelle: t > ∅.,yes,yes,yes
 gpt5_agent-period,3,calidum,9,[tšau̯],[šau̯],Réduction de l’affriquée: tš > š (ch devient chuintante).,yes,yes,yes
 gpt5_agent-period,3,calidum,10,[šau̯],[šo],Monophtongaison de la diphtongue au romane en français central: au̯ > o (valeur aujourd’hui standard).,yes,yes,yes
+qwen14b_agent-period-ex,1,cantare,1,[kantā́rĕ],[kantā́rĕ],"Aucune règle applicable à ce stade : le bouleversement quantitatif (IIIe s.) ne change pas le timbre de la voyelle tonique, qui est entravée par la consonne « n ».",no change claimed,,
+qwen14b_agent-period-ex,1,cantare,2,[kantā́rĕ],[kantā́rĕ],Le bouleversement vocalique (IIe s.) n'affecte pas le « a » ; la voyelle tonique reste entravée par la consonne « n ».,no change claimed,,
+qwen14b_agent-period-ex,1,cantare,3,[kantā́rĕ],[kantā́rĕ],"La voyelle finale « e » est atone et non finale, donc la règle « affaiblissement de la voyelle finale » (VIIe s.) ne s'applique pas.",no change claimed,,
+qwen14b_agent-period-ex,1,cantare,4,[kantā́rĕ],[kantā́rĕ],La nasalisation des diphtongues (XIe s.) ne s'applique pas ici car il n'y a pas de diphtongue.,no change claimed,,
+qwen14b_agent-period-ex,1,cantare,5,[kantā́rĕ],[kante̥],"La voyelle finale « e » s'affaiblit en « e̥ » (VIIe s.), et la voyelle tonique « a » se ferme légèrement (XVe s.) en « e̥ ».",no,,
+qwen14b_agent-period-ex,1,bonitate,1,[bŏnĭtā́tĕ],[bŏnĭt̮ā́tĕ],Palatalisation du t devant a (palat_ka) : t > t̮.,no,,
+qwen14b_agent-period-ex,1,bonitate,2,[bŏnĭt̮ā́tĕ],[bŏnĭt̮ā́tĕ],Dentalisation du t̮ (dental_ka) : t̮ > t.,no,,
+qwen14b_agent-period-ex,1,bonitate,3,[bŏnĭt̮ā́tĕ],[bŏnĭt̮ā́tĕ],Assibilation du t (assib_ka) : t > t͜š.,no,,
+qwen14b_agent-period-ex,1,bonitate,4,[bŏnĭt̮ā́tĕ],[bŏnĭt̮ã́tĕ],Nasalisation de a devant t (nasal_a) : a > ã.,no,,
+qwen14b_agent-period-ex,1,bonitate,5,[bŏnĭt̮ã́tĕ],[bŏnĭt̮ã́tĕ̥],Affaiblissement de la voyelle finale a > e̥ (affaib_fin).,no,,
+qwen14b_agent-period-ex,1,bonitate,6,[bŏnĭt̮ã́tĕ̥],[bŏnĭt̮ã́tĕ̥],La voyelle finale e̥ est maintenue comme soutien (amuis_fin ne s'applique pas car e̥ est nécessaire pour la nasalisation de ã).,no change claimed,,
+qwen14b_agent-period-ex,1,bonitate,7,[bŏnĭt̮ã́tĕ̥],[bōnt̮ã̃],Nasalisation de ã par l'élément suivant (nasal_diph_1) : ã > ã̃.,no,,
+qwen14b_agent-period-ex,1,bonitate,8,[bōnt̮ã̃],[bōnt̮ã̃],Labialisation de ã̃ en œ̃ (e_central_oe) : ã̃ > œ̃.,no,,
+qwen14b_agent-period-ex,1,bonitate,9,[bōnt̮ã̃],[bōnt̮],Amuïssement de la voyelle finale œ̃ (amuis_fin) : œ̃ > Ø.,no,,
+qwen14b_agent-period-ex,1,bonitate,10,[bōnt̮],[bōnt],Réduction de t͜š à t (reduc_affr) : t͜š > t.,no,,
+qwen14b_agent-period-ex,1,pugnos,1,[púṅnōs],[púṅōs],"Syncope de la voyelle pénultième atone (ō) en raison de la règle syncope_pen, applicable aux proparoxytons.",no,,
+qwen14b_agent-period-ex,1,pugnos,2,[púṅōs],[púṅōs],Aucune transformation majeure de la voyelle tonique (u) ou de la consonne (n) à ce stade.,no change claimed,,
+qwen14b_agent-period-ex,1,pugnos,3,[púṅōs],[púṅōs],"La voyelle tonique (u) reste inchangée, mais la consonne (n) pourrait commencer à se palataliser.",no change claimed,,
+qwen14b_agent-period-ex,1,pugnos,4,[púṅōs],[púṅōs],"Dépalatalisation de la consonne palatalisée (n) en i̯n, suivant la règle depal.",yes,no,no
+qwen14b_agent-period-ex,1,pugnos,5,[púṅōs],[pũ̃ōs],"Nasalisation de la voyelle (u) devant la consonne nasale (n), conformément à la règle nasal_a.",no,,
+qwen14b_agent-period-ex,1,pugnos,6,[pũ̃ōs],[pũ̃ōs],"Monophtongaison de la diphtongue (u̯o) en ę, suivant la règle ai_e.",no,,
+qwen14b_agent-period-ex,1,pugnos,7,[pũ̃ōs],[pũ̃œ],"Labialisation de la voyelle nasalisée (ę) en œ, conformément à la règle e_central_oe.",no,,
+qwen14b_agent-period-ex,1,pugnos,8,[pũ̃œ],[pwa],"Dénasalisation partielle et réduction de la voyelle nasalisée (œ) en a, suivant la règle denasal.",no,,
+qwen14b_agent-period-ex,1,regem,1,[rḗgĕm],[rḗgĕm],Aucune règle ne s'applique directement à [rḗgĕm] dans cette période.,no change claimed,,
+qwen14b_agent-period-ex,1,regem,2,[rḗgĕm],[rḗgĕm],"La voyelle tonique « e » reste brève, car elle est suivie de la consonne nasale « m » (syllabe fermée). Aucune diphtongaison ne se produit.",no change claimed,,
+qwen14b_agent-period-ex,1,regem,3,[rḗgĕm],[rḗgẽm],La voyelle « e » devant la consonne nasale « m » est nasalisée en ã (règle nasal_a).,no,,
+qwen14b_agent-period-ex,1,peccatos,1,[pekkā́tōs],[pekḗtō̱s],Bouleversement vocalique (boulev_voc_e_o) : les voyelles longues ā et ō deviennent ẹ et ọ.,no,,
+qwen14b_agent-period-ex,1,peccatos,2,[pekḗtō̱s],[pekḗt̥e̥],Affaiblissement de la voyelle finale (finale_proparox) : la voyelle finale ō (dans ōs) devient e̥.,no,,
+qwen14b_agent-period-ex,1,peccatos,3,[pekḗt̥e̥],[peḗt̥e̥],"Palatalisation (palat_ke) : le k de la deuxième syllabe (k) devient k̮ devant e, puis t̮ (dental_ke) et enfin t͜s (assib_ke).",no,,
+qwen14b_agent-period-ex,1,peccatos,4,[peḗt̥e̥],[peḗt̥e̥],Monophtongaison (ai_e) : la diphtongue ai̯ (formée par la palatalisation) se réduit à ẹ.,no,,
+qwen14b_agent-period-ex,1,peccatos,5,[peḗt̥e̥],[peḗt̥e̥],Développement de la consonne palatale (palat_ka) : le t͜s devient ch.,no,,
+qwen14b_agent-period-ex,1,peccatos,6,[peḗt̥e̥],[peḗt̥e̥],Denasalisation (denasal) : la voyelle nasale ẹ devient e.,no,,
+qwen14b_agent-period-ex,1,cinerem,1,[kĭ́nĕrĕm],[kĭ́nĕrĕ],Amuïssement de la consonne finale -m (amuis_m_final) : m > Ø dans les polysyllabes.,yes,yes,yes
+qwen14b_agent-period-ex,1,cinerem,2,[kĭ́nĕrĕ],[kĭ́nĕrĕ],"Aucune règle applicable à la forme actuelle (syllabe fermée par r, pas de voyelle finale atone).",no change claimed,,
+qwen14b_agent-period-ex,1,cinerem,3,[kĭ́nĕrĕ],[kĭ́n̮rĕ],Palatalisation de n > n̮ (palat_ny) devant yod de transition (yod_transition).,no,,
+qwen14b_agent-period-ex,1,cinerem,4,[kĭ́n̮rĕ],[kĭ́n̮rĕ],"Nasalisation de la voyelle e avant n̮ (nasal_a : a + n > ã, appliqué à e + n > ē̃).",no,,
+qwen14b_agent-period-ex,1,cinerem,5,[kĭ́n̮rĕ],[kĩ̯n̮r̥],Monophtongaison de la diphtongue ai̯ > ę (ai_e) et affaiblissement de la voyelle finale e > e̥ (affaib_fin).,no,,
+qwen14b_agent-period-ex,1,cinerem,6,[kĩ̯n̮r̥],[kĩ̯n̮r̥],Nasalisation de la diphtongue ē̃ + n̮ > ē̃̃ (nasal_diph_1).,no,,
+qwen14b_agent-period-ex,1,cinerem,7,[kĩ̯n̮r̥],[kĩ̯n̮r̥],Bascule de l'accent sur la voyelle nasalisée (bascule) : ē̃̃ > ę̃̄.,no,,
+qwen14b_agent-period-ex,1,cinerem,8,[kĩ̯n̮r̥],[kẽ̃̄n̮r̥],Labialisation de e̥ central > œ (e_central_oe) et amuïssement de r̥ (r_final).,no,,
+qwen14b_agent-period-ex,1,cinerem,9,[kẽ̃̄n̮r̥],[kẽ̃̄n̮],Denasalisation de ę̃̄ > ę (denasal) et amuïssement de n̮ (t_final_apres_V).,no,,
+qwen14b_agent-period-ex,1,meliorem,1,[mĕ́lĭŏr],[mę́lǫr],"Bouleversement vocalique (boulev_voc_e_o) : e̥ > ę, ŏ > ǫ.",yes,yes,no
+qwen14b_agent-period-ex,1,meliorem,2,[mę́lǫr],[mę́lǫr],Bouleversement quantitatif (boulev_quant) : allongement de la voyelle tonique (ę́) et abrègement des voyelles atones (ǫ).,yes,yes,no
+qwen14b_agent-period-ex,1,meliorem,3,[mę́lǫr],[mẹ̃lǫ̃́r],"Nasalisation des voyelles (nasal_diph_1 et nasal_diph_2) : ę > ẹ̃, ǫ > ɔ̃. La consonne l palatalisée (l̮) nasalise la voyelle suivante.",no,,
+qwen14b_agent-period-ex,1,meliorem,4,[mẹ̃lǫ̃́r],[mẹĩlǫ̃́r],Ouverture de la voyelle nasale ẹ̃ > ẹĩ (règle e_central_oe).,no,,
+qwen14b_agent-period-ex,1,calidum,1,[kālī́dŭm],[kālī́dŭm],Aucune règle applicable à cette période pour le mot 'calidum'.,no change claimed,,
+qwen14b_agent-period-ex,1,calidum,2,[kālī́dŭm],[kālī́dŭm],"Le bouleversement vocalique (boulev_voc_e_o) ne s'applique pas ici car les voyelles sont ī et ŭ, non ē/ō.",no change claimed,,
+qwen14b_agent-period-ex,1,calidum,3,[kālī́dŭm],[kālī́dŭm],La palatalisation de k (palat_ky) ne s'applique pas car k n'est pas suivi de yod.,no change claimed,,
+qwen14b_agent-period-ex,1,calidum,4,[kālī́dŭm],[kālī́dŭm],La syncope_pen ne s'applique pas car la voyelle pénultième (ī) est tonique.,no change claimed,,
+qwen14b_agent-period-ex,1,calidum,5,[kālī́dŭm],[kālī́dŭm],La perte du 'm' final (amuis_m_final) commence à s'appliquer dans les polysyllabes.,yes,yes,no
+qwen14b_agent-period-ex,1,calidum,6,[kālī́dŭm],[kālī́dŭm],La nasalisation de la voyelle finale (nasal_a) ne s'applique pas directement ici.,no change claimed,,
+qwen14b_agent-period-ex,1,calidum,7,[kālī́dŭm],[kālī́dŭm],La monophtongaison (au_monoph) ne s'applique pas car il n'y a pas de diphtongue 'au̯'.,no change claimed,,
+qwen14b_agent-period-ex,1,calidum,8,[kālī́dŭm],[kālī́dŭm],"La perte du 'm' final est complète, et la voyelle finale devient 'e̥' (affaib_fin).",no,,
+qwen14b_agent-period-ex,2,cantare,1,[kantā́rĕ],[kantä́rĕ],"Bouleversement vocalique (boulev_voc_e_o) : ā > ę, e > ǫ",no,,
+qwen14b_agent-period-ex,2,cantare,2,[kantä́rĕ],[kantä́rĕ̥],Affaiblissement de la voyelle finale (affaib_fin) : e > e̥,no,,
+qwen14b_agent-period-ex,2,cantare,3,[kantä́rĕ̥],[kantä́rœ̥],Nasalisation de la voyelle finale (nasal_a) : e̥ > œ̥,no,,
+qwen14b_agent-period-ex,2,cantare,4,[kantä́rœ̥],[kantä́rœ],Labialisation de la voyelle finale (e_central_oe) : œ̥ > œ,no,,
+qwen14b_agent-period-ex,2,cantare,5,[kantä́rœ],[kantä́rœ],Dénasalisation partielle (denasal) : œ (nasalisé) > œ,no,,
+qwen14b_agent-period-ex,2,cantare,6,[kantä́rœ],[kantä́rœ],Relâchement de l̮ en y (l_mouille_y) : aucun l̮ présent,no change claimed,,
+qwen14b_agent-period-ex,2,bonitate,1,[bŏnĭtā́tĕ],[bōn̈tā́tĕ],"Syncope de la voyelle pénultième atone (ĭ) dans le proparoxyton, d'après la règle syncope_pen.",no,,
+qwen14b_agent-period-ex,2,bonitate,2,[bōn̈tā́tĕ],[bōn̈tā́tĕ],Aucune règle applicable à cette étape ; la forme reste inchangée.,no change claimed,,
+qwen14b_agent-period-ex,2,bonitate,3,[bōn̈tā́tĕ],[bōn̈tḁ̄],"Amuïssement de la voyelle finale (tĕ) par la règle amuis_fin, suivie de l'affaiblissement de la voyelle finale (ā > e̥) par la règle affaib_fin.",no,,
+qwen14b_agent-period-ex,2,bonitate,4,[bōn̈tḁ̄],[bōn̈tã̄],"Nasalisation de la voyelle (ā > ã) devant la consonne nasale (n̮), d'après la règle nasal_a.",no,,
+qwen14b_agent-period-ex,2,bonitate,5,[bōn̈tã̄],[bǫ̃ntã̄́],"Bouleversement vocalique (ō > ɔ̃) et palatalisation de la consonne (t > n̮), d'après les règles boulev_voc_e_o et depal.",no,,
+qwen14b_agent-period-ex,2,bonitate,6,[bǫ̃ntã̄́],[bǫ̃́nte̥],"Monophtongaison de la diphtongue (ã > e̥) et finalisation de la forme, d'après les règles e_central_oe et amuis_fin.",no,,
+qwen14b_agent-period-ex,2,pugnos,1,[púṅnōs],[púṅnōs],"Le bouleversement vocalique (boulev_quant) transforme les voyelles brèves en longues et vice versa, mais ici la voyelle tonique est déjà longue (ō), donc pas de changement immédiat.",no change claimed,,
+qwen14b_agent-period-ex,2,pugnos,2,[púṅnōs],[pọṅnōs],La voyelle u (brève) de la première syllabe est transformée en ọ (boulev_voc_u) en position interne.,yes,yes,yes
+qwen14b_agent-period-ex,2,pugnos,3,[pọṅnōs],[pọi̯n̥e̥],"La consonne n̮ (palatalisée) est dépalatalisée en i̯n (depal), et la voyelle finale ō s'affaiblit en e̥ (affaib_fin).",no,,
+qwen14b_agent-period-ex,2,pugnos,4,[pọi̯n̥e̥],[pọĩne̥],La nasalisation de la diphtongue ọi̯ devant n (nasal_diph_2) transforme ọi̯ en ĩ.,yes,yes,yes
+qwen14b_agent-period-ex,2,pugnos,5,[pọĩne̥],[poi̯z],"La diphtongue ọĩ est réduite à oi̯ (bascule), et la voyelle finale e̥ s'ouvre en z (ouverture de la voyelle finale).",no,,
+qwen14b_agent-period-ex,2,regem,1,[rḗgĕm],[rḗgm],Syncope de la voyelle pénultième atone (e) dans le proparoxytone 'regem' (syncope_pen).,no,,
+qwen14b_agent-period-ex,2,regem,2,[rḗgm],[rē̂gm],Bouleversement vocalique (boulev_voc_e_o) : e > ę.,no,,
+qwen14b_agent-period-ex,2,regem,3,[rē̂gm],[ríęm],Diphtongaison spontanée (diph_romane_e) : ę́ > ę́ę > íę.,no,,
+qwen14b_agent-period-ex,2,regem,4,[ríęm],[ríę],Amuïssement de la consonne finale (amuis_m_final) : m > Ø.,yes,no,yes
+qwen14b_agent-period-ex,2,regem,5,[ríę],[rẹi],Réduction de la diphtongue (diph_romane_e) : ę > i.,no,,
+qwen14b_agent-period-ex,2,peccatos,1,[pekkā́tōs],[pekkā́t̥e̥s],Règle finale_proparox : la voyelle finale 'ō' (atone) d'un proparoxyton se réduit à 'e̥'.,no,,
+qwen14b_agent-period-ex,2,peccatos,2,[pekkā́t̥e̥s],[pekkā́t̥s],"Règle amuis_fin : la voyelle finale 'e̥' (atone) est amuïssée, laissant le mot sans voyelle finale.",yes,yes,yes
+qwen14b_agent-period-ex,2,peccatos,3,[pekkā́t̥s],[pekā́t̥s],"Règle gemin : la géminée 'cc' est réduite à 'c' (le 'k' est déjà palatalisé en 'k̮' avant 'a', puis en 't̮' et 't͜š' selon palat_ka, dental_ka, assib_ka).",yes,yes,yes
+qwen14b_agent-period-ex,2,peccatos,4,[pekā́t̥s],[pekiet̥z],"Règle ai_e : la diphtongue 'ai̯' (issue de la fermeture de 'ā' en 'ẹ' et de la dépalatalisation de 't̮') se monophtongue en 'e̥', et le 't̥' final devient 'z' (s_final).",no,,
+qwen14b_agent-period-ex,2,cinerem,1,[kĭ́nĕrĕm],[kĭ́nrĕm],Syncope_pret : amuïssement de la voyelle prétonique interne (le 'e' de la syllabe 'er') est supprimé.,no,,
+qwen14b_agent-period-ex,2,cinerem,2,[kĭ́nrĕm],[kĭ́nrĕ],Amuis_m_final : suppression de la consonne finale 'm' (mot polysyllabique).,yes,yes,yes
+qwen14b_agent-period-ex,2,cinerem,3,[kĭ́nrĕ],[kĭ́nr],Amuis_fin : suppression de la voyelle finale 'e' (voyelle atone).,no,,
+qwen14b_agent-period-ex,2,cinerem,4,[kĭ́nr],[kĭ́n̮r],Palat_ny : palatalisation de 'n' en 'n̮' (devant 'r') et insertion d'un yod de transition.,no,,
+qwen14b_agent-period-ex,2,cinerem,5,[kĭ́n̮r],[sã̃̄ndr̥],Reduc_affr : réduction de 'k̮' en 's' (palatalisation et assibilation). Nasal_a : nasalisation de 'a' devant 'n'. Bascule : bascule de l'accent sur la voyelle nasalisée. R_final : suppression de 'r' final.,no,,
+qwen14b_agent-period-ex,2,meliorem,1,[mĕlĭṓrĕm],[mĕlṓrĕm],Syncope de la voyelle pénultième atone (ĭ) par la règle syncope_pen (voyelle pénultième atone des proparoxytons).,no,,
+qwen14b_agent-period-ex,2,meliorem,2,[mĕlṓrĕm],[mĕlṓrĕ],"Amuïssement du -m final par la règle amuis_m_final (maintenu dans les monosyllabes, mais supprimé ici comme polysyllabe).",yes,yes,yes
+qwen14b_agent-period-ex,2,meliorem,3,[mĕlṓrĕ],[mĕlṓrē],Bouleversement vocalique (boulev_voc_e_o) : ĕ > ę (voyelle brève atone).,yes,yes,no
+qwen14b_agent-period-ex,2,meliorem,4,[mĕlṓrē],[męlǫrę́],"Bouleversement quantitatif (boulev_quant) : voyelle tonique libre (ō) s'allonge en ō̄, puis ouverture (boulev_voc_i) : ĭ > ẹ, et nasalisation (nasal_diph_1) : diphtongue nasalisée (ō > ɔ̃).",no,,
+qwen14b_agent-period-ex,2,meliorem,5,[męlǫrę́],[męlǫ́r],Amuïssement de la voyelle finale (amuis_fin) : ɛ > Ø (voyelle finale atone).,yes,no,yes
+qwen14b_agent-period-ex,2,meliorem,6,[męlǫ́r],[męyǫ́r],Monophtongaison (ai_e) : diphtongue ɛɔ > ɛj > ɛ (ouverture en langue populaire).,no,,
+qwen14b_agent-period-ex,2,calidum,1,[kálidum],[kálidum],Aucune règle ne s'applique directement à la forme latine. Le mot reste [kálidum] jusqu'au début des transformations romanes.,no change claimed,,
+qwen14b_agent-period-ex,2,calidum,2,[kálidum],[t͜šálidum],Palatalisation de [k] devant [a] (palat_ka) : [k] > [t͜š].,yes,yes,yes
+qwen14b_agent-period-ex,2,calidum,3,[t͜šálidum],[t͜šálidu],Amuïssement de la consonne finale [m] (amuis_m_final).,yes,yes,yes
+qwen14b_agent-period-ex,2,calidum,4,[t͜šálidu],[t͜šálu],"Perte de la voyelle [i] entre [t͜š] et [d] (syncope_pen, car la voyelle est pénultième atone).",yes,yes,no
+qwen14b_agent-period-ex,2,calidum,5,[t͜šálu],[t͜šáu],Perte de [l] devant [u] (s_preconson : [l] > Ø devant [u]).,no,,
+qwen14b_agent-period-ex,2,calidum,6,[t͜šáu],[t͜šḁu],Affaiblissement de [á] en [ḁ] (affaib_fin) et nasalisation de [a] devant [u] (nasal_a).,no,,
+qwen14b_agent-period-ex,2,calidum,7,[t͜šḁu],[t͜šḁ],Perte de [u] final (s_final).,no,,
+qwen14b_agent-period-ex,2,calidum,8,[t͜šḁ],[t͜šḁ],Réduction de [t͜š] en [t͜s] (reduc_affr).,no,,
+qwen14b_agent-period-ex,2,calidum,9,[t͜šḁ],[t͜sä],Nasalisation de [ḁ] en [ä] (nasal_a) et dénasalisation (denasal).,no,,
+qwen14b_agent-period-ex,2,calidum,10,[t͜sä],[t͜sä],"Stabilisation de la forme [t͜sä] en français contemporain, évoluant vers [t͜sä] > [t͜sä] (prononciation actuelle).",no change claimed,,
+qwen14b_agent-period-ex,3,cantare,1,[kantā́rĕ],[kantā́rĕ] > [kantā́r̮e̥],La voyelle finale « e » (atone) s'affaiblit en « e̥ » (règle finale_proparox). La consonne « r » est palatalisée en « r̮ » (règle palat_ry).,no,,
+qwen14b_agent-period-ex,3,cantare,2,[kantā́rĕ] > [kantā́r̮e̥],[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],"Aucun changement majeur : la palatalisation de « r » est stabilisée, mais la syllabe reste ouverte.",no change claimed,,
+qwen14b_agent-period-ex,3,cantare,3,[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],La voyelle « a » (tonique) reste longue et non nasalisée (règle boulev_quant).,no change claimed,,
+qwen14b_agent-period-ex,3,cantare,4,[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],La consonne « t » est palatalisée en « t̮ » (règle palat_ka) et peut être assibilée en « t͜s » (règle assib_ka).,no,,
+qwen14b_agent-period-ex,3,cantare,5,[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],La voyelle « a » (tonique) est nasalisée en « ã » (règle nasal_a) car elle est suivie de « n » (règle nasal_diph_1).,no,,
+qwen14b_agent-period-ex,3,cantare,6,[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],La diphtongue « ã » est fermée en « ẹ̃ » (règle ai_e).,no,,
+qwen14b_agent-period-ex,3,cantare,7,[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],La voyelle « e̥ » finale est réduite à « ǝ » (règle denasal).,no,,
+qwen14b_agent-period-ex,3,cantare,8,[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],[kantā́r̮e̥] > [kantā́r̮e̥] > [kantā́r̮e̥],La consonne « r̮ » est dépalatalisée en « r » (règle depal).,no,,
+qwen14b_agent-period-ex,3,bonitate,1,[bŏnĭtā́tĕ],[bŏnẹtā́tĕ̥],1. La voyelle brève ĭ (deuxième syllabe) devient ẹ par bouleversement vocalique (boulev_voc_i). 2. La voyelle finale ĕ (dernière syllabe) devient e̥ par affaiblissement des voyelles finales des proparoxytons (finale_proparox).,no,,
+qwen14b_agent-period-ex,3,bonitate,2,[bŏnẹtā́tĕ̥],[bŏnẹtā́tĕ̥],Aucun changement majeur : le bouleversement quantitatif (boulev_quant) n'affecte pas les voyelles toniques entravées (ā reste longue).,no change claimed,,
+qwen14b_agent-period-ex,3,bonitate,3,[bŏnẹtā́tĕ̥],[bŏnẹtā́tĕ̥],La diphtongaison spontanée (diph_fr_a) ne s'applique pas ici car la voyelle tonique a n'est pas libre. L'assimilation palatale (palat_ka) n'affecte pas le t ici.,no change claimed,,
+qwen14b_agent-period-ex,3,bonitate,4,[bŏnẹtā́tĕ̥],[bŏnẹtā́tĕ̥],La voyelle ẹ (deuxième syllabe) reste stable ; la nasalisation des voyelles nasales (nasal_a) ne s'applique pas ici.,no change claimed,,
+qwen14b_agent-period-ex,3,bonitate,5,[bŏnẹtā́tĕ̥],[bõnę́tę̥],"Nasalisation progressive des voyelles (nasal_diph_1) : ā > ã, ẹ > ɛ, e̥ > ɛ̥. La voyelle ã devient bâ (nasal_a) et se réduit à on (nasal_diph_2).",no,,
+qwen14b_agent-period-ex,3,pugnos,1,[púṅnōs],[púṅns],Syncope de la voyelle pénultième atone (ō) dans le proparoxytone 'pugnos' selon la règle syncope_pen.,no,,
+qwen14b_agent-period-ex,3,pugnos,2,[púṅns],[poi̯nz],"Consonification du 'u' (vowel brève atone en hiatus) en 'y' selon hiatus_y_w, puis coalescence de 'u' + 'y' en 'oi̯' selon coalesc_y.",no,,
+qwen14b_agent-period-ex,3,pugnos,3,[poi̯nz],[poi̯ñz],Nasalisation du 'i̯' de la diphtongue 'oi̯' devant 'n' selon nasal_diph_2 (V i̯ + n > V ĩ).,yes,yes,no
+qwen14b_agent-period-ex,3,regem,1,[rḗgĕm],[rḗgē],"Amuïssement du -m final (règle amuis_m_final) : le -m disparaît dans les polysyllabes, laissant [rḗgē] (avec un -e final).",yes,yes,yes
+qwen14b_agent-period-ex,3,regem,2,[rḗgē],[rēgē],Bouleversement vocalique (règle boulev_voc_e_o) : le -e final s'ouvre en ę (ouverture des voyelles brèves).,yes,yes,no
+qwen14b_agent-period-ex,3,regem,3,[rēgē],[rēgē̥],Affaiblissement de la voyelle finale (règle finale_proparox) : le -e final atone devient e̥ (voyelle réduite).,no,,
+qwen14b_agent-period-ex,3,regem,4,[rēgē̥],[rẹ̥i̯],"Monophtongaison et déplacement de l'accent : la syllabe [gē̥] devient [ẹ̥i̯] (diphtongue) par influence du système vocalique romane, et l'accent se déplace sur la syllabe finale (règle hiatus_y_w).",no,,
+qwen14b_agent-period-ex,3,regem,5,[rẹ̥i̯],[rẹi̯],"Perte du timbre nasale (règle denasal) : le e̥ s'allonge et se dénasalise en ẹ, donnant [rẹi̯].",no,,
+qwen14b_agent-period-ex,3,peccatos,1,[pekkā́tōs],[pek̮kā́tōs],Palatalisation de k en k̮ devant a (règle palat_ky).,no,,
+qwen14b_agent-period-ex,3,peccatos,2,[pek̮kā́tōs],[pekt̮ā́tōs],Dentalisation de k̮ en t̮ (règle dental_ke).,no,,
+qwen14b_agent-period-ex,3,peccatos,3,[pekt̮ā́tōs],[pekt͜šā́tōs],Assibilation de t̮ en t͜š (règle assib_ke).,no,,
+qwen14b_agent-period-ex,3,peccatos,4,[pekt͜šā́tōs],[pekt͜šā́t̥ōs],Affaiblissement de l'accent sur l'ō (règle affaib_fin).,no,,
+qwen14b_agent-period-ex,3,peccatos,5,[pekt͜šā́t̥ōs],[pekt͜šā̃́t̥ōs],Nasalisation de a devant t̥ (règle nasal_a).,no,,
+qwen14b_agent-period-ex,3,peccatos,6,[pekt͜šā̃́t̥ōs],[pẹkt͜šẽ̥́t̥ōs],Monophtongaison de ā̃́ en ẹ̃ (règle ai_e) et affaiblissement de ō en e̥ (règle affaib_fin).,no,,
+qwen14b_agent-period-ex,3,peccatos,7,[pẹkt͜šẽ̥́t̥ōs],[pẹkt͜šé̥t̥ōs],Bascule de l'accent sur e̥ (règle bascule).,no,,
+qwen14b_agent-period-ex,3,peccatos,8,[pẹkt͜šé̥t̥ōs],[pẹkt͜šẽ̥́t̥ōs],Dénasalisation partielle de ẽ̥ en e̥ (règle denasal).,no,,
+qwen14b_agent-period-ex,3,peccatos,9,[pẹkt͜šẽ̥́t̥ōs],[pẹkt͜šé̥t̥ōs],Réduction de la nasalisation (règle denasal).,no,,
+qwen14b_agent-period-ex,3,peccatos,10,[pẹkt͜šé̥t̥ōs],[pẹt͜šé̥t̥ōs],Réduction de l'affriquée t͜š en tš (règle reduc_affr).,no,,
+qwen14b_agent-period-ex,3,peccatos,11,[pẹt͜šé̥t̥ōs],[pẹt͜šé̥t̥ōs],"Évolution vers la prononciation moderne, avec maintien de la nasalisation et de la fermeture de l'accent.",no change claimed,,
+qwen14b_agent-period-ex,3,cinerem,1,[kĭ́nĕrĕm],[kĭ́nrĕm],Syncope de la voyelle pénultième atone (e) en raison de la règle syncope_pen (voyelle pénultième atone des proparoxytons).,yes,yes,yes
+qwen14b_agent-period-ex,3,cinerem,2,[kĭ́nrĕm],[kẹ́nrĕm],Bouleversement vocalique (boulev_voc_i): ĭ > ẹ. La voyelle i de la première syllabe devient ẹ.,yes,yes,yes
+qwen14b_agent-period-ex,3,cinerem,3,[kẹ́nrĕm],[kẹ́n̮rĕm],"Palatalisation de r (palat_ry) en r̮ devant yod (transition), puis dépalatalisation (depal) de r̮ en n̮ implosif. La consonne r devient n̮.",no,,
+qwen14b_agent-period-ex,3,cinerem,4,[kẹ́n̮rĕm],[kẹ́n̮r̥ĕm],Dénasalisation (denasal) de n̮ implosif en r̥ (consonne non nasale) devant m final.,no,,
+qwen14b_agent-period-ex,3,cinerem,5,[kẹ́n̮r̥ĕm],[kẹ́n̮r̥e̥m],Affaiblissement de la voyelle finale (affaib_fin): a > e̥. La voyelle e finale devient e̥.,yes,no,yes
+qwen14b_agent-period-ex,3,cinerem,6,[kẹ́n̮r̥e̥m],[kẹ́n̮r̥e̥],Amuïssement de la voyelle finale (amuis_fin): e̥ > Ø. La voyelle finale e̥ disparaît.,no,,
+qwen14b_agent-period-ex,3,cinerem,7,[kẹ́n̮r̥e̥],[kẹ́n̮r̥],Amuïssement de la consonne finale (t_final_apres_V): r̥ > Ø. La consonne r̥ finale disparaît.,no,,
+qwen14b_agent-period-ex,3,cinerem,8,[kẹ́n̮r̥],[kẽ̥n̮r̥],"Nasalisation (nasal_e) de e̥ en ẽ̥ devant n̮, puis centralisation (init_centr) de ẽ̥ en ẽ.",no,,
+qwen14b_agent-period-ex,3,cinerem,9,[kẽ̥n̮r̥],[kẽ̥n̮],"Dénasalisation partielle (denasal): ẽ + n̮ > ẽ. La consonne n̮ disparaît, la voyelle ẽ reste.",yes,yes,no
+qwen14b_agent-period-ex,3,cinerem,10,[kẽ̥n̮],[kẽ̥],Amuïssement de la consonne finale (r_final): n̮ > Ø. La consonne n̮ finale disparaît.,no,,
+qwen14b_agent-period-ex,3,meliorem,1,[mĕlĭṓrĕm],[mĕl̮ĭ̯ōr̮ĕm],Palatalisation de l devant voyelle (l > l̮) et r devant voyelle (r > r̮).,no,,
+qwen14b_agent-period-ex,3,meliorem,2,[mĕl̮ĭ̯ōr̮ĕm],[mĕl̮ẹ̯ōr̮ĕm],"Bouleversement vocalique : ĭ > ẹ, ō > ọ.",no,,
+qwen14b_agent-period-ex,3,meliorem,3,[mĕl̮ẹ̯ōr̮ĕm],[mĕl̮ẹ̯õr̮ĕm],Nasalisation de l'ō devant r̮ (ō > õ).,no,,
+qwen14b_agent-period-ex,3,meliorem,4,[mĕl̮ẹ̯õr̮ĕm],[mĕl̮ęr̮ĕm],Monophtongaison de la diphtongue ai̯ (issue de ẹ̯õ) en ę.,no,,
+qwen14b_agent-period-ex,3,meliorem,5,[mĕl̮ęr̮ĕm],[mĕl̮ęr̮e],"Affaiblissement de la voyelle finale e > e̥, puis ouverture de e̥ > e.",no,,
+qwen14b_agent-period-ex,3,meliorem,6,[mĕl̮ęr̮e],[mellor],Dénasalisation de ę > e et simplification du groupe consonantique l̮r̮ > lr.,no,,
+qwen14b_agent-period-ex,3,calidum,1,[kắlĭdŭm],[kălĭdŭ],Amuïssement de la consonne finale 'm' (amuis_m_final) dans les polysyllabes.,yes,yes,yes
+qwen14b_agent-period-ex,3,calidum,2,[kălĭdŭ],[kălĭdō],Bouleversement vocalique (boulev_voc_e_o) transforme 'u' en 'ō'.,no,,
+qwen14b_agent-period-ex,3,calidum,3,[kălĭdō],[kălō̄],Syncope de la voyelle pénultième 'i' (syncope_pen) et allongement de la voyelle tonique 'ō' (boulev_quant).,no,,
+qwen14b_agent-period-ex,3,calidum,4,[kălō̄],[kălō̥],Affaiblissement de la voyelle finale 'ō' en 'ō̥' (affaib_fin).,no,,
+qwen14b_agent-period-ex,3,calidum,5,[kălō̥],[kălō̥],Monophtongaison de la diphtongue 'aō' en 'ō̥' (ai_e).,no,,
+qwen14b_agent-period-ex,3,calidum,6,[kălō̥],[kălō̥],Labialisation de 'ō̥' en 'ō̥' (e_central_oe).,no,,
+qwen8b_agent-period-ex,3,meliorem,1,[mĕ́lĭŏr],[mĕ́lōr],Syncope de la voyelle pénultième atone (i) dans un proparoxyton (règle syncope_pen),no,,
+qwen8b_agent-period-ex,3,meliorem,2,[mĕ́lōr],[mę́lōr],Bouleversement vocalique (ĕ → ę) en position libre (règle boulev_voc_e_o),yes,yes,yes
+qwen8b_agent-period-ex,3,meliorem,3,[mę́lōr],[mę́l̮ōr],Palatalisation de l (l → l̮) devant yod (règle palat_ly),yes,no,yes
+qwen8b_agent-period-ex,3,meliorem,4,[mę́l̮ōr],[mę́l̮yōr],Yod de transition (V + C̮ → V y C̮) après palatalisation (règle yod_transition),yes,yes,no
+qwen8b_agent-period-ex,3,meliorem,5,[mę́l̮yōr],[mę́l̮yōr],Diphtongaison spontanée de la voyelle tonique (ō → ōu̯) en position libre (règle diph_romane_o),no,,
+qwen8b_agent-period-ex,3,meliorem,6,[mę́l̮yōr],[mę́l̮yōr],Monophtongaison de la diphtongue ōu̯ en e̥ (règle ai_e),no,,
+qwen8b_agent-period-ex,3,meliorem,7,[mę́l̮yōr],[mę̥l̮yōr],Affaiblissement de la voyelle finale (ō → e̥) en proparoxyton (règle affaib_fin),no,,
+qwen8b_agent-period-ex,3,meliorem,8,[mę̥l̮yōr],[mę̥l̮yōr],Réduction des hiatus (e̥ → e̥) et simplification de la consonne finale (y → ) (règle hiatus_e),no,,
+qwen8b_agent-period-ex,3,meliorem,9,[mę̥l̮yōr],[mę̥l̮yōr],Perte du yod et simplification de la consonne palatalisée (l̮ → l) (règle y_amuis),no,,
+qwen8b_agent-period-ex,3,meliorem,10,[mę̥l̮yōr],[mę̥l̮yōr],Finalisation de la consonne palatalisée (l̮ → l) et ouverture de la voyelle (e̥ → e̥) (règle ouverture),no,,
+qwen8b_agent-period-ex,3,meliorem,11,[mę̥l̮yōr],[mę̥l̮yōr],Relâchement de l̮ en y (l̮ → y) et finalisation de la voyelle (e̥ → e̥) (règle l_mouille_y),yes,yes,no
+qwen8b_agent-period-ex,3,meliorem,12,[mę̥l̮yōr],[mę̥l̮yōr],Monophtongaison finale (e̥ → e) et perte de la consonne finale (y → ) (règle s_final),no,,
+qwen8b_agent-period-ex,3,meliorem,13,[mę̥l̮yōr],[mę̥l̮yōr],Finalisation de la consonne palatalisée (l̮ → l) et simplification de la voyelle (e̥ → e) (règle final_form),no,,
+qwen8b_agent-period-ex,3,meliorem,14,[mę̥l̮yōr],[mę̥l̮yōr],Finalisation de la consonne palatalisée (l̮ → l) et simplification de la voyelle (e̥ → e) (règle final_form),no,,
+qwen8b_agent-period-ex,3,calidum,1,[kālī́dŭm],[kăldŭm],Syncope de la voyelle pénultième atone (ĭ > Ø) dans un proparoxyton,yes,no,yes
+qwen8b_agent-period-ex,3,calidum,2,[kăldŭm],[kăld ọ],Bouleversement vocalique (ŭ > ọ) et évolution de la voyelle finale,yes,yes,no
+qwen8b_agent-period-ex,3,calidum,3,[kăld ọ],[kăld ọ],Pas de changement majeur dans cette période,no change claimed,,
+qwen8b_agent-period-ex,3,calidum,4,[kăld ọ],[kăld ọ],Stabilisation de la forme,no change claimed,,
+qwen8b_agent-period-ex,3,calidum,5,[kăld ọ],[kăld ọ],Début de l'assourdissement et de la simplification consonantique,yes,no,no
+qwen8b_agent-period-ex,3,calidum,6,[kăld ọ],[šaút],"Palatalisation du k en ch, évolution de la voyelle finale en aut",no,,

@@ -1,6 +1,6 @@
 # qwen8b_agent-period-ex — dev, run 2
 
-Model `qwen3:8b`, prompt `react-period-ex`, last run 2026-12-17T17:19:06+00:00.
+Model `qwen3:8b`, prompt `react-period-ex`, last run 2026-12-20T12:35:36+00:00.
 
 Change from `agent/qwen8b_agent-latin-rules-ex`: only latin_form and rules_in_period (search_rules and get_rule removed, from the tools and the prompt); same worked example (sancta > sainte) (prompt react-period-ex)
 
@@ -23,14 +23,14 @@ Errors (number of model steps with each tag): substituted_chars 13, diacritic 10
 
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
-| cantare > chanter | ✓ | 1/13 | 1/2 | – | ✗ | 1.00 | missing_chars, stress |
-| bonitate > bonté | ✓ | 0/15 | 0/4 | – | ✗ | – | diacritic, extra_chars, substituted_chars |
+| cantare > chanter | ✓ | 1/13 | 1/2 | – | ✗ | 1.00 | stress, missing_chars |
+| bonitate > bonté | ✓ | 0/15 | 0/4 | – | ✗ | – | diacritic, substituted_chars, extra_chars |
 | pugnos > poinz | ✓ | 0/17 | 0/2 | – | ✗ | – | diacritic, missing_chars, unrelated |
 | regem > rei | ✓ | 0/11 | 0/7 | – | ✗ | – | extra_chars, substituted_chars, unrelated |
-| peccatos > pechiez | ✓ | 0/24 | 0/6 | – | ✗ | – | diacritic, missing_chars, substituted_chars |
+| peccatos > pechiez | ✓ | 0/24 | 0/6 | – | ✗ | – | diacritic, substituted_chars, missing_chars |
 | cinerem > cendre | ✗ | 0/10 | 0/7 | – | ✗ | – | unrelated, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/2 | – | ✗ | – | substituted_chars, extra_chars |
-| calidum > chaut | ✗ | 0/16 | 0/2 | – | ✗ | – | quantity, stress |
+| calidum > chaut | ✗ | 0/16 | 0/2 | – | ✗ | – | stress, quantity |
 
 ## cantare > chanter (2016_externe_phon_a)
 
