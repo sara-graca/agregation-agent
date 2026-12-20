@@ -195,3 +195,34 @@ PROMPTS["react-period-write"] = {
         .replace("- XIIIe s. : [sęnte̥]. Ouverture (en langue populaire ; au XVIe s. en langue savante).\n", "")),
     "user": PROMPTS["react-period-ex"]["user"],
 }
+
+# react-period-apply (Loop 5): react-period + start_derivation, apply_rule and submit. The model
+# only chooses the Latin form and the rules; the code checks the conditions, writes the forms
+# and keeps the steps (tools/derivation.py). No example, as in react-period.
+PROMPTS["react-period-apply"] = {
+    "system": PROMPTS["react-period"]["system"]
+    .replace("- rules_in_period(date_from, date_to) :",
+             "- start_derivation(form) : fixe la forme latine, copiée exactement parmi les analyses de latin_form. "
+             "Elle devient la forme actuelle.\n- rules_in_period(date_from, date_to) :")
+    .replace("- submit_answer(...) : rend la réponse finale. Appelle-le une seule fois, quand la dérivation est complète.",
+             "- apply_rule(rule_id, explanation) : applique une règle à la forme actuelle. L'outil vérifie les conditions : "
+             "si elles sont remplies, il écrit la nouvelle forme et enregistre l'étape ; sinon, il refuse et dit pourquoi, "
+             "et rien ne change.\n"
+             "- submit() : termine. La réponse est la liste des étapes enregistrées. Appelle-le une seule fois, quand la "
+             "dérivation est complète.")
+    .replace("1. Commence par latin_form et fixe la forme latine. L'outil peut se tromper : tu restes juge.",
+             "1. Commence par latin_form, choisis la bonne analyse et fixe-la avec start_derivation.")
+    .replace("si oui, c'est une étape : note la nouvelle forme et passe à la suite. Une étape par changement,",
+             "si oui, appelle apply_rule avec l'id de la règle et une phrase qui explique pourquoi elle s'applique ; "
+             "la forme renvoyée devient la forme actuelle. Si l'outil refuse, lis la raison et choisis une autre règle. "
+             "Une règle par appel,")
+    .replace("3. Les règles peuvent se tromper ou ne pas tout couvrir : tu restes juge.\n4. Rends la réponse avec submit_answer.",
+             "3. Termine avec submit."),
+    "user": """Retrace l'évolution phonétique du latin au français moderne : {etymon} > {french}.
+
+« {french} » est la forme du mot telle qu'elle apparaît dans un texte d'ancien français : si le mot a changé depuis, ce n'est qu'une étape. Poursuis l'évolution jusqu'à la prononciation du mot en français contemporain.
+
+1. Fixe la forme latine de l'étymon (latin_form, puis start_derivation).
+2. Parcours les règles dans l'ordre chronologique ; pour chaque règle qui s'applique, appelle apply_rule.
+3. Quand le mot a atteint sa prononciation en français contemporain, termine avec submit.""",
+}

@@ -9,6 +9,8 @@ The graph (print it with `python -m src.agent`):
     model  one call to the model (client.py), with the tools of the config
     tools  runs the tools it asked for; submit_answer is checked against OUTPUT_SCHEMA and,
            if something is missing, the problem is sent back to the model
+           With the tool apply_rule (Loop 5), the code keeps the derivation (tools/derivation.py):
+           submit, without arguments, replaces submit_answer and returns the steps saved.
     nudge  reminds the model to use the tools and to answer with submit_answer
     The word stops after max_turns model calls without an accepted answer.
 
@@ -35,6 +37,7 @@ from .client import HTTPError, call
 from .schema import OUTPUT_SCHEMA
 from .tools.latin import latin_form
 from .tools.check import check_step
+from .tools.derivation import Derivation
 from .tools.rules import BY_ID, rules_in_period
 
 
@@ -68,6 +71,14 @@ TOOLS = [
         {"current_form": {"type": "string", "description": "the whole current form, e.g. [kantā́rĕ]"},
          "rule_id": {"type": "string", "description": "the id of the rule to apply (from rules_in_period)"}},
         ["current_form", "rule_id"]),
+    _fn("start_derivation", "Choose the Latin form: one of the readings returned by latin_form, copied exactly. It becomes the current form. Call it once, before apply_rule.",
+        {"form": {"type": "string", "description": "one of the readings of latin_form, e.g. [kantā́rĕ]"}}, ["form"]),
+    _fn("apply_rule", "Apply one rule to the current form. The tool checks the rule's conditions: if they are met, it writes the new form, saves the step (dated by the rule) and returns the new form; if not, it refuses, says why, and nothing changes.",
+        {"rule_id": {"type": "string", "description": "the id of the rule (from rules_in_period)"},
+         "explanation": {"type": "string", "description": "why the rule applies to the current form, in one sentence"}},
+        ["rule_id", "explanation"]),
+    _fn("submit", "End the derivation: the answer is the list of steps saved by apply_rule. Call it once, when the derivation is complete.",
+        {}, []),
     _fn("submit_answer", "Give the final answer. Call it once, when the derivation is complete.",
         _submit_properties(), OUTPUT_SCHEMA["required"]),
 ]
@@ -77,6 +88,7 @@ FUNCTIONS = {
     "rules_in_period": lambda a: rules_in_period(a["date_from"], a["date_to"]),
     "check_step": lambda a: check_step(a["previous_form"], a["new_form"], a.get("rule_id", "")),
     "write_form": None,  # needs the model: built in build_graph (_writer)
+    "start_derivation": None, "apply_rule": None, "submit": None,  # one Derivation per word: build_graph
 }
 
 WRITER_SYSTEM = ("Tu es un spécialiste de phonétique historique du français, préparant l'agrégation. "
@@ -165,12 +177,16 @@ def _call_with_retry(retries: int, wait: float, **kw) -> dict:
 
 def select_tools(tool_names=None) -> tuple:
     """The tool specs to send and the functions allowed, for the tools named in the config
-    (None = all). submit_answer is always included."""
+    (None = all). submit_answer is always included, except with apply_rule (submit replaces it)."""
     unknown = set(tool_names or []) - set(FUNCTIONS)
     if unknown:
         raise ValueError(f"unknown tools in the config: {sorted(unknown)}; available: {sorted(FUNCTIONS)}")
-    names = set(FUNCTIONS) if tool_names is None else set(tool_names)
-    specs = [t for t in TOOLS if t["function"]["name"] in names or t["function"]["name"] == "submit_answer"]
+    loop5 = {"start_derivation", "apply_rule", "submit"}
+    names = set(FUNCTIONS) - loop5 if tool_names is None else set(tool_names)
+    if names & loop5 and not loop5 | {"latin_form"} <= names:
+        raise ValueError(f"these tools go together: {sorted(loop5 | {'latin_form'})}")
+    sent = names if "submit" in names else names | {"submit_answer"}
+    specs = [t for t in TOOLS if t["function"]["name"] in sent]
     return specs, {n: f for n, f in FUNCTIONS.items() if n in names}
 
 
@@ -185,8 +201,13 @@ class State(TypedDict):
 
 def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: dict,
                 max_turns: int = 15, turn_sleep: float = 0,
-                call_retries: int = 5, tool_names: list = None):
+                call_retries: int = 5, tool_names: list = None, derivation: Derivation = None):
     tools, functions = select_tools(tool_names)
+    end_tool = "submit" if "submit" in functions else "submit_answer"
+    if end_tool == "submit":
+        derivation = derivation or Derivation()
+        functions.update(latin_form=derivation.latin_form, start_derivation=derivation.start,
+                         apply_rule=derivation.apply, submit=derivation.submit)
     if "write_form" in functions:
         def ask_writer(msgs, schema):
             params = dict(extra or {})
@@ -198,6 +219,7 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
             print(" done", flush=True)
             return r["content"] or ""
         functions["write_form"] = _writer(ask_writer)
+
     def model_node(state: State) -> dict:
         turn = state["turns"] + 1
         if turn > 1 and turn_sleep:
@@ -227,7 +249,7 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
         for c in state["pending"]:
             try:
                 args = json.loads(c["arguments"] or "{}")
-                if c["name"] == "submit_answer":
+                if c["name"] == "submit_answer" and end_tool == "submit_answer":
                     args = _number_steps(args)
                     problem = _check_answer(args)
                     print(f"      submit_answer -> {problem or 'accepted'}", flush=True)
@@ -237,14 +259,18 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
                     out = {"error": f"invalid answer: {problem}. Fix it and call submit_answer again."}
                 elif c["name"] in functions:
                     out = functions[c["name"]](args)
+                    if c["name"] == "submit" and "error" not in out:
+                        print(f"      submit -> {len(derivation.steps)} steps", flush=True)
+                        return {"prediction": derivation.answer(), "pending": [],
+                                "trace": [{"turn": state["turns"], "results": results + [{"id": c["id"], "output": out}]}]}
                 else:  # a tool that does not exist, or was not given in this config
-                    out = {"error": f"unknown tool '{c['name']}'; available: {sorted(set(functions) | {"submit_answer"})}"}
+                    out = {"error": f"unknown tool '{c['name']}'; available: {sorted(set(functions) | {end_tool})}"}
             except Exception as ex:  # bad JSON arguments, tool crash: tell the model
                 out = {"error": f"{type(ex).__name__}: {ex}"}
             results.append({"id": c["id"], "output": out})
             if isinstance(out, dict) and "_writer_text" in out:
                 out = {k: v for k, v in out.items() if k != "_writer_text"}
-            size = len(out) if isinstance(out, list) else ("error" if "error" in out else "ok")
+            size = len(out) if isinstance(out, list) else ("error" if "error" in out else out.get("status", "ok"))
             print(f"      {c['name']}({c['arguments'][:100]}) -> {size}", flush=True)
             tool_messages.append({"role": "tool", "tool_call_id": c["id"],
                                   "content": json.dumps(out, ensure_ascii=False)})
@@ -252,7 +278,7 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
                 "trace": [{"turn": state["turns"], "results": results}]}
 
     def nudge_node(state: State) -> dict:
-        return {"messages": [{"role": "user", "content": f"Utilise les outils ; termine avec submit_answer."}]}
+        return {"messages": [{"role": "user", "content": f"Utilise les outils ; termine avec {end_tool}."}]}
 
     def after_model(state: State) -> str:
         if state["pending"]:
@@ -282,8 +308,9 @@ def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
     """Runs the graph for one word. Returns {prediction, trace, usage, turns, finish}.
     Each model call is retried up to call_retries times (waits 30 s or turn_sleep,
     doubling each time); only then is the error raised (run.py retries the whole word)."""
+    derivation = Derivation() if "apply_rule" in (tool_names or []) else None
     graph = build_graph(model, base_url, api_key, stream, extra, max_turns, turn_sleep,
-                        call_retries, tool_names)
+                        call_retries, tool_names, derivation)
     start = {"messages": list(messages), "trace": [], "turns": 0,
              "usage": {"prompt_tokens": 0, "completion_tokens": 0},
              "pending": [], "prediction": None}
@@ -302,6 +329,9 @@ def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
         finish = "submitted"
     else:
         finish = "max_turns"
+        if derivation is not None and derivation.steps:   # never submitted: keep the steps saved so far
+            final["prediction"] = derivation.answer()
+            finish = "max_turns_saved"
     return {"prediction": final["prediction"], "trace": trace, "usage": final["usage"],
             "turns": final["turns"], "finish": finish}
 
