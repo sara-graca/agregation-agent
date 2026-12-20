@@ -11,7 +11,8 @@ After the runs, <split>_summary.md gives the scores of every run with their aver
 
 The config (see configs/) says which provider, model and prompt to use, and where
 to save: runs/<output>/<name>/, where output is "baselines", "simple_model"
-(plain model, prompt and conversion experiments) or "agent".
+(plain model, prompt and conversion experiments), "loop1" to "loop6" (the ReAct loops,
+numbered as in the report) or "workflow" (the workflow by century).
 That folder gets:
     config.json                 copy of the config used, with the model and date
     <split>_responses.jsonl     everything the API returned, one line per word
@@ -56,7 +57,8 @@ from .schema import OUTPUT_SCHEMA
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = ROOT / "runs"
-OUTPUTS = ("baselines", "simple_model", "agent")
+AGENTS = ("loop1", "loop2", "loop3", "loop4", "loop5", "loop6", "workflow")   # loops numbered as in the report
+OUTPUTS = ("baselines", "simple_model") + AGENTS
 
 
 def output_dir(config: dict) -> Path:

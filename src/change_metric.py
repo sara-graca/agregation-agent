@@ -24,6 +24,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .evaluation import _parse_units, load_entries, load_runs
+from .run import OUTPUTS
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTHING, TIE, SEMI = "Ø", "͜", "̯"
@@ -155,7 +156,7 @@ def main():
     mean = lambda xs: sum(xs) / len(xs)
     rows = []
     for folder in sorted((ROOT / "runs").glob("*/*/")):
-        if folder.parent.name not in ("baselines", "simple_model", "agent"):
+        if folder.parent.name not in OUTPUTS:
             continue
         runs = [score_file(p, gold) for p in sorted(folder.glob(f"{split}_predictions*.json"))]
         runs = [r for r in runs if len(r) == len(gold)]      # complete runs only, as in comparison_dev.md

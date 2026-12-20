@@ -20,7 +20,7 @@ import json
 from collections import Counter
 
 from .rule_engine import SKIPPED, parse
-from .run import RUNS
+from .run import AGENTS, RUNS
 from .tools.derivation import refusal, run_rule
 from .tools.rules import BY_ID
 
@@ -106,10 +106,10 @@ def pct(n: int, total: int) -> str:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("configs", nargs="*", help="names in runs/agent (default: all the runs with apply_rule)")
+    ap.add_argument("configs", nargs="*", help="names of runs (default: all the runs with apply_rule)")
     ap.add_argument("--split", default="dev")
     args = ap.parse_args()
-    for folder in sorted((RUNS / "agent").glob("*/")):
+    for folder in [f for group in AGENTS for f in sorted((RUNS / group).glob("*/"))]:
         if args.configs and folder.name not in args.configs:
             continue
         outcomes, after, lost, words, loop4, tokens = Counter(), Counter(), Counter(), 0, False, 0

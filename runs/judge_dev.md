@@ -1,6 +1,6 @@
 # LLM-as-a-judge on the agents' steps (dev)
 
-Judge: Claude Opus 5.5, on the 1844 submitted steps of every run in `runs/agent/` (not the archive) and of the GPT-5 baseline (`runs/baselines/gpt5-v4/`).
+Judge: Claude Opus 5.5, on the 1844 submitted steps of every run in `runs/loop1/` to `runs/loop4/` and `runs/workflow/` (not the archive) and of the GPT-5 baseline (`runs/baselines/gpt5-v4/`).
 All verdicts, step by step: `judge_dev.csv`.
 
 | variation | config | runs | words | steps with a change | 1. change in the jury's steps | 2. and conditions met | 3. and applied right (= fully right) | fully right steps per word |

@@ -23,7 +23,7 @@ from .convert import convert_prediction
 from .evaluation import RUN_COLUMNS, load_runs, mean_and_range, run_number, score_entry
 from .prompts import build_messages
 from .providers import PROVIDERS
-from .run import OUTPUTS, ROOT, RUNS
+from .run import AGENTS, OUTPUTS, ROOT, RUNS
 from .schema import OUTPUT_SCHEMA
 
 CONFIGS = ROOT / "configs"
@@ -505,7 +505,7 @@ def best_agent(split: str = "dev") -> str:
     for label, folder in folders.items():
         recalls = [r["exact_recall"] for r in load_runs(folder, split) if r["exact_recall"] is not None]
         if recalls:
-            scored.append((folder.parent.name == "agent", sum(recalls) / len(recalls), label))
+            scored.append((folder.parent.name in AGENTS, sum(recalls) / len(recalls), label))
     return max(scored)[2] if scored else (next(iter(folders), None))
 
 
