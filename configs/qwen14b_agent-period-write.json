@@ -1,8 +1,8 @@
 {
   "name": "qwen14b_agent-period-write",
-  "based_on": "loop4/qwen8b_agent-period-write",
+  "based_on": "react/loop4/qwen8b_agent-period-write",
   "change": "same agent, bigger model: qwen3:14b instead of qwen3:8b",
-  "output": "loop4",
+  "output": "react/loop4",
   "provider": "kaggle",
   "model": "qwen3:14b",
   "prompt": "react-period-write",

@@ -155,9 +155,7 @@ def main():
     gold = load_entries(ROOT / f"data/dataset/phonetics/{split}.json")
     mean = lambda xs: sum(xs) / len(xs)
     rows = []
-    for folder in sorted((ROOT / "runs").glob("*/*/")):
-        if folder.parent.name not in OUTPUTS:
-            continue
+    for folder in [f for group in OUTPUTS for f in sorted((ROOT / "runs" / group).glob("*/"))]:
         runs = [score_file(p, gold) for p in sorted(folder.glob(f"{split}_predictions*.json"))]
         runs = [r for r in runs if len(r) == len(gold)]      # complete runs only, as in comparison_dev.md
         if not runs:

@@ -11,7 +11,7 @@ After the runs, <split>_summary.md gives the scores of every run with their aver
 
 The config (see configs/) says which provider, model and prompt to use, and where
 to save: runs/<output>/<name>/, where output is "baselines", "simple_model"
-(plain model, prompt and conversion experiments), "loop1" to "loop6" (the ReAct loops,
+(plain model, prompt and conversion experiments), "react/loop1" to "react/loop6" (the ReAct loops,
 numbered as in the report) or "workflow" (the workflow by century).
 That folder gets:
     config.json                 copy of the config used, with the model and date
@@ -57,7 +57,7 @@ from .schema import OUTPUT_SCHEMA
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = ROOT / "runs"
-AGENTS = ("loop1", "loop2", "loop3", "loop4", "loop5", "loop6", "workflow")   # loops numbered as in the report
+AGENTS = tuple(f"react/loop{n}" for n in range(1, 7)) + ("workflow",)   # loops numbered as in the report
 OUTPUTS = ("baselines", "simple_model") + AGENTS
 
 

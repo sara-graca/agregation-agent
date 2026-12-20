@@ -20,7 +20,7 @@ def main():
     args = ap.parse_args()
 
     rows = []
-    for rank, group in enumerate(OUTPUTS):  # baselines, simple_model, loop1, loop2...
+    for rank, group in enumerate(OUTPUTS):  # baselines, simple_model, react/loop1, react/loop2...
         for folder in (RUNS / group).glob("*/"):
             runs = load_runs(folder, args.split)
             if not runs:

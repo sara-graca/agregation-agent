@@ -505,7 +505,7 @@ def best_agent(split: str = "dev") -> str:
     for label, folder in folders.items():
         recalls = [r["exact_recall"] for r in load_runs(folder, split) if r["exact_recall"] is not None]
         if recalls:
-            scored.append((folder.parent.name in AGENTS, sum(recalls) / len(recalls), label))
+            scored.append((folder.parent.relative_to(RUNS).as_posix() in AGENTS, sum(recalls) / len(recalls), label))
     return max(scored)[2] if scored else (next(iter(folders), None))
 
 

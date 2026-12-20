@@ -2,7 +2,7 @@
   "name": "qwen8b_agent-latin",
   "based_on": "simple_model/qwen8b_ipa-conversion",
   "change": "agent with one tool, latin_form (prompt react-latin = v4 + the tool and the method)",
-  "output": "loop1",
+  "output": "react/loop1",
   "provider": "kaggle",
   "prompt": "react-latin",
   "agent": true,

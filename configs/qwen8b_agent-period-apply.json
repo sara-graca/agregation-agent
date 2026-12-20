@@ -1,8 +1,8 @@
 {
   "name": "qwen8b_agent-period-apply",
-  "based_on": "loop2/qwen8b_agent-period",
+  "based_on": "react/loop2/qwen8b_agent-period",
   "change": "Loop 5: new tools start_derivation, apply_rule and submit (tools/derivation.py). The model chooses the rules; the code of the heuristic checks their conditions and writes the forms (prompt react-period-apply); max_turns 15 -> 40 because each rule is one call",
-  "output": "loop5",
+  "output": "react/loop5",
   "provider": "kaggle",
   "prompt": "react-period-apply",
   "agent": true,

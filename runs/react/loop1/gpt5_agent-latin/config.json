@@ -1,8 +1,8 @@
 {
   "name": "gpt5_agent-latin",
-  "based_on": "loop1/qwen14b_agent-latin",
+  "based_on": "react/loop1/qwen14b_agent-latin",
   "change": "same agent, other model: GPT-5 (Azure) instead of qwen3:14b",
-  "output": "loop1",
+  "output": "react/loop1",
   "provider": "azure",
   "model": "gpt-5",
   "prompt": "react-latin",
