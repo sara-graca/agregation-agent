@@ -21,6 +21,7 @@ Method: see src/change_metric.py.
 | qwen8b_agent-period-ex | 3 | 0.01 | 0.06 | 0.14 (0.11–0.18) | 0.33 (0.22–0.49) |
 | qwen14b_agent-period-write | 1 | 0.01 | 0.04 | 0.13 | 0.30 |
 | qwen8b_agent-period-write | 1 | 0.01 | 0.02 | 0.20 | 0.29 |
+| gpt5_agent-period-apply | 1 | 0.44 | 0.46 | 0.81 | 0.87 |
 | qwen8b_agent-period-apply | 1 | 0.03 | 0.19 | 0.19 | 0.82 |
 | gpt5_agent-period-apply-rebuilt | 1 | 0.39 | 0.38 | 0.79 | 0.88 |
 | qwen8b_workflow-centuries | 1 | 0.01 | 0.02 | 0.19 | 0.53 |
