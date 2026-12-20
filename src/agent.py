@@ -327,7 +327,7 @@ def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
     """Runs the graph for one word. Returns {prediction, trace, usage, turns, finish}.
     Each model call is retried up to call_retries times (waits 30 s or turn_sleep,
     doubling each time); only then is the error raised (run.py retries the whole word)."""
-    derivation = Derivation() if "apply_rule" in (tool_names or []) else None
+    derivation = Derivation(rebuilt=context == "rebuilt") if "apply_rule" in (tool_names or []) else None
     if context not in ("full", "rebuilt") or (context == "rebuilt" and derivation is None):
         raise ValueError(f'"context": {context!r}: use "full", or "rebuilt" with the tool apply_rule')
     graph = build_graph(model, base_url, api_key, stream, extra, max_turns, turn_sleep,

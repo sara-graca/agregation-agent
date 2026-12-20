@@ -15,7 +15,9 @@ A rule that is older than one already applied is accepted, with a "warning".
 The conditions are those of the code of rule_engine.py.
 
 Loop 6 ("context": "rebuilt" in the config) uses the same tools, but the model does not see its
-past calls: at each turn, context() writes what it needs from the derivation kept here. save()
+past calls: at each turn, context() writes what it needs from the derivation kept here, with what
+is already done, what to do next and the last calls in one line each (without this, GPT-5 called
+latin_form and start_derivation again and again). The Latin form can then be fixed only once. save()
 writes the same information to a file, to follow a word (an interrupted word starts again).
 """
 
@@ -87,7 +89,8 @@ def refusal(rule_id: str, form: str) -> dict:
 
 
 class Derivation:
-    def __init__(self):
+    def __init__(self, rebuilt: bool = False):
+        self.rebuilt = rebuilt  # Loop 6
         self.readings = {}      # cleaned form -> (form, word asked), from latin_form
         self.latin = None       # the Latin form chosen
         self.etymon = ""
@@ -101,6 +104,7 @@ class Derivation:
         self.unchanged = []     # rules accepted that did not change the written form
         self.refused = {}       # rule id -> why, on the current form only
         self.last = []          # (call, answer) of the last turn, without the lists shown elsewhere
+        self.calls = []         # every call with its result, in one line
 
     # ----- tools -----
 
@@ -124,6 +128,9 @@ class Derivation:
             return {"error": "call latin_form first"}
         if self.steps:
             return {"error": "the derivation has already started", "current_form": show(self.word)}
+        if self.rebuilt and self.word is not None:
+            return {"error": "the Latin form is already fixed: apply a rule or look at the next period",
+                    "current_form": show(self.word)}
         found = self.readings.get(_clean(a["form"]))
         if found is None:
             return {"error": "this form is not one of the readings of latin_form; copy one of them exactly",
@@ -203,6 +210,19 @@ class Derivation:
         self.last = [(f"{name}({json.dumps(args, ensure_ascii=False)})",
                       "voir plus haut" if name in ("latin_form", "rules_in_period") and isinstance(out, list) else out)
                      for name, args, out in results]
+        self.calls += [self._one_line(*r) for r in results]
+
+    @staticmethod
+    def _one_line(name: str, args, out) -> str:
+        args = args if isinstance(args, dict) else {}
+        shown = ", ".join(str(v) for k, v in args.items() if k != "explanation")
+        if isinstance(out, list):
+            result = f"{len(out)} " + ("règles" if name == "rules_in_period" else "analyses")
+        else:
+            result = out.get("status") or "erreur"
+            if result == "applied":
+                result += f" {out['current_form']}"
+        return f"{name}({shown}) -> {result}"
 
     def context(self) -> str:
         """Where the derivation is now: all that the model sees besides the instructions."""
@@ -227,6 +247,10 @@ class Derivation:
             if self.refused:
                 lines.append("Règles refusées sur cette forme :")
                 lines += [f"- {rid} : {why}" for rid, why in self.refused.items()]
+        if self.calls:
+            lines += ["", "Tes derniers appels (du plus ancien au plus récent) :"]
+            lines += [f"- {c}" for c in self.calls[-5:]]
+            lines.append("")
         if self.periods:
             lines.append("Périodes déjà consultées : " + ", ".join(f"{a} à {b}" for a, b in self.periods))
         if self.rules is not None:
@@ -236,6 +260,16 @@ class Derivation:
             lines += ["", "Résultat du dernier appel :"]
             lines += [f"{call} -> {out if isinstance(out, str) else json.dumps(out, ensure_ascii=False)}"
                       for call, out in self.last]
+        lines += ["", "À faire maintenant :"]
+        if self.word is not None:
+            lines.append("La forme latine est déjà fixée : n'appelle plus latin_form ni start_derivation. "
+                         "Applique une règle de la liste ci-dessus ou, si plus aucune ne convient, demande la période "
+                         "suivante, jamais encore consultée. Quand toutes les périodes jusqu'au français moderne sont "
+                         "faites, appelle submit.")
+        elif self.analyses is not None:
+            lines.append("latin_form est fait : choisis une des analyses et appelle start_derivation.")
+        else:
+            lines.append("Appelle latin_form.")
         return "\n".join(lines)
 
     def save(self, path):
