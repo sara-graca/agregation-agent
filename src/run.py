@@ -34,6 +34,8 @@ Options a config can add (missing options are off):
     "agent": "stepwise"                   answer with the step-by-step agent (agent_steps.py):
                                           the code goes century by century through the rules
     "tools": ["latin_form"]               (agent only) the tools it gets; default all
+    "context": "rebuilt"                  (agent with apply_rule) the model sees the state of the derivation instead of
+                                          its past calls; the table of each word is saved in <split>_tables/
 """
 
 import argparse
@@ -159,7 +161,8 @@ def run_once(config: dict, split: str, run: int, args) -> None:
                     from .agent import solve  # loads pycollatinus: only when needed
                     res = solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
                                 config.get("max_turns", 15), config.get("turn_sleep", sleep),
-                                tool_names=config.get("tools"))
+                                tool_names=config.get("tools"), context=config.get("context", "full"),
+                                table_path=out_dir / f"{split}_tables{suffix(run)}" / f"{e['id']}.json")
                     rec.update(res, error=None if res["prediction"] else f"no answer ({res['finish']})")
                     if res["prediction"]:
                         break

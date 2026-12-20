@@ -1,4 +1,4 @@
-"""The tools of Loop 5: start_derivation, apply_rule and submit. The model only chooses the
+"""The tools of Loops 5 and 6: start_derivation, apply_rule and submit. The model only chooses the
 Latin form and the rules; the code checks each rule's conditions and writes the new form.
 
 One Derivation = one word. It remembers the word as segments (rule_engine.Seg), not as text:
@@ -13,15 +13,21 @@ apply_rule(rule_id, explanation) answers with a "status":
 A rule that is older than one already applied is accepted, with a "warning".
 
 The conditions are those of the code of rule_engine.py.
+
+Loop 6 ("context": "rebuilt" in the config) uses the same tools, but the model does not see its
+past calls: at each turn, context() writes what it needs from the derivation kept here. save()
+writes the same information to a file, to follow a word (an interrupted word starts again).
 """
 
 import difflib
+import json
 import unicodedata
+from pathlib import Path
 
 from .. import rule_engine as engine
 from .latin import latin_form
 from .rule_filter import can_apply
-from .rules import BY_ID, _year
+from .rules import BY_ID, _year, rules_in_period
 
 # k̮ and t̮ are written the same whether they come from k + e, i or from k + a: these rules need
 # the one before them in the same series (the rule engine gets this from its fixed order)
@@ -88,6 +94,13 @@ class Derivation:
         self.word = None        # the current form (segments)
         self.steps = []
         self.applied = []       # ids of the rules accepted, in order
+        # what Loop 6 shows besides the steps
+        self.analyses = None    # the last answer of latin_form, shown until start_derivation
+        self.periods = []       # periods already looked at, in order
+        self.rules = None       # the last list of rules, kept until another period is asked
+        self.unchanged = []     # rules accepted that did not change the written form
+        self.refused = {}       # rule id -> why, on the current form only
+        self.last = []          # (call, answer) of the last turn, without the lists shown elsewhere
 
     # ----- tools -----
 
@@ -96,6 +109,14 @@ class Derivation:
         for r in out if isinstance(out, list) else []:
             if r.get("latin_form"):
                 self.readings[_clean(r["latin_form"])] = (r["latin_form"], a["word"])
+        self.analyses = out
+        return out
+
+    def rules_in_period(self, a: dict) -> list:
+        out = rules_in_period(a["date_from"], a["date_to"])
+        self.rules = (a["date_from"], a["date_to"], out)
+        if self.rules[:2] not in self.periods:
+            self.periods.append(self.rules[:2])
         return out
 
     def start(self, a: dict) -> dict:
@@ -108,10 +129,20 @@ class Derivation:
             return {"error": "this form is not one of the readings of latin_form; copy one of them exactly",
                     "readings": [f for f, _ in self.readings.values()]}
         self.latin, self.etymon = found
-        self.word, self.applied = engine.parse(self.latin), []
+        self.word, self.applied, self.unchanged, self.refused = engine.parse(self.latin), [], [], {}
         return {"status": "started", "current_form": show(self.word)}
 
     def apply(self, a: dict) -> dict:
+        out = self._apply(a)
+        if out.get("status") == "refused":
+            self.refused[a["rule_id"]] = out["message"].split(" Conditions:")[0].removeprefix("refused: ")
+        elif out.get("status") == "applied":
+            self.refused = {}           # another form: a refused rule may now be possible
+        elif out.get("status") == "no_visible_change" and a["rule_id"] not in self.unchanged:
+            self.unchanged.append(a["rule_id"])
+        return out
+
+    def _apply(self, a: dict) -> dict:
         if self.word is None:
             return {"error": "call start_derivation first"}
         rule = BY_ID.get(a["rule_id"])
@@ -142,7 +173,7 @@ class Derivation:
             self.steps.append({
                 "step": len(self.steps) + 1, "date": rule["date_label"],
                 "period": {"start": start if start is not None else 0, "end": end if end is not None else start or 0},
-                "form": show(f), "explanation": f"{rule['name']} ({rid}) : {a.get('explanation', '')}"})
+                "form": show(f), "explanation": f"{rule['name']} ({rid}) : {a.get('explanation', '')}", "rule_id": rid})
         self.applied.append(rid)
         if changed:
             out.update(changed=_diff(before, self.word), current_form=show(self.word))
@@ -162,9 +193,63 @@ class Derivation:
         place = "" if k is None else {n - 1: "dernière", n - 2: "pénultième", n - 3: "antépénultième"}.get(k, "première")
         return {"latin_form": self.latin,
                 "accent_justification": f"accent sur la syllabe {place}, selon la quantité de la pénultième (latin_form)",
-                "steps": self.steps, "final_form": show(self.word) if self.steps else self.latin}
+                "steps": [{k: v for k, v in s.items() if k != "rule_id"} for s in self.steps],
+                "final_form": show(self.word) if self.steps else self.latin}
+
+    # ----- Loop 6 -----
+
+    def note_turn(self, results: list):
+        """Keeps the answers of the last turn: [(tool name, arguments, output)]."""
+        self.last = [(f"{name}({json.dumps(args, ensure_ascii=False)})",
+                      "voir plus haut" if name in ("latin_form", "rules_in_period") and isinstance(out, list) else out)
+                     for name, args, out in results]
+
+    def context(self) -> str:
+        """Where the derivation is now: all that the model sees besides the instructions."""
+        lines = ["=== ÉTAT ACTUEL ===",
+                 "(Tu ne vois pas tes appels précédents : tout ce qui compte est résumé ici.)"]
+        if self.word is None:
+            lines.append("Forme latine : pas encore fixée")
+            if self.analyses is not None:
+                lines.append("Analyses de latin_form : " + json.dumps(self.analyses, ensure_ascii=False))
+        else:
+            lines += [f"Mot latin : {self.etymon}   Forme de départ : {self.latin}", "", "Dérivation jusqu'ici :"]
+            before = self.latin
+            for s in self.steps:
+                lines.append(f"{s['step']}. {before} > {s['form']}   ({s['rule_id']}, {s['date']})")
+                before = s["form"]
+            if not self.steps:
+                lines.append("(aucune étape)")
+            lines += ["", f"Forme actuelle : {show(self.word)}   Dernière date atteinte : "
+                      + (self.steps[-1]["date"] if self.steps else "aucune")]
+            if self.unchanged:
+                lines.append("Règles acceptées sans changement visible : " + ", ".join(self.unchanged))
+            if self.refused:
+                lines.append("Règles refusées sur cette forme :")
+                lines += [f"- {rid} : {why}" for rid, why in self.refused.items()]
+        if self.periods:
+            lines.append("Périodes déjà consultées : " + ", ".join(f"{a} à {b}" for a, b in self.periods))
+        if self.rules is not None:
+            a, b, found = self.rules
+            lines += ["", f"Règles de la période {a} à {b} :", json.dumps(found, ensure_ascii=False)]
+        if self.last:
+            lines += ["", "Résultat du dernier appel :"]
+            lines += [f"{call} -> {out if isinstance(out, str) else json.dumps(out, ensure_ascii=False)}"
+                      for call, out in self.last]
+        return "\n".join(lines)
+
+    def save(self, path):
+        """The derivation table as a JSON file, rewritten after each turn."""
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({
+            "etymon": self.etymon, "latin_form": self.latin, "steps": self.steps,
+            "current_form": show(self.word) if self.word is not None else None,
+            "rules_applied": self.applied, "rules_without_visible_change": self.unchanged,
+            "refused_on_current_form": self.refused, "periods_seen": self.periods,
+        }, ensure_ascii=False, indent=2), encoding="utf-8")
 
     def submit(self, a: dict) -> dict:
         if self.word is None:
             return {"error": "call latin_form, then start_derivation, first"}
-        return {"status": "submitted", "steps": self.steps}
+        return {"status": "submitted", "steps": self.answer()["steps"]}

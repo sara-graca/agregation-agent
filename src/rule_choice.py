@@ -1,4 +1,4 @@
-"""How well the model chooses the rules: refusal rate and recovery rate of apply_rule (Loop 5).
+"""How well the model chooses the rules: refusal rate and recovery rate of apply_rule (Loops 5 and 6).
 
     python -m src.rule_choice                              every run on dev that used apply_rule
     python -m src.rule_choice qwen8b_agent-period-write    Loop 4: the rules given to write_form,
@@ -9,6 +9,8 @@ Recovery rate  after a refusal, the next call made in a LATER turn (the model ha
                refusal): another valid rule (= recovered), another refused rule, the same rule
                again, or no other call (gave up). A refused call followed by the same rule is
                never a recovery, even if it is accepted the second time.
+Lost turns     the same period asked again, and a rule refused again on the same form (does the
+               model forget what it did?).
 For Loop 4, only the written form is known, not the word's history (Latin lengths no longer
 written, origin of a sound), so its refusal rate is approximate. No recovery rate: nothing was refused.
 """
@@ -74,6 +76,30 @@ def recovery(calls: list) -> Counter:
     return after
 
 
+def lost_turns(rec: dict) -> Counter:
+    out, periods, refused = Counter(), set(), set()
+    for t in rec.get("trace") or []:
+        results = {r["id"]: r["output"] for r in t.get("results") or []}
+        for c in t.get("tool_calls") or []:
+            try:
+                args = json.loads(c["arguments"] or "{}")
+            except json.JSONDecodeError:
+                continue
+            if c["name"] == "rules_in_period":
+                period = (args.get("date_from"), args.get("date_to"))
+                out["period calls"] += 1
+                out["same period again"] += period in periods
+                periods.add(period)
+            elif c["name"] == "apply_rule":
+                status = (results.get(c["id"]) or {}).get("status")
+                if status == "refused":
+                    out["refused again"] += args["rule_id"] in refused
+                    refused.add(args["rule_id"])
+                elif status == "applied":
+                    refused.clear()
+    return out
+
+
 def pct(n: int, total: int) -> str:
     return f"{n}/{total} ({100 * n / total:.0f}%)" if total else "-"
 
@@ -86,7 +112,7 @@ def main():
     for folder in sorted((RUNS / "agent").glob("*/")):
         if args.configs and folder.name not in args.configs:
             continue
-        outcomes, after, words, loop4 = Counter(), Counter(), 0, False
+        outcomes, after, lost, words, loop4, tokens = Counter(), Counter(), Counter(), 0, False, 0
         for path in sorted(folder.glob(f"{args.split}_responses*.jsonl")):
             recs = {r["id"]: r for r in map(json.loads, path.read_text(encoding="utf-8").splitlines())}
             for rec in recs.values():     # the last answer of each word, as in run.py
@@ -95,6 +121,8 @@ def main():
                     loop4 = True
                 calls = calls_of(rec)
                 words += 1
+                lost.update(lost_turns(rec))
+                tokens += (rec.get("usage") or {}).get("prompt_tokens") or 0
                 outcomes.update(o for _, _, o in calls)
                 after.update(recovery(calls))
         if not outcomes or (loop4 and not args.configs):
@@ -110,6 +138,9 @@ def main():
         if not loop4:
             print(f"  recovery rate: {pct(after['valid rule'], refused)}"
                   f"  [{', '.join(f'{k} {v}' for k, v in after.most_common()) or 'no refusal'}]")
+            print(f"  lost turns: same period again {pct(lost['same period again'], lost['period calls'])},"
+                  f" rule refused again on the same form {lost['refused again']}")
+            print(f"  tokens read per word: {tokens / words / 1000:.1f}k")
 
 
 if __name__ == "__main__":

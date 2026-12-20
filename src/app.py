@@ -268,7 +268,7 @@ def solve_word(config: dict, etymon: str, french: str) -> dict:
         from .agent import solve
         rec.update(solve(messages, model, prov["base_url"], api_key, prov["stream"], extra,
                          config.get("max_turns", 15), config.get("turn_sleep", sleep),
-                         tool_names=config.get("tools")))
+                         tool_names=config.get("tools"), context=config.get("context", "full")))
     else:
         from .client import call
         res = call(model, prov["base_url"], messages, OUTPUT_SCHEMA, api_key, stream=prov["stream"], extra=extra)

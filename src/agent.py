@@ -23,6 +23,8 @@ Used by run.py when a config has "agent": true. Optional config keys:
                            default: all of them. Lets each tool's effect be measured.
     "max_turns": 15        model calls allowed for one word
     "turn_sleep": <s>      pause between two model calls (default: the provider's "sleep")
+    "context": "rebuilt"   (only with apply_rule) Loop 6: each turn, the model sees the instructions
+                           and the state of the derivation, not its past calls (default: "full")
 """
 
 import copy
@@ -201,12 +203,13 @@ class State(TypedDict):
 
 def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: dict,
                 max_turns: int = 15, turn_sleep: float = 0,
-                call_retries: int = 5, tool_names: list = None, derivation: Derivation = None):
+                call_retries: int = 5, tool_names: list = None, derivation: Derivation = None,
+                rebuilt: bool = False, table_path=None):
     tools, functions = select_tools(tool_names)
     end_tool = "submit" if "submit" in functions else "submit_answer"
     if end_tool == "submit":
         derivation = derivation or Derivation()
-        functions.update(latin_form=derivation.latin_form, start_derivation=derivation.start,
+        functions.update(latin_form=derivation.latin_form, rules_in_period=derivation.rules_in_period, start_derivation=derivation.start,
                          apply_rule=derivation.apply, submit=derivation.submit)
     if "write_form" in functions:
         def ask_writer(msgs, schema):
@@ -224,10 +227,15 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
         turn = state["turns"] + 1
         if turn > 1 and turn_sleep:
             time.sleep(turn_sleep)
+        messages, seen = state["messages"], {}
+        if rebuilt:   # Loop 6: the first two messages (instructions, word) + the state
+            now = derivation.context()
+            messages = [messages[0], {**messages[1], "content": messages[1]["content"] + "\n\n" + now}]
+            seen = {"user": now}      # kept in the trace
         print(f"    turn {turn}: waiting for the model...", end="", flush=True)
         t0 = time.time()
         res = _call_with_retry(call_retries, max(turn_sleep, 30), model=model, base_url=base_url,
-                               messages=state["messages"], schema=None, api_key=api_key, stream=stream,
+                               messages=messages, schema=None, api_key=api_key, stream=stream,
                                extra=extra, tools=tools, tool_choice="required")
         usage = res.get("usage") or {}
         print(f" {time.time() - t0:.0f} s, {usage.get('prompt_tokens', '?')} tokens in, "
@@ -241,12 +249,13 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
             answer = {"role": "assistant", "content": res["content"] or ""}
         return {"messages": [answer], "turns": turn, "pending": res["tool_calls"],
                 "usage": {k: state["usage"][k] + (usage.get(k) or 0) for k in state["usage"]},
-                "trace": [{"turn": turn, "content": res["content"], "reasoning": res["reasoning"],
+                "trace": [{"turn": turn, **seen, "content": res["content"], "reasoning": res["reasoning"],
                            "tool_calls": res["tool_calls"], "finish_reason": res["finish_reason"]}]}
 
     def tools_node(state: State) -> dict:
-        tool_messages, results = [], []
+        tool_messages, results, noted = [], [], []
         for c in state["pending"]:
+            args = c["arguments"]
             try:
                 args = json.loads(c["arguments"] or "{}")
                 if c["name"] == "submit_answer" and end_tool == "submit_answer":
@@ -261,6 +270,8 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
                     out = functions[c["name"]](args)
                     if c["name"] == "submit" and "error" not in out:
                         print(f"      submit -> {len(derivation.steps)} steps", flush=True)
+                        if rebuilt and table_path:
+                            derivation.save(table_path)
                         return {"prediction": derivation.answer(), "pending": [],
                                 "trace": [{"turn": state["turns"], "results": results + [{"id": c["id"], "output": out}]}]}
                 else:  # a tool that does not exist, or was not given in this config
@@ -268,16 +279,23 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
             except Exception as ex:  # bad JSON arguments, tool crash: tell the model
                 out = {"error": f"{type(ex).__name__}: {ex}"}
             results.append({"id": c["id"], "output": out})
+            noted.append((c["name"], args, out))
             if isinstance(out, dict) and "_writer_text" in out:
                 out = {k: v for k, v in out.items() if k != "_writer_text"}
             size = len(out) if isinstance(out, list) else ("error" if "error" in out else out.get("status", "ok"))
             print(f"      {c['name']}({c['arguments'][:100]}) -> {size}", flush=True)
             tool_messages.append({"role": "tool", "tool_call_id": c["id"],
                                   "content": json.dumps(out, ensure_ascii=False)})
+        if rebuilt:
+            derivation.note_turn(noted)
+            if table_path:
+                derivation.save(table_path)
         return {"messages": tool_messages, "pending": [],
                 "trace": [{"turn": state["turns"], "results": results}]}
 
     def nudge_node(state: State) -> dict:
+        if rebuilt:
+            derivation.last = [("(aucun outil appelé)", f"Utilise les outils ; termine avec {end_tool}.")]
         return {"messages": [{"role": "user", "content": f"Utilise les outils ; termine avec {end_tool}."}]}
 
     def after_model(state: State) -> str:
@@ -304,13 +322,16 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
 
 def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
           extra: dict, max_turns: int = 15, turn_sleep: float = 0,
-          call_retries: int = 5, tool_names: list = None) -> dict:
+          call_retries: int = 5, tool_names: list = None,
+          context: str = "full", table_path=None) -> dict:
     """Runs the graph for one word. Returns {prediction, trace, usage, turns, finish}.
     Each model call is retried up to call_retries times (waits 30 s or turn_sleep,
     doubling each time); only then is the error raised (run.py retries the whole word)."""
     derivation = Derivation() if "apply_rule" in (tool_names or []) else None
+    if context not in ("full", "rebuilt") or (context == "rebuilt" and derivation is None):
+        raise ValueError(f'"context": {context!r}: use "full", or "rebuilt" with the tool apply_rule')
     graph = build_graph(model, base_url, api_key, stream, extra, max_turns, turn_sleep,
-                        call_retries, tool_names, derivation)
+                        call_retries, tool_names, derivation, context == "rebuilt", table_path)
     start = {"messages": list(messages), "trace": [], "turns": 0,
              "usage": {"prompt_tokens": 0, "completion_tokens": 0},
              "pending": [], "prediction": None}
