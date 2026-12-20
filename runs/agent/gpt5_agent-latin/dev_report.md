@@ -1,6 +1,6 @@
 # gpt5_agent-latin — dev
 
-Model `gpt-5`, prompt `react-latin`, last run 2026-12-18T21:57:05+00:00.
+Model `gpt-5`, prompt `react-latin`, last run 2026-12-19T22:19:34+00:00.
 
 Change from `agent/qwen14b_agent-latin`: same agent, other model: GPT-5 (Azure) instead of qwen3:14b
 
@@ -25,7 +25,7 @@ Errors (number of model steps with each tag): substituted_chars 28, missing_char
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 0/13 | 0/7 | – | ✗ | – | missing_chars, stress, substituted_chars |
 | bonitate > bonté | ✓ | 0/15 | 0/4 | – | ✗ | – | diacritic, missing_chars |
-| pugnos > poinz | ✓ | 0/17 | 0/8 | – | ✗ | – | stress, substituted_chars, unrelated |
+| pugnos > poinz | ✓ | 0/17 | 0/8 | – | ✗ | – | substituted_chars, stress, unrelated |
 | regem > rei | ✓ | 1/11 | 1/6 | – | ✗ | 0.00 | substituted_chars, stress, wrong_date |
 | peccatos > pechiez | ✗ | 0/24 | 0/9 | – | ✗ | – | missing_chars, substituted_chars, unrelated |
 | cinerem > cendre | ✗ | 0/10 | 0/12 | – | ✗ | – | substituted_chars, diacritic, stress |
