@@ -1,6 +1,6 @@
 # LLM-as-a-judge on the agents' steps (dev)
 
-Judge: Claude Opus 5.5, on the 2018 submitted steps of every run in `runs/react/loop1/` to `runs/react/loop4/` and `runs/workflow/` (not the archive) and of the GPT-5 baseline (`runs/baselines/gpt5-v4/`).
+Judge: Claude Opus 5.5, on the 1851 submitted steps of every run in `runs/react/loop1/` to `runs/react/loop4/` and `runs/workflow/` (not the archive) and of the GPT-5 baseline (`runs/baselines/gpt5-v4/`).
 All verdicts, step by step: `judge_dev.csv`.
 
 | variation | config | runs | words | steps with a change | 1. change in the jury's steps | 2. and conditions met | 3. and applied right (= fully right) | fully right steps per word |
@@ -11,7 +11,6 @@ All verdicts, step by step: `judge_dev.csv`.
 | 8B, + writer | qwen8b_agent-period-write | 1 | 8 | 49 | 18 (37%) | 12 (24%) | **6 (12%)** | 0.8 |
 | 8B, workflow by century | qwen8b_workflow-centuries | 1 | 8 | 48 | 26 (54%) | 23 (48%) | **20 (42%)** | 2.5 |
 | 14B, Latin tool | qwen14b_agent-latin | 3 | 24 | 88 | 50 (57%) | 42 (48%) | **28 (32%)** | 1.2 |
-| 14B, + rule tools and example | qwen14b_agent-latin-rules-ex | 3 | 24 | 142 | 50 (35%) | 44 (31%) | **32 (23%)** | 1.3 |
 | 14B, + `rules_in_period` only | qwen14b_agent-period | 3 | 24 | 126 | 40 (32%) | 30 (24%) | **18 (14%)** | 0.8 |
 | 14B, + example | qwen14b_agent-period-ex | 3 | 24 | 127 | 25 (20%) | 21 (17%) | **13 (10%)** | 0.5 |
 | 14B, + writer | qwen14b_agent-period-write | 1 | 8 | 38 | 9 (24%) | 9 (24%) | **7 (18%)** | 0.9 |
