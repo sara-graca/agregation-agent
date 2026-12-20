@@ -1,6 +1,6 @@
 # qwen8b_agent-period-apply-rebuilt — dev
 
-Model `qwen3:8b`, prompt `react-period-apply`, last run 2026-12-20T14:55:46+00:00.
+Model `qwen3:8b`, prompt `react-period-apply`, last run 2026-12-20T23:56:03+00:00.
 
 Change from `react/loop5/qwen8b_agent-period-apply`: Loop 6: same tools, prompt and max_turns as Loop 5, but the context is rebuilt at each turn from the derivation table (steps, current form, refused rules, periods seen, last list of rules) instead of growing with every past call
 
@@ -28,7 +28,7 @@ Errors (number of model steps with each tag): missing_chars 12, diacritic 9, ext
 | pugnos > poinz | ✓ | 0/17 | 0/2 | – | ✗ | – | missing_chars |
 | regem > rei | ✓ | 1/11 | 1/2 | – | ✗ | 1.00 | missing_chars |
 | peccatos > pechiez | ✓ | 0/24 | 0/6 | – | ✗ | – | diacritic, substituted_chars, extra_chars |
-| cinerem > cendre | ✗ | 0/10 | 0/6 | – | ✗ | – | missing_chars, extra_chars, substituted_chars |
+| cinerem > cendre | ✗ | 0/10 | 0/6 | – | ✗ | – | extra_chars, missing_chars, substituted_chars |
 | meliorem > meillor | ✗ | 0/12 | 0/2 | – | ✗ | – | substituted_chars, missing_chars |
 | calidum > chaut | ✗ | 0/16 | 0/0 | – | ✗ | – | – |
 

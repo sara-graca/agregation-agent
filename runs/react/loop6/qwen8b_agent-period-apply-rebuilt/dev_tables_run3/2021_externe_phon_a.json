@@ -1,0 +1,61 @@
+{
+  "etymon": "cinerem",
+  "latin_form": "[kĭ́nĕrĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[kĭ́nĕrĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : La consonne finale -m de 'cinerem' est supprimée car c'est un polysyllabe (cinerem) et la règle s'applique aux -m finals des polysyllabes.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[kĭ́nęrę]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle pénultième ĕ est remplacée par ę selon le bouleversement vocalique boulev_voc_e_o, applicable à toutes les positions.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 3,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[kĭ́nęr]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale e atone est amuïssee et supprimée sous l'influence de la règle d'amuïssement de la voyelle finale (VIIe s.).",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[kĭ́nęr]",
+  "rules_applied": [
+    "amuis_m_final",
+    "boulev_voc_e_o",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      500
+    ],
+    [
+      500,
+      1000
+    ]
+  ]
+}

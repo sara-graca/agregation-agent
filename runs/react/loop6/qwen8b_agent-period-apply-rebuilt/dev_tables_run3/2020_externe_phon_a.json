@@ -1,0 +1,71 @@
+{
+  "etymon": "peccatos",
+  "latin_form": "[pekkā́tōs]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[pekkáętōs]",
+      "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle longue 'a' (ā) est tonique et non précédée de consonne palatale, donc elle subit la diphtongaison spontanée en 'áa'.",
+      "rule_id": "diph_fr_a"
+    },
+    {
+      "step": 2,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[pekkáęts]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale atone 'ō' (non 'a') est amuïsse et disparaît, conformément aux conditions de la règle.",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 3,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[pekkáęt]",
+      "explanation": "amuïssement de la consonne finale (s_final) : Le 's' final est amuï et disparaît.",
+      "rule_id": "s_final"
+    }
+  ],
+  "current_form": "[pekkáęt]",
+  "rules_applied": [
+    "diph_fr_a",
+    "amuis_fin",
+    "s_final"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {
+    "t_final_apres_C": "the conditions are not met in [pekkáęt]."
+  },
+  "periods_seen": [
+    [
+      -100,
+      500
+    ],
+    [
+      500,
+      1000
+    ],
+    [
+      1000,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ]
+  ]
+}

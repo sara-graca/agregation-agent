@@ -1,0 +1,121 @@
+{
+  "etymon": "cantare",
+  "latin_form": "[kantā́rĕ]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[k̮antā́rĕ]",
+      "explanation": "palatalisation (palat_ka) : Le 'k' initial devant 'a' en position forte (initiale) subit une palatalisation en 'k̮' selon la règle palat_ka.",
+      "rule_id": "palat_ka"
+    },
+    {
+      "step": 2,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t̮antā́rĕ]",
+      "explanation": "dentalisation (dental_ka) : Le 'k̮' issu de k + a subit une dentalisation en 't̮' selon la règle dental_ka.",
+      "rule_id": "dental_ka"
+    },
+    {
+      "step": 3,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t͜šantā́rĕ]",
+      "explanation": "assibilation (assib_ka) : Le 't̮' issu de k + a subit une assibilation en 't͜š' selon la règle assib_ka.",
+      "rule_id": "assib_ka"
+    },
+    {
+      "step": 4,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[t͜šantáęrĕ]",
+      "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle 'ā́' est tonique libre et non précédée de consonne palatale, donc elle subit la diphtongaison spontanée en 'áa' (VIe s.).",
+      "rule_id": "diph_fr_a"
+    },
+    {
+      "step": 5,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšantáęrĕ]",
+      "explanation": "dépalatalisation (depal) : Les consonnes palatalisées t͜š sont dépalatalisées en tš sous l'influence de la dépalatalisation VIIe s.",
+      "rule_id": "depal"
+    },
+    {
+      "step": 6,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšantę́rĕ]",
+      "explanation": "monophtongaison (monoph_ae) : La diphtongue issue de a tonique libre (áę) est monophtongisée en ę̄́ sous l'influence de la monophtongaison VIIe s.",
+      "rule_id": "monoph_ae"
+    },
+    {
+      "step": 7,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšantę́r]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale -e (atone) est amuiisée en e̥ sous l'influence de la règle de l'amuïssement VIIe s.",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[tšantę́r]",
+  "rules_applied": [
+    "palat_ka",
+    "dental_ka",
+    "assib_ka",
+    "diph_fr_a",
+    "depal",
+    "monoph_ae",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ]
+  ]
+}

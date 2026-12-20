@@ -1,0 +1,104 @@
+{
+  "etymon": "bonitas",
+  "latin_form": "[bŏ́nĭtās]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "entre le Ier s. av. J.-C. et le Ve s.",
+      "period": {
+        "start": -100,
+        "end": 499
+      },
+      "form": "[bŏ́ntās]",
+      "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La voyelle pénultième atone (i) de [bŏ́nĭtās] est supprimée selon la syncope pen entre n et consonne (t) dans le Ier s.",
+      "rule_id": "syncope_pen"
+    }
+  ],
+  "current_form": "[bŏ́ntās]",
+  "rules_applied": [
+    "syncope_pen"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {
+    "syncope_pen": "the conditions are not met in [bŏ́ntās].",
+    "b_w_spirant": "the conditions are not met in [bŏ́ntās]."
+  },
+  "periods_seen": [
+    [
+      6,
+      6
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      22,
+      22
+    ],
+    [
+      23,
+      23
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "etymon": "regem",
+  "latin_form": "[rḗgĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[rḗgĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : La consonne finale 'm' de 'rēm' est amuïsse et disparaît, car il s'agit d'un mot polysyllabique.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "XVIIe s.",
+      "period": {
+        "start": 1600,
+        "end": 1699
+      },
+      "form": "[Rḗgĕ]",
+      "explanation": "changement d’articulation de [r] (r_uvulaire) : La consonne [r] devient [R] en raison du changement d’articulation de [r] en [R] (r apical > R dorso-uvulaire) au XVIIe s.",
+      "rule_id": "r_uvulaire"
+    }
+  ],
+  "current_form": "[Rḗgĕ]",
+  "rules_applied": [
+    "amuis_m_final",
+    "r_uvulaire"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      500
+    ],
+    [
+      500,
+      1000
+    ],
+    [
+      1000,
+      1500
+    ],
+    [
+      1500,
+      2000
+    ]
+  ]
+}

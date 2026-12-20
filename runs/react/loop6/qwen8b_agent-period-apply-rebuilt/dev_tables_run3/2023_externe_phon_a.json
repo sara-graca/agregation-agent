@@ -1,0 +1,55 @@
+{
+  "etymon": "calidum",
+  "latin_form": "[kālī́dŭm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[kālī́dŭ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : La voyelle finale -m du polysyllabe calidum est amuïsse et disparaît.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[kālī́dọ]",
+      "explanation": "bouleversement vocalique (boulev_voc_u_final) : La voyelle finale atone [ŭ] de [kālī́dŭ] est boulevée en [ọ] selon la règle de boulev_voc_u_final (Ve s.).",
+      "rule_id": "boulev_voc_u_final"
+    },
+    {
+      "step": 3,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[k̮ālī́dọ]",
+      "explanation": "palatalisation (palat_ka) : Le k initial de [kālī́dọ] est palatalisé en k̮ devant la voyelle a suivante (règle palat_ka, Ve s.).",
+      "rule_id": "palat_ka"
+    }
+  ],
+  "current_form": "[k̮ālī́dọ]",
+  "rules_applied": [
+    "amuis_m_final",
+    "boulev_voc_u_final",
+    "palat_ka"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {
+    "bartsch_1": "the sound that this rule changes (á > ẹ́ > íẹ) is not in [k̮ālī́dọ]"
+  },
+  "periods_seen": [
+    [
+      -100,
+      500
+    ]
+  ]
+}

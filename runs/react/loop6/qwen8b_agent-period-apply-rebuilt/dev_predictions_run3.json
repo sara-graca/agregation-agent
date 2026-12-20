@@ -1,0 +1,335 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antā́rĕ]",
+        "explanation": "palatalisation (palat_ka) : Le 'k' initial devant 'a' en position forte (initiale) subit une palatalisation en 'k̮' selon la règle palat_ka.",
+        "form_raw": "[k̮antā́rĕ]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t̮antā́rĕ]",
+        "explanation": "dentalisation (dental_ka) : Le 'k̮' issu de k + a subit une dentalisation en 't̮' selon la règle dental_ka.",
+        "form_raw": "[t̮antā́rĕ]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t͜šantā́rĕ]",
+        "explanation": "assibilation (assib_ka) : Le 't̮' issu de k + a subit une assibilation en 't͜š' selon la règle assib_ka.",
+        "form_raw": "[t͜šantā́rĕ]"
+      },
+      {
+        "step": 4,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[t͜šantáęrĕ]",
+        "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle 'ā́' est tonique libre et non précédée de consonne palatale, donc elle subit la diphtongaison spontanée en 'áa' (VIe s.).",
+        "form_raw": "[t͜šantáęrĕ]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[tšantáęrĕ]",
+        "explanation": "dépalatalisation (depal) : Les consonnes palatalisées t͜š sont dépalatalisées en tš sous l'influence de la dépalatalisation VIIe s.",
+        "form_raw": "[tšantáęrĕ]"
+      },
+      {
+        "step": 6,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[tšantę́rĕ]",
+        "explanation": "monophtongaison (monoph_ae) : La diphtongue issue de a tonique libre (áę) est monophtongisée en ę̄́ sous l'influence de la monophtongaison VIIe s.",
+        "form_raw": "[tšantę́rĕ]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[tšantę́r]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale -e (atone) est amuiisée en e̥ sous l'influence de la règle de l'amuïssement VIIe s.",
+        "form_raw": "[tšantę́r]"
+      }
+    ],
+    "final_form": "[tšantę́r]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[tšantę́r]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bŏ́nĭtās]",
+    "accent_justification": "accent sur la syllabe antépénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": -100,
+          "end": 499
+        },
+        "form": "[bŏ́ntās]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La voyelle pénultième atone (i) de [bŏ́nĭtās] est supprimée selon la syncope pen entre n et consonne (t) dans le Ier s.",
+        "form_raw": "[bŏ́ntās]"
+      }
+    ],
+    "final_form": "[bŏ́ntās]",
+    "latin_form_raw": "[bŏ́nĭtās]",
+    "final_form_raw": "[bŏ́ntās]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "latin_form": "[púṅnōs]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[púṅns]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ō' est atone dans [púṅnōs], donc elle est amuïse en Ø.",
+        "form_raw": "[púṅns]"
+      },
+      {
+        "step": 2,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[púṅn]",
+        "explanation": "amuïssement de la consonne finale (s_final) : s final dans [púṅns]",
+        "form_raw": "[púṅn]"
+      }
+    ],
+    "final_form": "[púṅn]",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[púṅn]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[rḗgĕm]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[rḗgĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : La consonne finale 'm' de 'rēm' est amuïsse et disparaît, car il s'agit d'un mot polysyllabique.",
+        "form_raw": "[rḗgĕ]"
+      },
+      {
+        "step": 2,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[Rḗgĕ]",
+        "explanation": "changement d’articulation de [r] (r_uvulaire) : La consonne [r] devient [R] en raison du changement d’articulation de [r] en [R] (r apical > R dorso-uvulaire) au XVIIe s.",
+        "form_raw": "[Rḗgĕ]"
+      }
+    ],
+    "final_form": "[Rḗgĕ]",
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[Rḗgĕ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[pekkā́tōs]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[pekkáętōs]",
+        "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle longue 'a' (ā) est tonique et non précédée de consonne palatale, donc elle subit la diphtongaison spontanée en 'áa'.",
+        "form_raw": "[pekkáętōs]"
+      },
+      {
+        "step": 2,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[pekkáęts]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale atone 'ō' (non 'a') est amuïsse et disparaît, conformément aux conditions de la règle.",
+        "form_raw": "[pekkáęts]"
+      },
+      {
+        "step": 3,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[pekkáęt]",
+        "explanation": "amuïssement de la consonne finale (s_final) : Le 's' final est amuï et disparaît.",
+        "form_raw": "[pekkáęt]"
+      }
+    ],
+    "final_form": "[pekkáęt]",
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[pekkáęt]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "accent_justification": "accent sur la syllabe antépénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kĭ́nĕrĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : La consonne finale -m de 'cinerem' est supprimée car c'est un polysyllabe (cinerem) et la règle s'applique aux -m finals des polysyllabes.",
+        "form_raw": "[kĭ́nĕrĕ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kĭ́nęrę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle pénultième ĕ est remplacée par ę selon le bouleversement vocalique boulev_voc_e_o, applicable à toutes les positions.",
+        "form_raw": "[kĭ́nęrę]"
+      },
+      {
+        "step": 3,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kĭ́nęr]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale e atone est amuïssee et supprimée sous l'influence de la règle d'amuïssement de la voyelle finale (VIIe s.).",
+        "form_raw": "[kĭ́nęr]"
+      }
+    ],
+    "final_form": "[kĭ́nęr]",
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[kĭ́nęr]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[mĕ́lĭŏr]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[mĕ́lẹŏr]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle ĭ de la syllabe médiane est remplacée par ẹ, conformément au bouleversement vocalique de IIIe s.",
+        "form_raw": "[mĕ́lẹŏr]"
+      },
+      {
+        "step": 2,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[mĕ́lẹŏ]",
+        "explanation": "amuïssement de la consonne finale (r_final) : La consonne finale [r] est amuiisée en [Ø], transformant [mĕ́lẹŏr] en [mĕ́lẹŏ]",
+        "form_raw": "[mĕ́lẹŏ]"
+      }
+    ],
+    "final_form": "[mĕ́lẹŏ]",
+    "latin_form_raw": "[mĕ́lĭŏr]",
+    "final_form_raw": "[mĕ́lẹŏ]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[kālī́dŭm]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kālī́dŭ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : La voyelle finale -m du polysyllabe calidum est amuïsse et disparaît.",
+        "form_raw": "[kālī́dŭ]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[kālī́dọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_u_final) : La voyelle finale atone [ŭ] de [kālī́dŭ] est boulevée en [ọ] selon la règle de boulev_voc_u_final (Ve s.).",
+        "form_raw": "[kālī́dọ]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮ālī́dọ]",
+        "explanation": "palatalisation (palat_ka) : Le k initial de [kālī́dọ] est palatalisé en k̮ devant la voyelle a suivante (règle palat_ka, Ve s.).",
+        "form_raw": "[k̮ālī́dọ]"
+      }
+    ],
+    "final_form": "[k̮ālī́dọ]",
+    "latin_form_raw": "[kālī́dŭm]",
+    "final_form_raw": "[k̮ālī́dọ]"
+  }
+]
