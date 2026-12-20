@@ -1,0 +1,260 @@
+{
+  "etymon": "bonitate",
+  "latin_form": "[bŏnĭtā́tĕ]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[bǫnĭtátę]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La règle du IIe s. s’applique: ŏ > ǫ et ĕ final > ę; ā > a, les autres voyelles étant inchangées ici.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 2,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[bǫnẹtátę]",
+      "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle ĭ prétonique de nĭ est concernée par le bouleversement vocalique du IIIe s. et passe à ẹ en toute position.",
+      "rule_id": "boulev_voc_i"
+    },
+    {
+      "step": 3,
+      "date": "entre le IIIe et le Ve s.",
+      "period": {
+        "start": 200,
+        "end": 499
+      },
+      "form": "[bǫntátę]",
+      "explanation": "amuïssement de la voyelle prétonique interne (syncope_pret) : La voyelle prétonique interne ẹ de bǫ.nẹ.tá.tę est en syllabe ouverte et n’est pas a : elle se syncoppe entre le IIIe et le Ve s.",
+      "rule_id": "syncope_pret"
+    },
+    {
+      "step": 4,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 300,
+        "end": 399
+      },
+      "form": "[bọntátę]",
+      "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : La voyelle initiale ǫ de bǫn.tá.tę est atone : elle se ferme en ọ à la fin du IVe s.",
+      "rule_id": "init_fermeture"
+    },
+    {
+      "step": 5,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 350,
+        "end": 399
+      },
+      "form": "[bọntádę]",
+      "explanation": "sonorisation (sonorisation) : t intervocalique entre á et ę dans bọntátę se sonorise en d à la fin du IVe s.",
+      "rule_id": "sonorisation"
+    },
+    {
+      "step": 6,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[bọntáędę]",
+      "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle tonique á est libre et non précédée d’une palatale : elle diphtongue en áa puis en áę au VIe s.",
+      "rule_id": "diph_fr_a"
+    },
+    {
+      "step": 7,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[bọntáęδę]",
+      "explanation": "spirantisation (spir_d) : Le d est intervocalique (issu du t sonorisé entre la diphtongue tonique et la voyelle finale), il se spirantise en δ au VIe s.",
+      "rule_id": "spir_d"
+    },
+    {
+      "step": 8,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[bọntę́δę]",
+      "explanation": "monophtongaison (monoph_ae) : La diphtongue áę provient de a tonique libre en syllabe ouverte (tá), donc elle se monophtongue en ę̄́ au VIIe s.",
+      "rule_id": "monoph_ae"
+    },
+    {
+      "step": 9,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[bọntę́δ]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale ę est atone et n’est pas a ; elle s’amuït en finale dès le VIIe s.",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 10,
+      "date": "XIe s.",
+      "period": {
+        "start": 1000,
+        "end": 1099
+      },
+      "form": "[bọntẹ́δ]",
+      "explanation": "fermeture (ferm_e_long) : Le ę tonique provient de la monophtongaison de áę et est long : il se ferme en ẹ au XIe s.",
+      "rule_id": "ferm_e_long"
+    },
+    {
+      "step": 11,
+      "date": "XIIe s.",
+      "period": {
+        "start": 1100,
+        "end": 1199
+      },
+      "form": "[bọ̃ntẹ́δ]",
+      "explanation": "nasalisation (o_nasal) : ọ devant n dans bonte, devant une consonne (t) : nasalisation de o en syllabe fermée par n.",
+      "rule_id": "o_nasal"
+    },
+    {
+      "step": 12,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[bǫ̃ntẹ́δ]",
+      "explanation": "action ouvrante de la nasalisation (o_nasal_ouv) : La voyelle nasalisée ọ̃ issue du XIIe s. s’ouvre en ǫ̃ au XIIIe s.; ici [bọ̃ntẹ́δ] commence par ọ̃, donc la règle s’applique.",
+      "rule_id": "o_nasal_ouv"
+    },
+    {
+      "step": 13,
+      "date": "fin XVIe-1re moitié XVIIe s.",
+      "period": {
+        "start": 1575,
+        "end": 1649
+      },
+      "form": "[bǫ̃tẹ́δ]",
+      "explanation": "dénasalisation partielle (denasal) : La voyelle nasale [ǫ̃] est suivie d’un n implosif devant [t], donc Ṽ + n implosive > Ṽ : chute de n avec maintien de la nasalité.",
+      "rule_id": "denasal"
+    },
+    {
+      "step": 14,
+      "date": "XVIe s.²-XVIIe s.¹",
+      "period": {
+        "start": 1550,
+        "end": 1649
+      },
+      "form": "[bǫ̃tę́δ]",
+      "explanation": "loi de position (loi_position) : La voyelle tonique est [ẹ́] et elle précède la consonne articulée [δ] : en syllabe fermée, la loi de position ouvre [ẹ́] en [ę́].",
+      "rule_id": "loi_position"
+    }
+  ],
+  "current_form": "[bǫ̃tę́δ]",
+  "rules_applied": [
+    "boulev_voc_e_o",
+    "boulev_quant",
+    "boulev_voc_i",
+    "syncope_pret",
+    "init_fermeture",
+    "sonorisation",
+    "diph_fr_a",
+    "spir_d",
+    "monoph_ae",
+    "amuis_fin",
+    "ferm_e_long",
+    "o_nasal",
+    "o_nasal_ouv",
+    "denasal",
+    "loi_position"
+  ],
+  "rules_without_visible_change": [
+    "boulev_quant"
+  ],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ],
+    [
+      1900,
+      2000
+    ]
+  ]
+}

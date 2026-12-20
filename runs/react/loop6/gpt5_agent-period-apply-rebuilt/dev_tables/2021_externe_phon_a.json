@@ -1,0 +1,285 @@
+{
+  "etymon": "cinerem",
+  "latin_form": "[kĭ́nĕrĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[kĭ́nĕrĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : -m final dans un polysyllabe : cinerem est trisyllabique, donc la nasale finale tombe dès le Ier s. av. J.-C.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "entre le Ier s. av. J.-C. et le Ve s.",
+      "period": {
+        "start": -100,
+        "end": 499
+      },
+      "form": "[kĭ́nrĕ]",
+      "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : Mot proparoxyton [kĭ́nĕrĕ] avec voyelle pénultième atone ĕ entre n et consonne (r) : syncope précoce entre n et consonne.",
+      "rule_id": "syncope_pen"
+    },
+    {
+      "step": 3,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[kẹ́nrĕ]",
+      "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle tonique est ĭ : le bouleversement vocalique du IIIe s. donne ẹ en toutes positions.",
+      "rule_id": "boulev_voc_i"
+    },
+    {
+      "step": 4,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[k̮ẹ́nrĕ]",
+      "explanation": "palatalisation (palat_ke) : k est initial devant ẹ (issu de ĭ) en position forte : palatalisation k + e,i > k̮.",
+      "rule_id": "palat_ke"
+    },
+    {
+      "step": 5,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[t̮ẹ́nrĕ]",
+      "explanation": "dentalisation (dental_ke) : k̮ provient de k + i/e initial en position forte : il se dentalise en t̮ au IIIe s.",
+      "rule_id": "dental_ke"
+    },
+    {
+      "step": 6,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[t͜sẹ́nrĕ]",
+      "explanation": "assibilation (assib_ke) : La consonne t̮ provient de k + i initial en position forte; au IIIe s., elle s’assibile en t͜s.",
+      "rule_id": "assib_ke"
+    },
+    {
+      "step": 7,
+      "date": "au plus tard fin IVe s.",
+      "period": {
+        "start": 200,
+        "end": 399
+      },
+      "form": "[t͜sẹ́ndrĕ]",
+      "explanation": "consonne épenthétique (epenthese) : Après la syncope pénultième, n et r sont en contact : n+r > ndr au plus tard fin IVe s.",
+      "rule_id": "epenthese"
+    },
+    {
+      "step": 8,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tsẹ́ndrĕ]",
+      "explanation": "dépalatalisation (depal) : La consonne initiale est l’affriquée palatale t͜s, qui se dépalatalise en ts au VIIe s.",
+      "rule_id": "depal"
+    },
+    {
+      "step": 9,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tsẹ́ndre̥]",
+      "explanation": "affaiblissement de la voyelle finale (affaib_fin) : La voyelle finale est une voyelle de soutien après le groupe consonantique -ndr (consonne + r) : elle s’affaiblit en e̥ au VIIe s.",
+      "rule_id": "affaib_fin"
+    },
+    {
+      "step": 10,
+      "date": "XIe s.",
+      "period": {
+        "start": 1000,
+        "end": 1099
+      },
+      "form": "[tsẹ̃́ndre̥]",
+      "explanation": "nasalisation (nasal_e) : La voyelle tonique ẹ est devant n dans cendre, donc e devant consonne nasale en position tonique ; elle se nasalise au XIe s.",
+      "rule_id": "nasal_e"
+    },
+    {
+      "step": 11,
+      "date": "fin XIe s.",
+      "period": {
+        "start": 1050,
+        "end": 1099
+      },
+      "form": "[tsã́ndre̥]",
+      "explanation": "action ouvrante de la nasalisation (nasal_e_ouv) : La voyelle tonique ẹ̃ est entravée devant n dans cendre ; à la fin du XIe s., cette nasalisation a un effet ouvrant et ẹ̃ > ã.",
+      "rule_id": "nasal_e_ouv"
+    },
+    {
+      "step": 12,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[sã́ndre̥]",
+      "explanation": "réduction de l’affriquée (reduc_affr) : L’initiale est l’affriquée [ts] issue de c devant e: au XIIIe s., les affriquées se réduisent, d’où [ts] > [s].",
+      "rule_id": "reduc_affr"
+    },
+    {
+      "step": 13,
+      "date": "XVe s.",
+      "period": {
+        "start": 1400,
+        "end": 1499
+      },
+      "form": "[sã́ndrœ]",
+      "explanation": "labialisation (e_central_oe) : Le e central final [e̥] de cendre est en position finale de mot au XVe siècle : il se labialise en [œ].",
+      "rule_id": "e_central_oe"
+    },
+    {
+      "step": 14,
+      "date": "fin XVIe-1re moitié XVIIe s.",
+      "period": {
+        "start": 1575,
+        "end": 1649
+      },
+      "form": "[sã́drœ]",
+      "explanation": "dénasalisation partielle (denasal) : Devant -ndr-, n est implosive après la voyelle nasale tonique: la nasalité se maintient et n s’efface (Ṽ + n implosive > Ṽ).",
+      "rule_id": "denasal"
+    },
+    {
+      "step": 15,
+      "date": "XVIIe s.",
+      "period": {
+        "start": 1600,
+        "end": 1699
+      },
+      "form": "[sã́dRœ]",
+      "explanation": "changement d’articulation de [r] (r_uvulaire) : Le mot contient r apical en position intervocalique/consonantique; au XVIIe s., r > R (uvulaire).",
+      "rule_id": "r_uvulaire"
+    },
+    {
+      "step": 16,
+      "date": "XVIIe s.",
+      "period": {
+        "start": 1600,
+        "end": 1699
+      },
+      "form": "[sã́dR]",
+      "explanation": "amuïssement (oe_final_amuis) : La voyelle finale est œ, instable et postérieure à un groupe consonantique -dR; au XVIIe s., œ final s’amuït.",
+      "rule_id": "oe_final_amuis"
+    }
+  ],
+  "current_form": "[sã́dR]",
+  "rules_applied": [
+    "amuis_m_final",
+    "syncope_pen",
+    "boulev_voc_i",
+    "palat_ke",
+    "dental_ke",
+    "assib_ke",
+    "epenthese",
+    "depal",
+    "affaib_fin",
+    "nasal_e",
+    "nasal_e_ouv",
+    "reduc_affr",
+    "e_central_oe",
+    "denasal",
+    "r_uvulaire",
+    "oe_final_amuis"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ],
+    [
+      1900,
+      2000
+    ]
+  ]
+}

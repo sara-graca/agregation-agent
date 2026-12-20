@@ -1,0 +1,249 @@
+{
+  "etymon": "regem",
+  "latin_form": "[rḗgĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[rḗgĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : -m final d’un mot polysyllabique : regem a deux syllabes, donc -m > Ø.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[rẹ́gę]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : Le mot contient ē tonique et ĕ atone : au IIe s., le bouleversement vocalique donne ē > ẹ et ĕ > ę dans toutes les positions.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 3,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[rẹ́yyę]",
+      "explanation": "spirantisation (spir_g_ei) : g est intervocalique devant ę dans [rẹ́gę] : g > γ > y (> yy) en IIIe s.",
+      "rule_id": "spir_g_ei"
+    },
+    {
+      "step": 4,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[rẹ́yy]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale ę est atone et n’est pas une voyelle de soutien dans ce contexte, donc elle s’amuït au VIIe s.",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 5,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[rẹ́y]",
+      "explanation": "réduction de la géminée (gemin) : La géminée yy issue de la palatalisation de g devant ę se simplifie au VIIe s.",
+      "rule_id": "gemin"
+    },
+    {
+      "step": 6,
+      "date": "IXe s. (VIIe devant n̮ implosif)",
+      "period": {
+        "start": 800,
+        "end": 899
+      },
+      "form": "[rẹ́i̯]",
+      "explanation": "diphtongue par coalescence (coalesc_y) : La voyelle est suivie d’un yod final, qui se vocalise et forme une diphtongue avec la voyelle précédente (après gemin).",
+      "rule_id": "coalesc_y"
+    },
+    {
+      "step": 7,
+      "date": "XIIe s.¹",
+      "period": {
+        "start": 1100,
+        "end": 1149
+      },
+      "form": "[rǫ́i̯]",
+      "explanation": "différenciation (ei_oi) : La voyelle actuelle est la diphtongue ẹ́i̯ issue de ẹ fermé tonique libre, ce qui entraîne son ouverture en ǫ́i̯ au XIIe s.",
+      "rule_id": "ei_oi"
+    },
+    {
+      "step": 8,
+      "date": "XIIe s.",
+      "period": {
+        "start": 1100,
+        "end": 1199
+      },
+      "form": "[rúẹ̯]",
+      "explanation": "assimilation (oi_ue) : La diphtongue actuelle est ǫ́i̯ (résultat de ẹ́i̯ > ǫ́i̯) ; au XIIe s., ǫi s’assimile en úẹ̯.",
+      "rule_id": "oi_ue"
+    },
+    {
+      "step": 9,
+      "date": "XIIe s.²-XIIIe s.¹",
+      "period": {
+        "start": 1150,
+        "end": 1249
+      },
+      "form": "[ruẹ́]",
+      "explanation": "monophtongaison (bascule) : La diphtongue actuelle est úẹ̯, avec second élément plus ouvert ; au XIIe s.² la bascule met l’accent sur ẹ : úẹ̯ > uẹ́.",
+      "rule_id": "bascule"
+    },
+    {
+      "step": 10,
+      "date": "XIIe s.²-XIIIe s.¹ (vers 1200)",
+      "period": {
+        "start": 1150,
+        "end": 1249
+      },
+      "form": "[rwẹ́]",
+      "explanation": "consonification (consonif) : Dans la diphtongue uẹ́ issue de la bascule, le premier élément u est devenu atone et se consonifie en w.",
+      "rule_id": "consonif"
+    },
+    {
+      "step": 11,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[rwę́]",
+      "explanation": "ouverture (we_ouv) : La voyelle ẹ́ accentuée suivant w s’ouvre en ę́ : wẹ́ > wę́, ici après r : rwẹ́ > rwę́.",
+      "rule_id": "we_ouv"
+    },
+    {
+      "step": 12,
+      "date": "XVIIe s.",
+      "period": {
+        "start": 1600,
+        "end": 1699
+      },
+      "form": "[Rwę́]",
+      "explanation": "changement d’articulation de [r] (r_uvulaire) : La forme commence par r apical, qui passe à R dorso‑uvulaire au XVIIe siècle.",
+      "rule_id": "r_uvulaire"
+    },
+    {
+      "step": 13,
+      "date": "XVIIIe s.²",
+      "period": {
+        "start": 1750,
+        "end": 1799
+      },
+      "form": "[Rwá]",
+      "explanation": "ouverture (we_wa) : La forme actuelle contient wę́ issue de we_ouv; l’ouverture populaire parisienne wę > wá, généralisée après la Révolution, s’applique ici.",
+      "rule_id": "we_wa"
+    }
+  ],
+  "current_form": "[Rwá]",
+  "rules_applied": [
+    "amuis_m_final",
+    "boulev_voc_e_o",
+    "spir_g_ei",
+    "amuis_fin",
+    "gemin",
+    "coalesc_y",
+    "ei_oi",
+    "oi_ue",
+    "bascule",
+    "consonif",
+    "we_ouv",
+    "r_uvulaire",
+    "we_wa"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ],
+    [
+      1900,
+      2000
+    ]
+  ]
+}

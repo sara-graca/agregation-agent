@@ -1,0 +1,276 @@
+{
+  "etymon": "meliorem",
+  "latin_form": "[mĕlĭṓrĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[mĕlĭṓrĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : -m final polysyllabique s’amuït tôt en latin tardif : meliōrem est un polysyllabe en -m final.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "fin du Ier s. av. J.-C.",
+      "period": {
+        "start": -50,
+        "end": -1
+      },
+      "form": "[mĕlyṓrĕ]",
+      "explanation": "consonification (hiatus_y_w) : ĭ bref atone est en hiatus devant ṓ (meliōre), il se consonifie en y.",
+      "rule_id": "hiatus_y_w"
+    },
+    {
+      "step": 3,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[męlyọ́rę]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle initiale ĕ et la tonique ō subissent le bouleversement vocalique: ĕ > ę et ṓ > ọ́.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 4,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[męl̮ọ́rę]",
+      "explanation": "palatalisation (palat_ly) : Il y a l devant yod dans męlyọ́rę : le groupe ly se palatalise en l̮.",
+      "rule_id": "palat_ly"
+    },
+    {
+      "step": 5,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 300,
+        "end": 399
+      },
+      "form": "[mẹl̮ọ́rę]",
+      "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : La voyelle initiale atone ę se ferme en ẹ en fin du IVe s., conformément à la fermeture de l’initiale atone.",
+      "rule_id": "init_fermeture"
+    },
+    {
+      "step": 6,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[mẹl̮ọ́u̯rę]",
+      "explanation": "diphtongaison spontanée (diph_fr_o) : ọ́ est tonique libre en syllabe ouverte (me-l̮ọ́-rę), donc il diphtongue en ọ́u̯ au VIe s.",
+      "rule_id": "diph_fr_o"
+    },
+    {
+      "step": 7,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[mẹl̮ọ́u̯r]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale ę est atone et non-a, sans contexte nécessitant une voyelle de soutien (finale simple en -r), elle s’amuït au VIIe s.",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 8,
+      "date": "XIe s.",
+      "period": {
+        "start": 1000,
+        "end": 1099
+      },
+      "form": "[me̥l̮ọ́u̯r]",
+      "explanation": "centralisation (init_centr) : ẹ initial atone en syllabe libre (me-), qui se centralise au XIe s.",
+      "rule_id": "init_centr"
+    },
+    {
+      "step": 9,
+      "date": "XIe s. (2e moitié)",
+      "period": {
+        "start": 1050,
+        "end": 1099
+      },
+      "form": "[me̥l̮ẹ́u̯r]",
+      "explanation": "différenciation (ou_eu) : La diphtongue ọ́u̯ est issue de ọ fermé tonique libre (créée au VIe s.) et subit la différenciation en ẹ́u̯ au XIe s.",
+      "rule_id": "ou_eu"
+    },
+    {
+      "step": 10,
+      "date": "XIIe s.¹",
+      "period": {
+        "start": 1100,
+        "end": 1149
+      },
+      "form": "[me̥l̮œ̣́u̯r]",
+      "explanation": "labialisation (eu_oeu) : La forme actuelle contient la diphtongue ẹ́u̯ tonique, à laquelle s’applique la labialisation en œ̣́u̯ au XIIe s.",
+      "rule_id": "eu_oeu"
+    },
+    {
+      "step": 11,
+      "date": "fin XIIe-XIIIe s.¹",
+      "period": {
+        "start": 1175,
+        "end": 1249
+      },
+      "form": "[me̥l̮œ̣́r]",
+      "explanation": "monophtongaison (oeu_oe) : La diphtongue œ̣́u̯ tonique est présente : à la fin du XIIe s., le second élément u̯ s’amuït, donnant œ̣́.",
+      "rule_id": "oeu_oe"
+    },
+    {
+      "step": 12,
+      "date": "XIIIe-XVIIIe s.²",
+      "period": {
+        "start": 1200,
+        "end": 1799
+      },
+      "form": "[me̥yœ̣́r]",
+      "explanation": "relâchement de [l̮] en [y] (l_mouille_y) : Le l mouillé [l̮] issu de -li- lat. évolue en yod dans la langue populaire dès le XIIIe s., ce qui s’applique ici entre e̥ et œ̣́.",
+      "rule_id": "l_mouille_y"
+    },
+    {
+      "step": 13,
+      "date": "XVe s.",
+      "period": {
+        "start": 1400,
+        "end": 1499
+      },
+      "form": "[mœyœ̣́r]",
+      "explanation": "labialisation (e_central_oe) : La voyelle e̥ est en position initiale et centrale, ce qui entraîne sa labialisation en œ au XVe siècle.",
+      "rule_id": "e_central_oe"
+    },
+    {
+      "step": 14,
+      "date": "XVIe s.²-XVIIe s.¹",
+      "period": {
+        "start": 1550,
+        "end": 1649
+      },
+      "form": "[mœyœ̨́r]",
+      "explanation": "loi de position (loi_position) : La voyelle tonique œ̣ est devant r consonne articulée, donc en syllabe fermée : elle s’ouvre (œ̣ > œ̨).",
+      "rule_id": "loi_position"
+    },
+    {
+      "step": 15,
+      "date": "XVIIe s.",
+      "period": {
+        "start": 1600,
+        "end": 1699
+      },
+      "form": "[mœyœ̨́R]",
+      "explanation": "changement d’articulation de [r] (r_uvulaire) : Le r apical final de [mœyœ̨́r] passe à l’uvulaire au XVIIe s. dans la norme.",
+      "rule_id": "r_uvulaire"
+    }
+  ],
+  "current_form": "[mœyœ̨́R]",
+  "rules_applied": [
+    "amuis_m_final",
+    "hiatus_y_w",
+    "boulev_voc_e_o",
+    "palat_ly",
+    "boulev_quant",
+    "init_fermeture",
+    "diph_fr_o",
+    "amuis_fin",
+    "init_centr",
+    "ou_eu",
+    "eu_oeu",
+    "oeu_oe",
+    "l_mouille_y",
+    "e_central_oe",
+    "loi_position",
+    "r_uvulaire"
+  ],
+  "rules_without_visible_change": [
+    "boulev_quant"
+  ],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -200,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ],
+    [
+      1900,
+      2000
+    ],
+    [
+      2000,
+      2100
+    ]
+  ]
+}

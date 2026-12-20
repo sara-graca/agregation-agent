@@ -1,0 +1,202 @@
+{
+  "etymon": "pugnos",
+  "latin_form": "[púṅnōs]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[púṅnọs]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La finale comporte ō long de -ōs ; au IIe s., le bouleversement vocalique fait évoluer ō > ọ.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 2,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[púyn̮n̮ọs]",
+      "explanation": "assimilation (palat_ngn) : Le groupe latin gn est présent (ṅn), qui s’assimile en n̮n̮ au IIIe s.",
+      "rule_id": "palat_ngn"
+    },
+    {
+      "step": 3,
+      "date": "IVe s.",
+      "period": {
+        "start": 300,
+        "end": 399
+      },
+      "form": "[pọ́yn̮n̮ọs]",
+      "explanation": "bouleversement vocalique (boulev_voc_u) : La voyelle initiale est ŭ tonique non finale ; ŭ à l’intérieur du mot évolue en ọ au IVe s.",
+      "rule_id": "boulev_voc_u"
+    },
+    {
+      "step": 4,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[pọ́yn̮ọs]",
+      "explanation": "réduction de la géminée (gemin) : La suite contient une géminée n̮n̮ : en VIIe s., toutes les géminées se simplifient.",
+      "rule_id": "gemin"
+    },
+    {
+      "step": 5,
+      "date": "IXe s. (VIIe devant n̮ implosif)",
+      "period": {
+        "start": 800,
+        "end": 899
+      },
+      "form": "[pọ́i̯n̮ọs]",
+      "explanation": "diphtongue par coalescence (coalesc_y) : yod devant n̮ implosif se vocalise et coalesce avec la voyelle précédente : ọ́+y > ọ́i̯ avant n̮.",
+      "rule_id": "coalesc_y"
+    },
+    {
+      "step": 6,
+      "date": "Xe s.",
+      "period": {
+        "start": 900,
+        "end": 999
+      },
+      "form": "[pọ́ĩn̮ọs]",
+      "explanation": "nasalisation (nasal_diph_2) : La suite oi̯ est une diphtongue dont le second élément i̯ précède une nasale n̮ : V i̯ + n > V ĩ (Xe s.).",
+      "rule_id": "nasal_diph_2"
+    },
+    {
+      "step": 7,
+      "date": "XIe s.",
+      "period": {
+        "start": 1000,
+        "end": 1099
+      },
+      "form": "[pọ̃́ĩn̮ọs]",
+      "explanation": "nasalisation (nasal_diph_1) : La diphtongue tonique a désormais un second élément nasalisé (ọ́ + ĩ), donc le premier élément se résorbe selon la règle XIe s.",
+      "rule_id": "nasal_diph_1"
+    },
+    {
+      "step": 8,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[pǫ̃́ĩn̮ọs]",
+      "explanation": "action ouvrante de la nasalisation (o_nasal_ouv) : La voyelle o du premier élément de la diphtongue est nasalisée : ọ̃ > ǫ̃ par action ouvrante de la nasalisation (XIIIe s.).",
+      "rule_id": "o_nasal_ouv"
+    },
+    {
+      "step": 9,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[pǫ̃́ĩn̮ọ]",
+      "explanation": "amuïssement de la consonne finale (s_final) : La forme se termine par -s final : en ancien français, s final s’amuït (maintenu comme [z] en liaison) au XIIIe s.",
+      "rule_id": "s_final"
+    }
+  ],
+  "current_form": "[pǫ̃́ĩn̮ọ]",
+  "rules_applied": [
+    "boulev_voc_e_o",
+    "palat_ngn",
+    "boulev_quant",
+    "boulev_voc_u",
+    "gemin",
+    "coalesc_y",
+    "nasal_diph_2",
+    "nasal_diph_1",
+    "o_nasal_ouv",
+    "s_final"
+  ],
+  "rules_without_visible_change": [
+    "boulev_quant"
+  ],
+  "refused_on_current_form": {
+    "denasal": "the conditions are not met in [pǫ̃́ĩn̮ọ]."
+  },
+  "periods_seen": [
+    [
+      -100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ],
+    [
+      1900,
+      2000
+    ]
+  ]
+}

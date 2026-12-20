@@ -1,0 +1,296 @@
+{
+  "etymon": "peccatos",
+  "latin_form": "[pekkā́tōs]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[pękkátọs]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La règle du IIe s. s’applique à toutes les voyelles : ĕ > ę, ā > a, ō > ọ dans [pekkā́tōs].",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 2,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 300,
+        "end": 399
+      },
+      "form": "[pẹkkátọs]",
+      "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : ę initiale atone en position initiale, condition remplie après le bouleversement vocalique.",
+      "rule_id": "init_fermeture"
+    },
+    {
+      "step": 3,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 350,
+        "end": 399
+      },
+      "form": "[pẹkkádọs]",
+      "explanation": "sonorisation (sonorisation) : t est intervocalique entre á et ọ dans [pẹkkátọs], condition de sonorisation remplie en fin IVe s.",
+      "rule_id": "sonorisation"
+    },
+    {
+      "step": 4,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[pẹkk̮ádọs]",
+      "explanation": "palatalisation (palat_ka) : le second k est devant a et en position forte (après consonne) dans [pẹkkádọs] : il se palatalise en k̮ au Ve s.",
+      "rule_id": "palat_ka"
+    },
+    {
+      "step": 5,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[pẹtt̮ádọs]",
+      "explanation": "dentalisation (dental_ka) : k̮ provient de k devant a en position forte (après consonne) et se dentalise en t̮ à cette étape.",
+      "rule_id": "dental_ka"
+    },
+    {
+      "step": 6,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[pẹtt͜šádọs]",
+      "explanation": "assibilation (assib_ka) : La consonne t̮ issue de k + a en position forte s’assibilie en t͜š au Ve s. dans ce contexte.",
+      "rule_id": "assib_ka"
+    },
+    {
+      "step": 7,
+      "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+      "period": {
+        "start": 450,
+        "end": 599
+      },
+      "form": "[pẹtt͜šẹ́dọs]",
+      "explanation": "loi de Bartsch (bartsch_1) : La voyelle tonique á est libre et précédée de la palatale t͜š, condition de la loi de Bartsch au Ve s.",
+      "rule_id": "bartsch_1"
+    },
+    {
+      "step": 8,
+      "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+      "period": {
+        "start": 450,
+        "end": 599
+      },
+      "form": "[pẹtt͜šíẹdọs]",
+      "explanation": "loi de Bartsch (bartsch_1) : La voyelle tonique á est libre et précédée de la palatale t͜š, condition de la loi de Bartsch au Ve s.",
+      "rule_id": "bartsch_1"
+    },
+    {
+      "step": 9,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[pẹtt͜šíẹδọs]",
+      "explanation": "spirantisation (spir_d) : d intervocalique entre íẹ et ọ est bien en position intervocalique et se spirantise en δ au VIe s.",
+      "rule_id": "spir_d"
+    },
+    {
+      "step": 10,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[pẹttšíẹδọs]",
+      "explanation": "dépalatalisation (depal) : La consonne palatale t͜š issue de k devant a est présente (tt͜š) et se dépalatalise en tš au VIIe s.",
+      "rule_id": "depal"
+    },
+    {
+      "step": 11,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[pẹtšíẹδọs]",
+      "explanation": "réduction de la géminée (gemin) : La géminée tt issue de kk se réduit au VIIe s. (réduction des géminées CC > C).",
+      "rule_id": "gemin"
+    },
+    {
+      "step": 12,
+      "date": "XIIe s.",
+      "period": {
+        "start": 1100,
+        "end": 1199
+      },
+      "form": "[pętšíẹδọs]",
+      "explanation": "ouverture (init_ouverture) : ẹ initial est atone et entravé par t (syllabe pẹt-), donc il s’ouvre en ę au XIIe s.",
+      "rule_id": "init_ouverture"
+    },
+    {
+      "step": 13,
+      "date": "XIIe s.²-XIIIe s.¹",
+      "period": {
+        "start": 1150,
+        "end": 1249
+      },
+      "form": "[pętšiẹ́δọs]",
+      "explanation": "monophtongaison (bascule) : La voyelle tonique a diphtongué en íẹ par la loi de Bartsch; au XIIe s. la bascule déplace l’accent sur le second élément: íẹ > iẹ́.",
+      "rule_id": "bascule"
+    },
+    {
+      "step": 14,
+      "date": "XIIe s.²-XIIIe s.¹ (vers 1200)",
+      "period": {
+        "start": 1150,
+        "end": 1249
+      },
+      "form": "[pętšyẹ́δọs]",
+      "explanation": "consonification (consonif) : Après la bascule, la diphtongue tonique iẹ́ a son premier élément inaccentué : i se consonifie en y.",
+      "rule_id": "consonif"
+    },
+    {
+      "step": 15,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[pęšyẹ́δọs]",
+      "explanation": "réduction de l’affriquée (reduc_affr) : La forme contient l’affriquée tš issue de k palatalisé, qui se réduit en š au XIIIe s.",
+      "rule_id": "reduc_affr"
+    },
+    {
+      "step": 16,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[pęšẹ́δọs]",
+      "explanation": "amuïssement de [y] (y_amuis) : Le yod est au contact de la consonne palatale š dans šy, il s’amuït au XIIIe s.",
+      "rule_id": "y_amuis"
+    },
+    {
+      "step": 17,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[pęšẹ́δọ]",
+      "explanation": "amuïssement de la consonne finale (s_final) : La consonne finale est s ; en ancien français, s final s’amuït (gardé comme z de liaison).",
+      "rule_id": "s_final"
+    }
+  ],
+  "current_form": "[pęšẹ́δọ]",
+  "rules_applied": [
+    "boulev_voc_e_o",
+    "init_fermeture",
+    "sonorisation",
+    "palat_ka",
+    "dental_ka",
+    "assib_ka",
+    "bartsch_1",
+    "spir_d",
+    "depal",
+    "gemin",
+    "init_ouverture",
+    "bascule",
+    "consonif",
+    "reduc_affr",
+    "y_amuis",
+    "s_final"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      0
+    ],
+    [
+      0,
+      100
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ]
+  ]
+}

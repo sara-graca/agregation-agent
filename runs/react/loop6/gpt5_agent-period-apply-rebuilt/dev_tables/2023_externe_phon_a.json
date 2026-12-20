@@ -1,0 +1,261 @@
+{
+  "etymon": "calidum",
+  "latin_form": "[kắlĭdŭm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[kắlĭdŭ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : -m final d’un polysyllabe : calidum perd -m final dès le Ier s. av. J.-C.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "entre le Ier s. av. J.-C. et le Ve s.",
+      "period": {
+        "start": -100,
+        "end": 499
+      },
+      "form": "[kắldŭ]",
+      "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : Voyelle pénultième atone entre l et consonne : ĭ de ká-lĭ-dŭ s’amuït précocement (dès le latin).",
+      "rule_id": "syncope_pen"
+    },
+    {
+      "step": 3,
+      "date": "IIIe s. (l antéconsonantique primaire); sinon dès que l touche une consonne",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[kắłdŭ]",
+      "explanation": "vélarisation (velar_l) : l est antéconsonantique devant d dans [kắldŭ], il se vélarise en ł (IIIe s.).",
+      "rule_id": "velar_l"
+    },
+    {
+      "step": 4,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[k̮ắłdŭ]",
+      "explanation": "palatalisation (palat_ka) : k initial devant a est en position forte et se palatalise.",
+      "rule_id": "palat_ka"
+    },
+    {
+      "step": 5,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t̮ắłdŭ]",
+      "explanation": "dentalisation (dental_ka) : k̮ issu de k + a en position forte se dentalise en t̮ au Ve s.",
+      "rule_id": "dental_ka"
+    },
+    {
+      "step": 6,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t͜šắłdŭ]",
+      "explanation": "assibilation (assib_ka) : t̮ issu de k + a au Ve s. s’assibilise en t͜š (ch).",
+      "rule_id": "assib_ka"
+    },
+    {
+      "step": 7,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t͜šắłdọ]",
+      "explanation": "bouleversement vocalique (boulev_voc_u_final) : La voyelle finale est ŭ, qui passe à ọ au Ve s. (bouleversement vocalique des ŭ finaux).",
+      "rule_id": "boulev_voc_u_final"
+    },
+    {
+      "step": 8,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšắłdọ]",
+      "explanation": "dépalatalisation (depal) : La consonne initiale est une affriquée palatale t͜š, qui se dépalatalise en tš au VIIe s.",
+      "rule_id": "depal"
+    },
+    {
+      "step": 9,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšắłd]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale ọ est atone et ne bénéficie d’aucune exception de soutien dans tšắłdọ ; elle s’amuït au VIIe s.",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 10,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšắłt]",
+      "explanation": "assourdissement (assourd) : La consonne finale est [d] devenue finale après l’amuïssement vocalique; elle s’assourdit en [t] au VIIe s.",
+      "rule_id": "assourd"
+    },
+    {
+      "step": 11,
+      "date": "XIe s.",
+      "period": {
+        "start": 1000,
+        "end": 1099
+      },
+      "form": "[tšắu̯t]",
+      "explanation": "vocalisation (vocal_l) : ł est vélaire devant t final: en XIe s., l vélaire devant consonne vocalise en u̯ en coalescence avec la voyelle précédente.",
+      "rule_id": "vocal_l"
+    },
+    {
+      "step": 12,
+      "date": "entre le IXe et le XIe s.",
+      "period": {
+        "start": 800,
+        "end": 1099
+      },
+      "form": "[tšắu̯]",
+      "explanation": "amuïssement de la consonne finale (t_final_apres_V) : t est final après voyelle (diphtongue en u̯) ; entre le IXe et le XIe s., t final après voyelle s’amuït.",
+      "rule_id": "t_final_apres_V"
+    },
+    {
+      "step": 13,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[šắu̯]",
+      "explanation": "réduction de l’affriquée (reduc_affr) : La forme commence par l’affriquée tš issue de CA-, qui se réduit en š au XIIIe siècle.",
+      "rule_id": "reduc_affr"
+    }
+  ],
+  "current_form": "[šắu̯]",
+  "rules_applied": [
+    "amuis_m_final",
+    "syncope_pen",
+    "velar_l",
+    "palat_ka",
+    "dental_ka",
+    "assib_ka",
+    "boulev_voc_u_final",
+    "depal",
+    "amuis_fin",
+    "assourd",
+    "vocal_l",
+    "t_final_apres_V",
+    "reduc_affr"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ],
+    [
+      1900,
+      2000
+    ],
+    [
+      1350,
+      1450
+    ],
+    [
+      1450,
+      1550
+    ],
+    [
+      1400,
+      1600
+    ]
+  ]
+}

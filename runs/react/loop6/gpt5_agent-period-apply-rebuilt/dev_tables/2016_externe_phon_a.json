@@ -1,0 +1,236 @@
+{
+  "etymon": "cantare",
+  "latin_form": "[kantā́rĕ]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[kantárę]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : IIe s. : passage des oppositions de quantité aux timbres; dans [kantā́rĕ], ā > a et ĕ final > ę.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 2,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[k̮antárę]",
+      "explanation": "palatalisation (palat_ka) : k initial devant a est en position forte et se palatalise",
+      "rule_id": "palat_ka"
+    },
+    {
+      "step": 3,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t̮antárę]",
+      "explanation": "dentalisation (dental_ka) : k̮ provient de k + a initial et subit la dentalisation en Ve s.",
+      "rule_id": "dental_ka"
+    },
+    {
+      "step": 4,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t͜šantárę]",
+      "explanation": "assibilation (assib_ka) : t̮ provient de k + a en position forte et, au Ve s., s’assibilise en t͜š (ch).",
+      "rule_id": "assib_ka"
+    },
+    {
+      "step": 5,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[t͜šantáęrę]",
+      "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle tonique á de la syllabe -tár- est libre et n’est pas précédée d’une consonne palatale (elle est précédée de n), donc au VIe s. elle diphtongue en áę.",
+      "rule_id": "diph_fr_a"
+    },
+    {
+      "step": 6,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[t͜šantę́rę]",
+      "explanation": "monophtongaison (monoph_ae) : Nous avons la diphtongue tonique libre áę issue de a long accentué, donc elle se monophthongue en ę̄́ au VIIe siècle.",
+      "rule_id": "monoph_ae"
+    },
+    {
+      "step": 7,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšantę́rę]",
+      "explanation": "dépalatalisation (depal) : L’occlusive affriquée initiale est encore palatale t͜š ; au VIIe s. elle se dépalatalise en tš.",
+      "rule_id": "depal"
+    },
+    {
+      "step": 8,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšantę́r]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale atone n’est pas a et ne relève d’aucune exception (elle suit r seul) : elle s’amuït au VIIe s.",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 9,
+      "date": "XIe s.",
+      "period": {
+        "start": 1000,
+        "end": 1099
+      },
+      "form": "[tšãntę́r]",
+      "explanation": "nasalisation (nasal_a) : Le a est devant une consonne nasale n dans la suite -ant-, en position entravée, donc il se nasalise au XIe s.",
+      "rule_id": "nasal_a"
+    },
+    {
+      "step": 10,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[šãntę́r]",
+      "explanation": "réduction de l’affriquée (reduc_affr) : La forme actuelle commence par l’affriquée tš issue de /k/ palatalisé ; en XIIIe s., toutes les affriquées se réduisent en fricatives.",
+      "rule_id": "reduc_affr"
+    },
+    {
+      "step": 11,
+      "date": "XIVe s.",
+      "period": {
+        "start": 1300,
+        "end": 1399
+      },
+      "form": "[šãntę́]",
+      "explanation": "amuïssement de la consonne finale (r_final) : La forme porte un r final [šãntę́r] : en XIVe s., l’amuïssement des consonnes finales supprime ce r.",
+      "rule_id": "r_final"
+    },
+    {
+      "step": 12,
+      "date": "fin XVIe-1re moitié XVIIe s.",
+      "period": {
+        "start": 1575,
+        "end": 1649
+      },
+      "form": "[šãtę́]",
+      "explanation": "dénasalisation partielle (denasal) : La voyelle nasale ã est suivie de n implosive devant t : Ṽ + n implosive > Ṽ (fin XVIe–début XVIIe s.).",
+      "rule_id": "denasal"
+    }
+  ],
+  "current_form": "[šãtę́]",
+  "rules_applied": [
+    "boulev_voc_e_o",
+    "boulev_quant",
+    "palat_ka",
+    "dental_ka",
+    "assib_ka",
+    "diph_fr_a",
+    "monoph_ae",
+    "depal",
+    "amuis_fin",
+    "nasal_a",
+    "reduc_affr",
+    "r_final",
+    "denasal"
+  ],
+  "rules_without_visible_change": [
+    "boulev_quant"
+  ],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      200,
+      300
+    ],
+    [
+      300,
+      400
+    ],
+    [
+      400,
+      500
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      1000
+    ],
+    [
+      1000,
+      1100
+    ],
+    [
+      1100,
+      1200
+    ],
+    [
+      1200,
+      1300
+    ],
+    [
+      1300,
+      1400
+    ],
+    [
+      1400,
+      1500
+    ],
+    [
+      1500,
+      1600
+    ],
+    [
+      1600,
+      1700
+    ],
+    [
+      1700,
+      1800
+    ],
+    [
+      1800,
+      1900
+    ],
+    [
+      1900,
+      2000
+    ]
+  ]
+}
