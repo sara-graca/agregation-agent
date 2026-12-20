@@ -1,0 +1,77 @@
+{
+  "etymon": "regem",
+  "latin_form": "[rḗgĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[rḗgĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : La finale -m de polysyllabe est perdue selon la règle amuis_m_final.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[rẹ́gę]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle pénultième atone (ĕ) est boulevée en ę dans la période IIe s.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 3,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[rẹ́i̯gę]",
+      "explanation": "diphtongaison spontanée (diph_fr_e) : La voyelle fermée tonique libre ẹ dans [rẹ́gę] est soumise à la diphtongaison spontanée, transformant ẹ́ > ẹ́i̯.",
+      "rule_id": "diph_fr_e"
+    },
+    {
+      "step": 4,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[rẹ́i̯g]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : la voyelle finale ę est atone et non a, donc elle est amuisée",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[rẹ́i̯g]",
+  "rules_applied": [
+    "amuis_m_final",
+    "boulev_voc_e_o",
+    "diph_fr_e",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      300
+    ],
+    [
+      300,
+      500
+    ],
+    [
+      500,
+      700
+    ]
+  ]
+}

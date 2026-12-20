@@ -1,8 +1,8 @@
 # qwen8b_agent-period-apply — dev
 
-Model `qwen3:8b`, prompt `react-period-apply`, last run 2026-12-20T00:36:53+00:00.
+Model `qwen3:8b`, prompt `react-period-apply`, last run 2026-12-20T14:41:02+00:00.
 
-Change from `agent/qwen8b_agent-period`: Loop 5: new tools start_derivation, apply_rule and submit (tools/derivation.py). The model chooses the rules; the code of the heuristic checks their conditions and writes the forms (prompt react-period-apply); max_turns 15 -> 40 because each rule is one call
+Change from `react/loop2/qwen8b_agent-period`: Loop 5: new tools start_derivation, apply_rule and submit (tools/derivation.py). The model chooses the rules; the code of the heuristic checks their conditions and writes the forms (prompt react-period-apply); max_turns 15 -> 40 because each rule is one call
 
 ## Summary
 
@@ -24,7 +24,7 @@ Errors (number of model steps with each tag): diacritic 16, missing_chars 11, su
 | word | Latin form | jury steps found | model steps right | order | final form | dates | main errors |
 |---|---|---|---|---|---|---|---|
 | cantare > chanter | ✓ | 0/13 | 0/5 | – | ✗ | – | diacritic, missing_chars |
-| bonitate > bonté | ✓ | 0/15 | 0/2 | – | ✗ | – | diacritic, missing_chars |
+| bonitate > bonté | ✓ | 0/15 | 0/2 | – | ✗ | – | missing_chars, diacritic |
 | pugnos > poinz | ✓ | 2/17 | 2/2 | 1.00 | ✗ | 1.00 | – |
 | regem > rei | ✓ | 1/11 | 1/2 | – | ✗ | 1.00 | diacritic |
 | peccatos > pechiez | ✓ | 0/24 | 0/5 | – | ✗ | – | diacritic, missing_chars |

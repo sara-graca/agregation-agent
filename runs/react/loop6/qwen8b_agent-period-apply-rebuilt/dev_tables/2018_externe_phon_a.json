@@ -1,0 +1,49 @@
+{
+  "etymon": "pugnos",
+  "latin_form": "[púṅnōs]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[púṅns]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale atone 'ō' de [púṅnōs] subit l'amuïssement et devient zero, laissant [púṅn].",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 2,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[púṅn]",
+      "explanation": "amuïssement de la consonne finale (s_final) : La consonne finale 's' est amuïse en français au XIIIe siècle.",
+      "rule_id": "s_final"
+    }
+  ],
+  "current_form": "[púṅn]",
+  "rules_applied": [
+    "amuis_fin",
+    "s_final"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      500
+    ],
+    [
+      500,
+      1000
+    ],
+    [
+      1000,
+      1500
+    ]
+  ]
+}

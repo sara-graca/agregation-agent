@@ -1,0 +1,73 @@
+{
+  "etymon": "bonitate",
+  "latin_form": "[bŏnĭtā́tĕ]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "entre le IIIe et le Ve s.",
+      "period": {
+        "start": 200,
+        "end": 499
+      },
+      "form": "[bŏntā́tĕ]",
+      "explanation": "amuïssement de la voyelle prétonique interne (syncope_pret) : La voyelle prétonique interne 'ĭ' (dans la syllabe 'ĭt') devient ẹ car elle est en syllabe ouverte et non tonique.",
+      "rule_id": "syncope_pret"
+    },
+    {
+      "step": 2,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 350,
+        "end": 399
+      },
+      "form": "[bŏntā́dĕ]",
+      "explanation": "sonorisation (sonorisation) : Le 't' est intervocalique entre 'n' et 'a' et est donc sonorisé en 'd'.",
+      "rule_id": "sonorisation"
+    },
+    {
+      "step": 3,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[bŏntā́d]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ĕ' est atone et non 'a', donc elle est amuïse en [bŏntā́d]",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 4,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[bŏntā́t]",
+      "explanation": "assourdissement (assourd) : La consonne sonore 'd' finale après l'amuïssement de la voyelle finale est assourdie en [bŏntā́t]",
+      "rule_id": "assourd"
+    }
+  ],
+  "current_form": "[bŏntā́t]",
+  "rules_applied": [
+    "syncope_pret",
+    "sonorisation",
+    "amuis_fin",
+    "assourd"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      100,
+      300
+    ],
+    [
+      300,
+      500
+    ],
+    [
+      500,
+      700
+    ]
+  ]
+}

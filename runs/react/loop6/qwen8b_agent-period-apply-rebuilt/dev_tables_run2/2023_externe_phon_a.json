@@ -1,0 +1,45 @@
+{
+  "etymon": "calidum",
+  "latin_form": "[kālī́dŭm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[kālī́δŭm]",
+      "explanation": "spirantisation (spir_d) : Le /d/ est intervocalique entre /i̱/ et /u̱m/, donc il est spirantisé en /δ/.",
+      "rule_id": "spir_d"
+    },
+    {
+      "step": 2,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[kālī́δm]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ŭ' est atone et non 'a', donc elle est amuïsse et disparaît.",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[kālī́δm]",
+  "rules_applied": [
+    "spir_d",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      1,
+      500
+    ],
+    [
+      501,
+      1000
+    ]
+  ]
+}

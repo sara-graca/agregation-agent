@@ -1,0 +1,69 @@
+{
+  "etymon": "peccatos",
+  "latin_form": "[pekkā́tōs]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[pękkátọs]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle finale ō (longue) est transformée en ọ selon la règle de bouleversement vocalique.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 2,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 350,
+        "end": 399
+      },
+      "form": "[pękkádọs]",
+      "explanation": "sonorisation (sonorisation) : La consonne sourde intervocalique 't' de [pękkátọs] est sonorisée en 'd' (fin IVe s.).",
+      "rule_id": "sonorisation"
+    },
+    {
+      "step": 3,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[pękkáędọs]",
+      "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle tonique libre 'á' dans la syllabe 'ká' est sujette à la diphtongaison spontanée car non précédée de consonne palatale.",
+      "rule_id": "diph_fr_a"
+    }
+  ],
+  "current_form": "[pękkáędọs]",
+  "rules_applied": [
+    "boulev_voc_e_o",
+    "sonorisation",
+    "diph_fr_a"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      100,
+      300
+    ],
+    [
+      300,
+      500
+    ],
+    [
+      500,
+      700
+    ],
+    [
+      700,
+      500
+    ],
+    [
+      700,
+      900
+    ]
+  ]
+}

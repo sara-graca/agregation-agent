@@ -1,0 +1,47 @@
+{
+  "etymon": "cantare",
+  "latin_form": "[kantā́rĕ]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[k̮antā́rĕ]",
+      "explanation": "palatalisation (palat_ka) : Le k initial devant la voyelle a est palatalisé en k̮.",
+      "rule_id": "palat_ka"
+    },
+    {
+      "step": 2,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[k̮antā́r]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale atone 'e' est amuïsse et disparaît, laissant [k̮antā́r]",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[k̮antā́r]",
+  "rules_applied": [
+    "palat_ka",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {
+    "depal": "the sound that this rule changes (t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n) is not in [k̮antā́r]"
+  },
+  "periods_seen": [
+    [
+      100,
+      500
+    ],
+    [
+      500,
+      1000
+    ]
+  ]
+}

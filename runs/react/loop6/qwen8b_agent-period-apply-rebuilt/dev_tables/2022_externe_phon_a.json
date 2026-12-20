@@ -1,0 +1,53 @@
+{
+  "etymon": "meliorem",
+  "latin_form": "[mĕlĭṓrĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[mĕlĭṓrĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : La finale -m du mot polysyllabique meliorem est amuïsie selon la règle 'amuïssement de la consonne finale'.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[mĕlĭṓr]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale [ĕ] est atone et non-a, donc elle est amuiisée en [Ø], laissant [mĕlĭṓr]",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[mĕlĭṓr]",
+  "rules_applied": [
+    "amuis_m_final",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      100
+    ],
+    [
+      100,
+      300
+    ],
+    [
+      300,
+      500
+    ],
+    [
+      500,
+      700
+    ]
+  ]
+}

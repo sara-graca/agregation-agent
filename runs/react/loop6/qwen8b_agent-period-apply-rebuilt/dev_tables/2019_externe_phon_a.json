@@ -1,0 +1,49 @@
+{
+  "etymon": "regem",
+  "latin_form": "[rḗgĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[rḗgĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : La forme [rḗgĕm] est un polysyllabe terminé par -m, ce qui permet l'amuïssement de la consonne finale.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[rḗg]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale atone 'e' est amuiisée en Ø, car elle n'est pas 'a' et n'est pas protégée par des exceptions (pas de consonne + l/r, pas de syncope tardive, etc.).",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[rḗg]",
+  "rules_applied": [
+    "amuis_m_final",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      0
+    ],
+    [
+      0,
+      500
+    ],
+    [
+      500,
+      1000
+    ]
+  ]
+}

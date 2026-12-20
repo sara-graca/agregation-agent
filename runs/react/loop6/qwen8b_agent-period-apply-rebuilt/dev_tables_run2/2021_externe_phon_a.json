@@ -1,0 +1,49 @@
+{
+  "etymon": "cinerem",
+  "latin_form": "[kĭ́nĕrĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "entre le Ier s. av. J.-C. et le Ve s.",
+      "period": {
+        "start": -100,
+        "end": 499
+      },
+      "form": "[kĭ́nrĕm]",
+      "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La voyelle pénultième atone (rĕ) de la proparoxytone [kĭ́nĕrĕm] est amuïsie et disparue.",
+      "rule_id": "syncope_pen"
+    },
+    {
+      "step": 2,
+      "date": "au plus tard fin IVe s.",
+      "period": {
+        "start": 200,
+        "end": 399
+      },
+      "form": "[kĭ́ndrĕm]",
+      "explanation": "consonne épenthétique (epenthese) : Contact de deux consonnes (n + r) après amuïssement de la voyelle pénultième : n+r > ndr.",
+      "rule_id": "epenthese"
+    }
+  ],
+  "current_form": "[kĭ́ndrĕm]",
+  "rules_applied": [
+    "syncope_pen",
+    "epenthese"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      300,
+      900
+    ],
+    [
+      900,
+      1500
+    ],
+    [
+      1500,
+      1900
+    ]
+  ]
+}

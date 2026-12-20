@@ -1,0 +1,89 @@
+{
+  "etymon": "cantare",
+  "latin_form": "[kantā́rĕ]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[k̮antā́rĕ]",
+      "explanation": "palatalisation (palat_ka) : Le 'k' initial devant 'a' dans une position forte (initiale) est palatalisé en k̮ selon la règle palat_ka.",
+      "rule_id": "palat_ka"
+    },
+    {
+      "step": 2,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t̮antā́rĕ]",
+      "explanation": "dentalisation (dental_ka) : Le k̮ issu de palat_ka (k + a) est dentalisé en t̮ selon la règle dental_ka.",
+      "rule_id": "dental_ka"
+    },
+    {
+      "step": 3,
+      "date": "Ve s.",
+      "period": {
+        "start": 400,
+        "end": 499
+      },
+      "form": "[t͜šantā́rĕ]",
+      "explanation": "assibilation (assib_ka) : Le t̮ est issu de k + a (chuintante, pas sifflante) et se subit d'assibilation en t͜š.",
+      "rule_id": "assib_ka"
+    },
+    {
+      "step": 4,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[tšantā́rĕ]",
+      "explanation": "dépalatalisation (depal) : La consonne palatale t͜š est dépalatalisée en tš sous l'effet de la règle depal (VIIe s.).",
+      "rule_id": "depal"
+    }
+  ],
+  "current_form": "[tšantā́rĕ]",
+  "rules_applied": [
+    "palat_ka",
+    "dental_ka",
+    "assib_ka",
+    "depal"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      1,
+      100
+    ],
+    [
+      101,
+      200
+    ],
+    [
+      201,
+      300
+    ],
+    [
+      301,
+      400
+    ],
+    [
+      401,
+      500
+    ],
+    [
+      501,
+      600
+    ],
+    [
+      701,
+      800
+    ]
+  ]
+}

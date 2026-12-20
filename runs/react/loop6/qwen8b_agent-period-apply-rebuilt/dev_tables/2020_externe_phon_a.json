@@ -1,0 +1,97 @@
+{
+  "etymon": "peccatos",
+  "latin_form": "[pekkā́tōs]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[pękkátọs]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle finale ō du proparoxyton est affaiblie en ǫ selon la règle boulev_voc_e_o.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 2,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 300,
+        "end": 399
+      },
+      "form": "[pẹkkátọs]",
+      "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : La voyelle initiale atone ę est fermée en ẹ selon la règle init_fermeture.",
+      "rule_id": "init_fermeture"
+    },
+    {
+      "step": 3,
+      "date": "fin IVe s.",
+      "period": {
+        "start": 350,
+        "end": 399
+      },
+      "form": "[pẹkkádọs]",
+      "explanation": "sonorisation (sonorisation) : La consonne sourde [k] intervocalique est sonorisée en [g] selon la règle sonorisation.",
+      "rule_id": "sonorisation"
+    },
+    {
+      "step": 4,
+      "date": "VIe s.",
+      "period": {
+        "start": 500,
+        "end": 599
+      },
+      "form": "[pẹkkáędọs]",
+      "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle tonique libre 'á' dans [pẹkkádọs] subit la diphtongaison spontanée en 'áa' puis 'áę'",
+      "rule_id": "diph_fr_a"
+    },
+    {
+      "step": 5,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[pẹkkáęds]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ọ' atone dans [pẹkkáędọs] subit l'amuïssement et devient Ø",
+      "rule_id": "amuis_fin"
+    },
+    {
+      "step": 6,
+      "date": "XIIIe s.",
+      "period": {
+        "start": 1200,
+        "end": 1299
+      },
+      "form": "[pẹkkáęd]",
+      "explanation": "amuïssement de la consonne finale (s_final) : La consonne finale [s] est soumise à l'amuïssement de la consonne finale (s_final) dans la période 1000-1500, en liaison.",
+      "rule_id": "s_final"
+    }
+  ],
+  "current_form": "[pẹkkáęd]",
+  "rules_applied": [
+    "boulev_voc_e_o",
+    "init_fermeture",
+    "sonorisation",
+    "diph_fr_a",
+    "amuis_fin",
+    "s_final"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      500
+    ],
+    [
+      500,
+      1000
+    ],
+    [
+      1000,
+      1500
+    ]
+  ]
+}

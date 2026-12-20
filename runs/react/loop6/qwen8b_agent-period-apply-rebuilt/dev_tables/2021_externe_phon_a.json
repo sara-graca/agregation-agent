@@ -1,0 +1,171 @@
+{
+  "etymon": "cinerem",
+  "latin_form": "[kĭ́nĕrĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "entre le Ier s. av. J.-C. et le Ve s.",
+      "period": {
+        "start": -100,
+        "end": 499
+      },
+      "form": "[kĭ́nrĕm]",
+      "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La voyelle pénultième atone de la paroxytone [kĭ́nĕrĕm] subit l'amuïssement et est élidée, laissant [kĭnĕm]",
+      "rule_id": "syncope_pen"
+    },
+    {
+      "step": 2,
+      "date": "IIe s.",
+      "period": {
+        "start": 100,
+        "end": 199
+      },
+      "form": "[kĭ́nręm]",
+      "explanation": "bouleversement vocalique (boulev_voc_e_o) : La règle boulev_voc_e_o s'applique à la voyelle 'ĕ' (e) dans la forme actuelle [kĭ́nrĕm], transformant 'ĕ' en 'ę'.",
+      "rule_id": "boulev_voc_e_o"
+    },
+    {
+      "step": 3,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[kẹ́nręm]",
+      "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle 'ĭ' est remplacée par 'ẹ' selon la règle de bouleversement vocalique IIIe s.",
+      "rule_id": "boulev_voc_i"
+    },
+    {
+      "step": 4,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[k̮ẹ́nręm]",
+      "explanation": "palatalisation (palat_ke) : Le k devant la voyelle e (ę) est palatalisé en k̮ selon la règle de palatalisation IIIe s.",
+      "rule_id": "palat_ke"
+    },
+    {
+      "step": 5,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[t̮ẹ́nręm]",
+      "explanation": "dentalisation (dental_ke) : La consonne k̮ (palatalisée) devant e est substituée par t̮ selon la règle de dentalisation.",
+      "rule_id": "dental_ke"
+    },
+    {
+      "step": 6,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[t͜sẹ́nręm]",
+      "explanation": "assibilation (assib_ke) : La consonne t̮ (dentalisée) est assibilée en t͜s selon la règle d'assibilation.",
+      "rule_id": "assib_ke"
+    }
+  ],
+  "current_form": "[t͜sẹ́nręm]",
+  "rules_applied": [
+    "syncope_pen",
+    "boulev_voc_e_o",
+    "boulev_voc_i",
+    "palat_ke",
+    "dental_ke",
+    "assib_ke"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {
+    "finale_proparox": "the conditions are not met in [t͜sẹ́nręm]."
+  },
+  "periods_seen": [
+    [
+      5,
+      12
+    ],
+    [
+      13,
+      20
+    ],
+    [
+      21,
+      30
+    ],
+    [
+      31,
+      40
+    ],
+    [
+      41,
+      50
+    ],
+    [
+      51,
+      60
+    ],
+    [
+      61,
+      70
+    ],
+    [
+      71,
+      80
+    ],
+    [
+      81,
+      90
+    ],
+    [
+      91,
+      100
+    ],
+    [
+      101,
+      110
+    ],
+    [
+      111,
+      120
+    ],
+    [
+      121,
+      130
+    ],
+    [
+      131,
+      140
+    ],
+    [
+      141,
+      150
+    ],
+    [
+      151,
+      160
+    ],
+    [
+      161,
+      170
+    ],
+    [
+      171,
+      180
+    ],
+    [
+      181,
+      190
+    ],
+    [
+      191,
+      200
+    ],
+    [
+      201,
+      300
+    ]
+  ]
+}

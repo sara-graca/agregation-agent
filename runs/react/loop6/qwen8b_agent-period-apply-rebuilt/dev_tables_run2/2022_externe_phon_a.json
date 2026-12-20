@@ -1,0 +1,57 @@
+{
+  "etymon": "meliorem",
+  "latin_form": "[mĕlĭṓrĕm]",
+  "steps": [
+    {
+      "step": 1,
+      "date": "Ier s. av. J.-C.",
+      "period": {
+        "start": -100,
+        "end": -1
+      },
+      "form": "[mĕlĭṓrĕ]",
+      "explanation": "amuïssement de la consonne finale (amuis_m_final) : La voyelle finale -m de meliorem est amuïsse et disparaît dans les polysyllabes, selon la règle de l'âge archaïque.",
+      "rule_id": "amuis_m_final"
+    },
+    {
+      "step": 2,
+      "date": "IIIe s.",
+      "period": {
+        "start": 200,
+        "end": 299
+      },
+      "form": "[mĕlẹṓrĕ]",
+      "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle ĭ (tonique) dans [mĕlĭṓrĕ] est transformée en ę selon la règle de bouleversement vocalique IIIe s.",
+      "rule_id": "boulev_voc_i"
+    },
+    {
+      "step": 3,
+      "date": "VIIe s.",
+      "period": {
+        "start": 600,
+        "end": 699
+      },
+      "form": "[mĕlẹṓr]",
+      "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale [ĕ] est atone et non 'a', elle est muïse et disparaît.",
+      "rule_id": "amuis_fin"
+    }
+  ],
+  "current_form": "[mĕlẹṓr]",
+  "rules_applied": [
+    "amuis_m_final",
+    "boulev_voc_i",
+    "amuis_fin"
+  ],
+  "rules_without_visible_change": [],
+  "refused_on_current_form": {},
+  "periods_seen": [
+    [
+      -100,
+      500
+    ],
+    [
+      500,
+      1000
+    ]
+  ]
+}
