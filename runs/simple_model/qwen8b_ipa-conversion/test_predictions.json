@@ -1,0 +1,175 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "latin_form": "[ma(n)sio(n)em]",
+    "accent_justification": "L'accent tonique se trouve sur la première syllabe en latin, car la syllabe initiale est courte et la suite du mot contient des voyelles courtes et des consonnes sans diphthonge ou voyelle longue.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[ma(n)sion]",
+        "explanation": "Disparition de la terminaison -em (cas accusatif) en ancien français, laissant la forme [ma(n)sion].",
+        "form_raw": "[ma(n)sion]"
+      },
+      {
+        "step": 2,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[maison]",
+        "explanation": "Perte de la consonne nasale [n] finale, qui se mue en voyelle nasale [ɔ̃] en français moyen.",
+        "form_raw": "[maison]"
+      },
+      {
+        "step": 3,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[mazǫ̃́]",
+        "explanation": "Changement de la voyelle [i] en [a] et fusion de la voyelle nasale [ɔ̃] en [a.zɔ̃], conformément aux tendances de l'ouverture des voyelles en français moderne.",
+        "form_raw": "[ma.zɔ̃]"
+      }
+    ],
+    "final_form": "[mazǫ̃́]",
+    "latin_form_raw": "[ma(n)sio(n)em]",
+    "final_form_raw": "[ma.zɔ̃]"
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "latin_form": "[inžẹ́̄n̮ūm]",
+    "accent_justification": "L'accent tonique se situe sur la syllabe médiane 'gen' (eːn), car en latin, l'accent tonique se situait souvent sur la syllabe médiane dans les mots d'origine grecque, et 'ingenium' est un emprunt grec. La syllabe 'gen' est la syllabe médiane du mot.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIIIe s.",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[enžẹ́̄n̮ūm]",
+        "explanation": "Perte de la syllabe initiale 'i' (i̯) et assimilation de la consonne nasale 'n' avec la voyelle suivante, typique de la transition vers le français ancien. L'accent reste sur la syllabe médiane 'gen'.",
+        "form_raw": "[enˈʒeːnʲuːm]"
+      },
+      {
+        "step": 2,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[enžẹ́̄n̮e]",
+        "explanation": "Changement de la voyelle finale 'uː' en 'e' (déclic de la voyelle muette), et émission de la consonne finale 'm' en 'e' (déclivisation de la consonne finale).",
+        "form_raw": "[enˈʒeːnʲe]"
+      },
+      {
+        "step": 3,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[enžẹ́̄n̮]",
+        "explanation": "Nasalisation de la voyelle finale 'e' en 'ɛ̃' (émission de la consonne nasale 'n' avec la voyelle finale), typique de la transition vers le français moderne.",
+        "form_raw": "[enˈʒeːnʲ]"
+      },
+      {
+        "step": 4,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[ãžẹ́̄n]",
+        "explanation": "Évolution de la voyelle initiale 'e' en 'ɑ̃' (émission de la voyelle nasale 'a' avec la consonne nasale 'n'), et stabilisation de la prononciation moderne.",
+        "form_raw": "[ɑ̃ˈʒeːn]"
+      }
+    ],
+    "final_form": "[ãžẹ́̄n]",
+    "latin_form_raw": "[inˈʒeːnʲuːm]",
+    "final_form_raw": "[ɑ̃ˈʒeːn]"
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "latin_form": "[kānę́s]",
+    "accent_justification": "L'accent tonique est sur la syllabe médiane (« ā ») car le mot « canes » est un mot long, et en latin, l'accent tombe sur la syllabe médiane dans les mots de trois syllabes ou plus, sauf si la dernière syllabe est courte.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[kānę́s]",
+        "explanation": "Forme latine originale. L'accent tonique est sur la syllabe médiane.",
+        "form_raw": "[kānɛs]"
+      },
+      {
+        "step": 2,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[kānę́t]",
+        "explanation": "La finale -s du pluriel latin est remplacée par -t dans le français ancien, en raison de l'absorption de la terminaison plurielle masculine.",
+        "form_raw": "[kānɛt]"
+      },
+      {
+        "step": 3,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[kānę́d]",
+        "explanation": "Le /t/ final de la forme ancienne est remplacé par /d/ en français moyen, en raison de la tendance à remplacer les consonnes finales non nasales par des consonnes nasales.",
+        "form_raw": "[kānɛd]"
+      },
+      {
+        "step": 4,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[kānę̃́]",
+        "explanation": "Le /d/ final est supprimé, et la voyelle /ɛ/ est nasalisée en /ɛ̃/ en raison de la déclinaison de la consonne nasale en fin de mot.",
+        "form_raw": "[kānɛ̃]"
+      },
+      {
+        "step": 5,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[šyę̃́]",
+        "explanation": "Le /k/ initial est palatalisé en /ʃ/ (ch) en raison de l'effet de palatalisation de la consonne /k/ devant la voyelle /i/ (en raison de l'assimilation de la voyelle /i/ issue du changement de /a/ en /i/).",
+        "form_raw": "[ʃjɛ̃]"
+      },
+      {
+        "step": 6,
+        "date": "XVIIIe s.",
+        "period": {
+          "start": 1700,
+          "end": 1799
+        },
+        "form": "[šyę̃́]",
+        "explanation": "La forme finale est stabilisée en français moderne, avec la suppression du /d/ et la palatalisation du /k/ en /ʃ/.",
+        "form_raw": "[ʃjɛ̃]"
+      }
+    ],
+    "final_form": "[šyę̃́]",
+    "latin_form_raw": "[kānɛs]",
+    "final_form_raw": "[ʃjɛ̃]"
+  }
+]

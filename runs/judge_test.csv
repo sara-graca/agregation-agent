@@ -1,4 +1,33 @@
 ﻿config,run,word,step,previous_form,form,explanation,change_in_jury_steps,conditions_met,applied_right
+qwen8b_ipa-conversion,1,*ma(n)sionem,1,[ma(n)sio(n)em],[ma(n)sion],"Disparition de la terminaison -em (cas accusatif) en ancien français, laissant la forme [ma(n)sion].",yes,yes,yes
+qwen8b_ipa-conversion,1,*ma(n)sionem,2,[ma(n)sion],[maison],"Perte de la consonne nasale [n] finale, qui se mue en voyelle nasale [ɔ̃] en français moyen.",no,,
+qwen8b_ipa-conversion,1,*ma(n)sionem,3,[maison],[ma.zɔ̃],"Changement de la voyelle [i] en [a] et fusion de la voyelle nasale [ɔ̃] en [a.zɔ̃], conformément aux tendances de l'ouverture des voyelles en français moderne.",no,,
+qwen8b_ipa-conversion,1,ingenium,1,[inˈʒeːnʲuːm],[enˈʒeːnʲuːm],"Perte de la syllabe initiale 'i' (i̯) et assimilation de la consonne nasale 'n' avec la voyelle suivante, typique de la transition vers le français ancien. L'accent reste sur la syllabe médiane 'gen'.",yes,yes,yes
+qwen8b_ipa-conversion,1,ingenium,2,[enˈʒeːnʲuːm],[enˈʒeːnʲe],"Changement de la voyelle finale 'uː' en 'e' (déclic de la voyelle muette), et émission de la consonne finale 'm' en 'e' (déclivisation de la consonne finale).",no,,
+qwen8b_ipa-conversion,1,ingenium,3,[enˈʒeːnʲe],[enˈʒeːnʲ],"Nasalisation de la voyelle finale 'e' en 'ɛ̃' (émission de la consonne nasale 'n' avec la voyelle finale), typique de la transition vers le français moderne.",no,,
+qwen8b_ipa-conversion,1,ingenium,4,[enˈʒeːnʲ],[ɑ̃ˈʒeːn],"Évolution de la voyelle initiale 'e' en 'ɑ̃' (émission de la voyelle nasale 'a' avec la consonne nasale 'n'), et stabilisation de la prononciation moderne.",yes,yes,yes
+qwen8b_ipa-conversion,1,canes,2,[kānɛs],[kānɛt],"La finale -s du pluriel latin est remplacée par -t dans le français ancien, en raison de l'absorption de la terminaison plurielle masculine.",no,,
+qwen8b_ipa-conversion,1,canes,3,[kānɛt],[kānɛd],"Le /t/ final de la forme ancienne est remplacé par /d/ en français moyen, en raison de la tendance à remplacer les consonnes finales non nasales par des consonnes nasales.",no,,
+qwen8b_ipa-conversion,1,canes,4,[kānɛd],[kānɛ̃],"Le /d/ final est supprimé, et la voyelle /ɛ/ est nasalisée en /ɛ̃/ en raison de la déclinaison de la consonne nasale en fin de mot.",no,,
+qwen8b_ipa-conversion,1,canes,5,[kānɛ̃],[ʃjɛ̃],Le /k/ initial est palatalisé en /ʃ/ (ch) en raison de l'effet de palatalisation de la consonne /k/ devant la voyelle /i/ (en raison de l'assimilation de la voyelle /i/ issue du changement de /a/ en /i/).,yes,yes,yes
+qwen8b_ipa-conversion,2,*ma(n)sionem,1,[ma(n)isɔ̃nem],[ma(n)isɔ̃n],"Perte du suffixe final -m (m) dans le génitif singulier, qui est réduit à une voyelle nasale. Le « m » est supprimé, laissant une voyelle nasale en position finale.",yes,yes,yes
+qwen8b_ipa-conversion,2,ingenium,2,[ɪŋˈʒeː.njʊm],[ɪŋˈʒeː.njʊ],"Perte du suffixe -um en -u, typique de la transition vers le latin vulgaire.",yes,yes,yes
+qwen8b_ipa-conversion,2,ingenium,3,[ɪŋˈʒeː.njʊ],[ɪŋˈʒeː.nj],"Perte de la voyelle finale -u, et fusion de la consonne nasale -n et de la consonne -j (ancêtre du -g) dans un son nasal prolongé.",yes,yes,yes
+qwen8b_ipa-conversion,2,ingenium,7,[ɪŋˈʒeː.nj],[ɑ̃ˈʒɛ̃],"Évolution de la voyelle ouverte [ɪ] en [ɑ̃] et de la voyelle [eː] en [ɛ̃], avec un accent tonique sur la première syllabe.",yes,yes,yes
+qwen8b_ipa-conversion,2,canes,2,[kānes],[chānes],"Le /k/ latine se transforme en /ch/ (phonème français), en raison de l'évolution des consonnes nasales et des fricatives en français ancien.",yes,yes,yes
+qwen8b_ipa-conversion,2,canes,3,[chānes],[čiēns],"La voyelle /a/ devient /i/ en raison de l'évolution des voyelles en français ancien, et le /s/ finalement devient /n/ (s'adaptant à la prononciation du mot en français médiéval).",yes,yes,yes
+qwen8b_ipa-conversion,2,canes,4,[čiēns],[čiēn],"Le /s/ finalement est remplacé par /n/ (phénomène de rapprochement consonantique), et la voyelle /e/ est nasalisée pour refléter la prononciation du mot en français moyen.",yes,yes,yes
+qwen8b_ipa-conversion,2,canes,5,[čiēn],[ʃjɛ̃],"Le /ch/ se transforme en /ʃ/ (phonème moderne), et la voyelle /e/ devient /ɛ̃/ (nasalisation) pour refléter la prononciation actuelle du mot.",yes,yes,yes
+qwen8b_ipa-conversion,3,*ma(n)sionem,2,[man.si̯o],[man.se],"Perte de la terminaison -io et évolution du -s en -se (consonne finale), typique de l'ancien français.",no,,
+qwen8b_ipa-conversion,3,*ma(n)sionem,3,[man.se],[ma.i.zɔ̯n],"Évolution de la consonne finale -se en -zɔ̯n (souffle nasalisé), marquant la transition vers le français moyen.",no,,
+qwen8b_ipa-conversion,3,*ma(n)sionem,4,[ma.i.zɔ̯n],[ma.zɔ̯n],"Fixation de la prononciation moderne, avec le z et le nasalisme persistant, conformément au français standard.",no,,
+qwen8b_ipa-conversion,3,ingenium,4,[in-jɛ̃njuːm],[ɛ̃ʒinjɛ̃],Perte du -ium et transformation de /jɛ̃njuːm/ en /ɛ̃ʒinjɛ̃/ (diphthongisation de /juː/ en /ʒ/),no,,
+qwen8b_ipa-conversion,3,ingenium,6,[ɛ̃ʒinjɛ̃],[ɛ̃ʒin],Perte du /jɛ̃/ final (simplification de la syllabe finale),no,,
+qwen8b_ipa-conversion,3,ingenium,8,[ɛ̃ʒin],[ɑ̃ʒɛ̃],Changement de /ɛ̃/ en /ɑ̃/ et de /j/ en /ʒ/ (évolutions du moyen français vers le français moderne),yes,yes,yes
+qwen8b_ipa-conversion,3,canes,2,[kānes],[kīnes],"La voyelle « a » est rapprochée (frontalisation) en « i », un phénomène de rapprochement des voyelles en français ancien.",no,,
+qwen8b_ipa-conversion,3,canes,3,[kīnes],[kīn],"La fin du mot (« s ») est perdue en ancien français, ce qui transforme le pluriel « canes » en singulier « canis ».",yes,yes,yes
+qwen8b_ipa-conversion,3,canes,5,[kīn],[kʲiɛ̃],"La voyelle « i » est rapprochée en « jɛ̃ », un phénomène de déclinaison de la voyelle en français ancien.",no,,
+qwen8b_ipa-conversion,3,canes,6,[kʲiɛ̃],[ʃiɛ̃],"Le « kʲ » est remplacé par « ʃ », un phénomène de déclinaison de la consonne en français moderne.",yes,yes,yes
 gpt5-v4,1,*ma(n)sionem,1,[mansiṓnem],[mansiṓne],Chute régulière du -m final en latin tardif.,yes,yes,yes
 gpt5-v4,1,*ma(n)sionem,2,[mansiṓne],[mansjōne],"Yodisation de i devant voyelle: dans -iō-, i devient yod [j] en hiatus, d’où -sjō-.",yes,yes,yes
 gpt5-v4,1,*ma(n)sionem,3,[mansjōne],[manzjōne],Voisement de s entre sonores (ici entre n et j): s > z en gallo-roman dans l’environnement intervocalique ou entre sonantes.,yes,no,

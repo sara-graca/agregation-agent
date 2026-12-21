@@ -1,0 +1,197 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "latin_form": "[ma(n)isǫ̃nẹ́m]",
+    "accent_justification": "L'accent tonique est placé sur la syllabe « is » car, dans le génitif singulier des noms en -īs (comme « manīs »), l'accent est généralement porté sur la syllabe médiane en latin classique.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[ma(n)isǫ̃́n]",
+        "explanation": "Perte du suffixe final -m (m) dans le génitif singulier, qui est réduit à une voyelle nasale. Le « m » est supprimé, laissant une voyelle nasale en position finale.",
+        "form_raw": "[ma(n)isɔ̃n]"
+      },
+      {
+        "step": 2,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[ma(n)isǫ̃́n]",
+        "explanation": "Nasalisation du « n » en position finale, transformant le « n » en une voyelle nasale [ɔ̃]. Ce phénomène est lié à la tendance des consonnes finales à s'assimiler à la voyelle suivante en français ancien.",
+        "form_raw": "[ma(n)isɔ̃n]"
+      },
+      {
+        "step": 3,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[ma(n)isǫ̃́n]",
+        "explanation": "Perte du « s » final, qui est assimilé à la voyelle nasale [ɔ̃], aboutissant à la forme [ma(n)isɔ̃n].",
+        "form_raw": "[ma(n)isɔ̃n]"
+      }
+    ],
+    "final_form": "[ma(n)isǫ̃́n]",
+    "latin_form_raw": "[ma(n)isɔ̃nem]",
+    "final_form_raw": "[ma(n)isɔ̃n]"
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "latin_form": "[iṅžẹ́̄nyum]",
+    "accent_justification": "L'accent tonique tombe sur la seconde syllabe (ˈʒeː) car le radical du mot est formé par un voyelle longue (eː) suivie d'une consonne nasale (n) et d'une voyelle courte (u), ce qui est typique des mots latins avec un radical en -eːn-.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "V s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[iṅžẹ́̄nyum]",
+        "explanation": "Forme latine originale avec l'accent tonique sur la seconde syllabe. Le -um final est conservé.",
+        "form_raw": "[ɪŋˈʒeː.njʊm]"
+      },
+      {
+        "step": 2,
+        "date": "VI s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[iṅžẹ́̄nyu]",
+        "explanation": "Perte du suffixe -um en -u, typique de la transition vers le latin vulgaire.",
+        "form_raw": "[ɪŋˈʒeː.njʊ]"
+      },
+      {
+        "step": 3,
+        "date": "VII s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[iṅžẹ́̄ny]",
+        "explanation": "Perte de la voyelle finale -u, et fusion de la consonne nasale -n et de la consonne -j (ancêtre du -g) dans un son nasal prolongé.",
+        "form_raw": "[ɪŋˈʒeː.nj]"
+      },
+      {
+        "step": 4,
+        "date": "XI s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[iṅžẹ́̄ny]",
+        "explanation": "Conservation de la forme au début du français ancien, avec une prononciation nasale.",
+        "form_raw": "[ɪŋˈʒeː.nj]"
+      },
+      {
+        "step": 5,
+        "date": "XII s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[iṅžẹ́̄ny]",
+        "explanation": "Transformation de la consonne nasale en un son palatalisé, avec un accent tonique sur la première syllabe.",
+        "form_raw": "[ɪŋˈʒeː.nj]"
+      },
+      {
+        "step": 6,
+        "date": "XIV s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[iṅžẹ́̄ny]",
+        "explanation": "Perte de la voyelle finale -u et transformation de la consonne nasale en un son palatalisé.",
+        "form_raw": "[ɪŋˈʒeː.nj]"
+      },
+      {
+        "step": 7,
+        "date": "XVI s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[ãžę̃́]",
+        "explanation": "Évolution de la voyelle ouverte [ɪ] en [ɑ̃] et de la voyelle [eː] en [ɛ̃], avec un accent tonique sur la première syllabe.",
+        "form_raw": "[ɑ̃ˈʒɛ̃]"
+      }
+    ],
+    "final_form": "[ãžę̃́]",
+    "latin_form_raw": "[ɪŋˈʒeː.njʊm]",
+    "final_form_raw": "[ɑ̃ˈʒɛ̃]"
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "latin_form": "[kānes]",
+    "accent_justification": "L'accent tonique est sur la syllabe médiane (« ā »), car en latin, les mots de deux syllabes ou plus ont l'accent sur la syllabe médiane ou finale, selon les régles de l'accentuation classique.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[kānes]",
+        "explanation": "Forme latine originale. L'accent est sur la syllabe médiane (« ā »), conformément aux règles d'accentuation latine.",
+        "form_raw": "[kānes]"
+      },
+      {
+        "step": 2,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[chānes]",
+        "explanation": "Le /k/ latine se transforme en /ch/ (phonème français), en raison de l'évolution des consonnes nasales et des fricatives en français ancien.",
+        "form_raw": "[chānes]"
+      },
+      {
+        "step": 3,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[čiēns]",
+        "explanation": "La voyelle /a/ devient /i/ en raison de l'évolution des voyelles en français ancien, et le /s/ finalement devient /n/ (s'adaptant à la prononciation du mot en français médiéval).",
+        "form_raw": "[čiēns]"
+      },
+      {
+        "step": 4,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[čiēn]",
+        "explanation": "Le /s/ finalement est remplacé par /n/ (phénomène de rapprochement consonantique), et la voyelle /e/ est nasalisée pour refléter la prononciation du mot en français moyen.",
+        "form_raw": "[čiēn]"
+      },
+      {
+        "step": 5,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[šyę̃́]",
+        "explanation": "Le /ch/ se transforme en /ʃ/ (phonème moderne), et la voyelle /e/ devient /ɛ̃/ (nasalisation) pour refléter la prononciation actuelle du mot.",
+        "form_raw": "[ʃjɛ̃]"
+      }
+    ],
+    "final_form": "[šyę̃́]",
+    "latin_form_raw": "[kānes]",
+    "final_form_raw": "[ʃjɛ̃]"
+  }
+]
