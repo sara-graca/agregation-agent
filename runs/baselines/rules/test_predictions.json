@@ -1,0 +1,486 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "latin_form": "[mansĭṓnĕm]",
+    "accent_justification": "accent sur la pénultième syllabe, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "époque archaïque, achevé avant le Ier s. ap. J.-C.",
+        "period": {
+          "start": -300,
+          "end": -1
+        },
+        "form": "[masiónem]",
+        "explanation": "amuïssement de [n] devant [s] (amuis_n_s) : ns > s ; nf > f"
+      },
+      {
+        "step": 2,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[masióne]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : m > Ø"
+      },
+      {
+        "step": 3,
+        "date": "fin du Ier s. av. J.-C.",
+        "period": {
+          "start": -50,
+          "end": -1
+        },
+        "form": "[masyóne]",
+        "explanation": "consonification (hiatus_y_w) : ĭ, ĕ > y ; ŭ > w"
+      },
+      {
+        "step": 4,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[masyọ́nę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : ĕ > ę ; ŏ > ǫ ; ē > ẹ ; ō > ọ ; ā, ă > a"
+      },
+      {
+        "step": 5,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[mas̮ọ́nę]",
+        "explanation": "palatalisation (palat_sy) : s + y > s̮"
+      },
+      {
+        "step": 6,
+        "date": "au moment de la palatalisation",
+        "period": {
+          "start": 100,
+          "end": 399
+        },
+        "form": "[mays̮ọ́nę]",
+        "explanation": "yod de transition (yod_transition) : V + C̮ > V y C̮"
+      },
+      {
+        "step": 7,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[mays̮ọ́u̯nę]",
+        "explanation": "diphtongaison spontanée (diph_fr_o) : ọ́ > ọ́ọ > ọ́u̯"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[mays̮ọ́u̯n]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : V > Ø"
+      },
+      {
+        "step": 9,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[maysọ́u̯n]",
+        "explanation": "dépalatalisation (depal) : t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n"
+      },
+      {
+        "step": 10,
+        "date": "IXe s. (VIIe devant n̮ implosif)",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[mai̯sọ́u̯n]",
+        "explanation": "diphtongue par coalescence (coalesc_y) : V + y > V i̯"
+      },
+      {
+        "step": 11,
+        "date": "XIe s. (2e moitié)",
+        "period": {
+          "start": 1050,
+          "end": 1099
+        },
+        "form": "[mai̯sẹ́u̯n]",
+        "explanation": "différenciation (ou_eu) : ọ́u̯ > ẹ́u̯"
+      },
+      {
+        "step": 12,
+        "date": "XIIe s.¹",
+        "period": {
+          "start": 1100,
+          "end": 1149
+        },
+        "form": "[mai̯sœ̣́u̯n]",
+        "explanation": "labialisation (eu_oeu) : ẹ́u̯ > œ̣́u̯"
+      },
+      {
+        "step": 13,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[mẹi̯sœ̣́u̯n]",
+        "explanation": "monophtongaison (ai_e) : ai̯ > ẹi̯ > ę"
+      },
+      {
+        "step": 14,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[męsœ̣́u̯n]",
+        "explanation": "monophtongaison (ai_e) : ai̯ > ẹi̯ > ę"
+      },
+      {
+        "step": 15,
+        "date": "fin XIIe-XIIIe s.¹",
+        "period": {
+          "start": 1175,
+          "end": 1249
+        },
+        "form": "[męsœ̣́n]",
+        "explanation": "monophtongaison (oeu_oe) : œ̣́u̯ > œ̣́"
+      },
+      {
+        "step": 16,
+        "date": "XVIe s.²-XVIIe s.¹",
+        "period": {
+          "start": 1550,
+          "end": 1649
+        },
+        "form": "[męsœ̨́n]",
+        "explanation": "loi de position (loi_position) : œ̣ > œ̨ ; ẹ > ę (devant consonne articulée)"
+      }
+    ],
+    "final_form": "[męsœ̨́n]"
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "latin_form": "[ingĕ́nĭŭm]",
+    "accent_justification": "accent sur la pénultième syllabe, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[iṅgéniu]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : m > Ø"
+      },
+      {
+        "step": 2,
+        "date": "fin du Ier s. av. J.-C.",
+        "period": {
+          "start": -50,
+          "end": -1
+        },
+        "form": "[iṅgényu]",
+        "explanation": "consonification (hiatus_y_w) : ĭ, ĕ > y ; ŭ > w"
+      },
+      {
+        "step": 3,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[iṅgę́nyu]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : ĕ > ę ; ŏ > ǫ ; ē > ẹ ; ō > ọ ; ā, ă > a"
+      },
+      {
+        "step": 4,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[iṅgę́n̮u]",
+        "explanation": "palatalisation (palat_ny) : n + y > n̮"
+      },
+      {
+        "step": 5,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[ẹṅgę́n̮u]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : ĭ > ẹ"
+      },
+      {
+        "step": 6,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[ẹṅgíęn̮u]",
+        "explanation": "diphtongaison spontanée (diph_romane_e) : ę́ > ę́ę > íę"
+      },
+      {
+        "step": 7,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[ẹṅgíęn̮ọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_u_final) : ŭ > ọ"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[ẹṅgíẹn̮ọ]",
+        "explanation": "assimilation (diph_ie_rappr) : íę > íẹ"
+      },
+      {
+        "step": 9,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[ẹṅgíẹn̮]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : V > Ø"
+      },
+      {
+        "step": 10,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[ẹṅgíẹi̯n]",
+        "explanation": "dépalatalisation (depal) : t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n"
+      },
+      {
+        "step": 11,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[ẹṅgíẹĩn]",
+        "explanation": "nasalisation (nasal_diph_2) : V i̯ + n > V ĩ"
+      },
+      {
+        "step": 12,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[ẹ̃ṅgíẹĩn]",
+        "explanation": "nasalisation (nasal_e) : ẹ, ę + n/m > ẹ̃, ę̃"
+      },
+      {
+        "step": 13,
+        "date": "fin XIe s.",
+        "period": {
+          "start": 1050,
+          "end": 1099
+        },
+        "form": "[ãṅgíẹĩn]",
+        "explanation": "action ouvrante de la nasalisation (nasal_e_ouv) : ẹ̃ > ã (entravé ou initial) ; ẹ̃ tonique libre > ę̃"
+      },
+      {
+        "step": 14,
+        "date": "fin XVIe-1re moitié XVIIe s.",
+        "period": {
+          "start": 1575,
+          "end": 1649
+        },
+        "form": "[ãṅgíẹĩ]",
+        "explanation": "dénasalisation partielle (denasal) : Ṽ + n implosive > Ṽ ; Ṽ + n explosive > V + n"
+      }
+    ],
+    "final_form": "[ãṅgíẹĩ]"
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "latin_form": "[kā́nēs]",
+    "accent_justification": "accent sur la pénultième syllabe, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kánẹs]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : ĕ > ę ; ŏ > ǫ ; ē > ẹ ; ō > ọ ; ā, ă > a"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮ánẹs]",
+        "explanation": "palatalisation (palat_ka) : k + a > k̮"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t̮ánẹs]",
+        "explanation": "dentalisation (dental_ka) : k̮ > t̮"
+      },
+      {
+        "step": 4,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t͜šánẹs]",
+        "explanation": "assibilation (assib_ka) : t̮ > t͜š"
+      },
+      {
+        "step": 5,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 450,
+          "end": 599
+        },
+        "form": "[t͜šẹ́nẹs]",
+        "explanation": "loi de Bartsch (bartsch_1) : á > ẹ́ > íẹ"
+      },
+      {
+        "step": 6,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 450,
+          "end": 599
+        },
+        "form": "[t͜šíẹnẹs]",
+        "explanation": "loi de Bartsch (bartsch_1) : á > ẹ́ > íẹ"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[t͜šíẹns]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : V > Ø"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[tšíẹns]",
+        "explanation": "dépalatalisation (depal) : t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n"
+      },
+      {
+        "step": 9,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[tšíẹ̃ns]",
+        "explanation": "nasalisation (nasal_e) : ẹ, ę + n/m > ẹ̃, ę̃"
+      },
+      {
+        "step": 10,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[tšĩ́ẹ̃ns]",
+        "explanation": "nasalisation (nasal_diph_1) : premier élément de diphtongue + Ṽ > Ṽ"
+      },
+      {
+        "step": 11,
+        "date": "XIIe s.²-XIIIe s.¹",
+        "period": {
+          "start": 1150,
+          "end": 1249
+        },
+        "form": "[tšĩẹ̃́ns]",
+        "explanation": "monophtongaison (bascule) : V́V > VV́ (úẹ > uẹ́ ; íẹ > iẹ́ ; ṹẹ̃ > ũẹ̃́)"
+      },
+      {
+        "step": 12,
+        "date": "XIIe s.²-XIIIe s.¹ (vers 1200)",
+        "period": {
+          "start": 1150,
+          "end": 1249
+        },
+        "form": "[tšyẹ̃́ns]",
+        "explanation": "consonification (consonif) : u > w ; i > y ; ü > ẅ"
+      },
+      {
+        "step": 13,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[šyẹ̃́ns]",
+        "explanation": "réduction de l’affriquée (reduc_affr) : tš > š ; ts > s ; dž > ž ; dz > z"
+      },
+      {
+        "step": 14,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[šyẹ̃́n]",
+        "explanation": "amuïssement de la consonne finale (s_final) : s > (z) > Ø"
+      },
+      {
+        "step": 15,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[šẹ̃́n]",
+        "explanation": "amuïssement de [y] (y_amuis) : y > Ø"
+      },
+      {
+        "step": 16,
+        "date": "fin XVIe-1re moitié XVIIe s.",
+        "period": {
+          "start": 1575,
+          "end": 1649
+        },
+        "form": "[šẹ̃́]",
+        "explanation": "dénasalisation partielle (denasal) : Ṽ + n implosive > Ṽ ; Ṽ + n explosive > V + n"
+      }
+    ],
+    "final_form": "[šẹ̃́]"
+  }
+]

@@ -117,6 +117,8 @@ def coda(u, nuc, k):
 
 
 def latin_form(word):
+    # reconstructed forms as the juries write them: *ma(n)sionem -> mansionem
+    word = word.replace("*", "").replace("(", "").replace(")", "")
     results = []
     for a in analyses(word):
         u = list(a["units"])
