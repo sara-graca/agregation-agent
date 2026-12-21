@@ -151,7 +151,9 @@ def score_file(pred_path: Path, gold: dict) -> dict:
 
 
 def main():
-    split, detail = "dev", set(sys.argv[1:])
+    args = sys.argv[1:]
+    split = args.pop(args.index("--split") + 1) if "--split" in args else "dev"   # --split test
+    detail = set(args) - {"--split"}
     gold = load_entries(ROOT / f"data/dataset/phonetics/{split}.json")
     mean = lambda xs: sum(xs) / len(xs)
     rows = []

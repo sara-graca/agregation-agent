@@ -1,0 +1,626 @@
+{
+  "run": {
+    "name": "gpt5-v4",
+    "based_on": "baselines/gpt5",
+    "change": "prompt v4 instead of v1 (says to derive the word down to modern French) and IPA symbols converted to Bourciez, like qwen8b_ipa-conversion and the agents",
+    "output": "baselines",
+    "provider": "azure",
+    "model": "gpt-5",
+    "prompt": "v4",
+    "convert_ipa": true,
+    "sleep": 1,
+    "extra": {},
+    "last_run": "2026-12-21T00:19:38+00:00"
+  },
+  "split": "test",
+  "run_number": 3,
+  "summary": {
+    "entries_scored": 3,
+    "entries_total": 3,
+    "no_prediction": [],
+    "latin_form_correct": 1,
+    "final_form_correct": 0,
+    "exact_recall": 0.0,
+    "exact_precision": 0.0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "order": null,
+    "date_accuracy": null,
+    "etymon_score": 0.767,
+    "transformation_score": 0.0,
+    "tag_counts": {
+      "substituted_chars": 16,
+      "stress": 13,
+      "diacritic": 12,
+      "extra_chars": 9,
+      "unrelated": 9,
+      "missing_chars": 6
+    }
+  },
+  "entries": [
+    {
+      "id": "2024_externe_phon_a",
+      "word": "*ma(n)sionem > maison",
+      "latin_form": {
+        "jury": "[mansĭṓnem]",
+        "model": "[mansiṓnem]"
+      },
+      "jury_steps": [
+        "[ma(n)sĭṓnem]",
+        "[masyṓne(m)]",
+        "[masyọ́ne]",
+        "[maⁱs’ọ́ne]",
+        "[mai̯z’ọ́ne]",
+        "[mai̯z’ọ́ọne]",
+        "[mai̯z’ọ́une]",
+        "[mai̯zọ́un]",
+        "[mai̯zọ́ũn]",
+        "[męi̯zọ́ũn]",
+        "[męzọ̃́ũn]",
+        "[męzọ̃́ọ̃n]",
+        "[męzọ̃́n]",
+        "[męzǫ̃́n]",
+        "[męzǫ̃́]"
+      ],
+      "etymon": {
+        "score": 1.0,
+        "deductions": [],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)"
+        ],
+        "segmental_edits": 0,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": []
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[mansyōnẹ́m]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[ma(n)sĭṓnem]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[mãsyōnẹ́m]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[masyṓne(m)]",
+            "tags": [
+              "stress",
+              "diacritic:2"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[mãzyōnẹ́m]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[masyṓne(m)]",
+            "tags": [
+              "stress",
+              "diacritic:2",
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[mãizyōnẹ́m]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[masyṓne(m)]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[maizyōnẹ́m]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[masyṓne(m)]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:1",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[maizōnem]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[masyṓne(m)]",
+            "tags": [
+              "stress",
+              "substituted_chars:2"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[maizōne]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[masyṓne(m)]",
+            "tags": [
+              "stress",
+              "substituted_chars:2",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[maizōn]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[mai̯zọ́un]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[maizõn]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[mai̯zọ́un]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[mèzõn]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[męzọ̃́n]",
+            "tags": [
+              "stress",
+              "diacritic:2"
+            ]
+          },
+          {
+            "step": 11,
+            "form": "[mèzõ]",
+            "status": "wrong",
+            "gold_step": 15,
+            "gold_form": "[męzǫ̃́]",
+            "tags": [
+              "stress",
+              "diacritic:2"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "original_forms": {
+        "[maizyōnẹ́m]": "[maizjōnem]",
+        "[mãizyōnẹ́m]": "[mãizjōnem]",
+        "[mãzyōnẹ́m]": "[mãzjōnem]",
+        "[mãsyōnẹ́m]": "[mãsjōnem]",
+        "[mansyōnẹ́m]": "[mansjōnem]"
+      }
+    },
+    {
+      "id": "2025_externe_phon_a",
+      "word": "ingenium > engien",
+      "latin_form": {
+        "jury": "[ĭngĕ́nĭŭm]",
+        "model": "[in'génium]"
+      },
+      "jury_steps": [
+        "[ĭngĕ́nyŭ(m)]",
+        "[ĭngę́nyŭ]",
+        "[ĭngę́n̮ŭ]",
+        "[ẹngę́n̮ŭ]",
+        "[ẹng̮ę́n̮ŭ]",
+        "[ẹnd̮ę́n̮ŭ]",
+        "[ẹn̮d̮ž̮ę́n̮ŭ]",
+        "[ẹnd̮ž̮ę́n̮ọ]",
+        "[ẹnd̮ž̮ę́ęn̮ọ]",
+        "[ẹnd̮ž̮íęn̮ọ]",
+        "[ẹndžíęn̮ọ]",
+        "[ẹndžíẹn̮ọ]",
+        "[ẹndžíẹn̮(ọ)]",
+        "[ẹndžíẹi̯n̮]",
+        "[ẹndžín̮]",
+        "[ẹ̃ndžín̮]",
+        "[ę̃ndžín̮]",
+        "[ãndžín̮]",
+        "[ãndžín]",
+        "[ãnžín]",
+        "[ãnžĩ́n]",
+        "[ãnžẹ̃́n]",
+        "[ãnžę̃́n]",
+        "[ãžę̃́]"
+      ],
+      "etymon": {
+        "score": 0.65,
+        "deductions": [
+          "Segmental edits: 1 (-0.35)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (short) omitted on 'e' (0.00 penalty)",
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (short) omitted on 'u' (0.00 penalty)"
+        ],
+        "segmental_edits": 1,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "extra_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[in'géniu]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[ĭngĕ́nyŭ(m)]",
+            "tags": [
+              "substituted_chars:1",
+              "extra_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[en'géniu]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[ĭngĕ́nyŭ(m)]",
+            "tags": [
+              "substituted_chars:2",
+              "extra_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[en'y̌éniu]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[ĭngĕ́nyŭ(m)]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[en'y̌ienú]",
+            "status": "wrong",
+            "gold_step": 19,
+            "gold_form": "[ãndžín]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[en'y̌iẹ́n]",
+            "status": "wrong",
+            "gold_step": 19,
+            "gold_form": "[ãndžín]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[en'žien]",
+            "status": "wrong",
+            "gold_step": 19,
+            "gold_form": "[ãndžín]",
+            "tags": [
+              "stress",
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[en'žyẹ̃́]",
+            "status": "wrong",
+            "gold_step": 15,
+            "gold_form": "[ẹndžín̮]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[en'žẽ]",
+            "status": "wrong",
+            "gold_step": 15,
+            "gold_form": "[ẹndžín̮]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[ẽ'žẽ]",
+            "status": "wrong",
+            "gold_step": 24,
+            "gold_form": "[ãžę̃́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[ã'žẽ]",
+            "status": "wrong",
+            "gold_step": 24,
+            "gold_form": "[ãžę̃́]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "extra_chars:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "original_forms": {
+        "[en'žyẹ̃́]": "[en'žjẽ]",
+        "[en'y̌iẹ́n]": "[en'ǰien]",
+        "[en'y̌ienú]": "[en'ǰienu]",
+        "[en'y̌éniu]": "[en'ǰéniu]"
+      }
+    },
+    {
+      "id": "2026_externe_phon_a",
+      "word": "canes > chiens",
+      "latin_form": {
+        "jury": "[kánes]",
+        "model": "[ká.nes]"
+      },
+      "jury_steps": [
+        "[kánes]",
+        "[t͜šánes]",
+        "[t͜šẹ́nes]",
+        "[t͜šíẹnes]",
+        "[t͜šíẹns]",
+        "[tšíẹns]",
+        "[tšíẹ̃ns]",
+        "[tšiẹ̃́ns]",
+        "[tšyẹ̃́ns]",
+        "[tšyę̃́ns]",
+        "[šyę̃́ns]",
+        "[šyę̃́n]",
+        "[šyę̃́]"
+      ],
+      "etymon": {
+        "score": 0.65,
+        "deductions": [
+          "Segmental edits: 1 (-0.35)"
+        ],
+        "warnings": [],
+        "segmental_edits": 1,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "extra_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[ká.ne.s]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "extra_chars:2"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[tchá.ne.s]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[chá.ne.s]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "substituted_chars:1",
+              "extra_chars:3"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[cháines]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "substituted_chars:1",
+              "extra_chars:2"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[cháins]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[chyéns]",
+            "status": "wrong",
+            "gold_step": 9,
+            "gold_form": "[tšyẹ̃́ns]",
+            "tags": [
+              "diacritic:1",
+              "substituted_chars:2"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[chyẹ̀́ns]",
+            "status": "wrong",
+            "gold_step": 9,
+            "gold_form": "[tšyẹ̃́ns]",
+            "tags": [
+              "diacritic:1",
+              "substituted_chars:2"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[chyẹ̃́s]",
+            "status": "wrong",
+            "gold_step": 9,
+            "gold_form": "[tšyẹ̃́ns]",
+            "tags": [
+              "substituted_chars:2",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[chyẹ̃́]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šyę̃́]",
+            "tags": [
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "original_forms": {
+        "[chyẹ̃́]": "[chjẽ]",
+        "[chyẹ̃́s]": "[chjẽs]",
+        "[chyẹ̀́ns]": "[chjèns]",
+        "[chyéns]": "[chjéns]"
+      }
+    }
+  ]
+}

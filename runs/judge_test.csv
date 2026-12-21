@@ -1,0 +1,133 @@
+﻿config,run,word,step,previous_form,form,explanation,change_in_jury_steps,conditions_met,applied_right
+gpt5-v4,1,*ma(n)sionem,1,[mansiṓnem],[mansiṓne],Chute régulière du -m final en latin tardif.,yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,2,[mansiṓne],[mansjōne],"Yodisation de i devant voyelle: dans -iō-, i devient yod [j] en hiatus, d’où -sjō-.",yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,3,[mansjōne],[manzjōne],Voisement de s entre sonores (ici entre n et j): s > z en gallo-roman dans l’environnement intervocalique ou entre sonantes.,yes,no,
+gpt5-v4,1,*ma(n)sionem,4,[manzjōne],[mainzjōne],"Antériorisation et diphtongaison de a devant yod: a + j > ai en gallo-roman (cf. maior > maire), d’où [ai] dans la première syllabe.",yes,no,
+gpt5-v4,1,*ma(n)sionem,5,[mainzjōne],[maizjōne],Simplification du groupe -nzj-: chute du n devant le groupe palatalisé -zj- (réduction de -nsj-/-nzj- > -zj- attestée dans cette famille: cf. ratiōnem > raison).,yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,6,[maizjōne],[maizjōn],Apocope de la voyelle finale -e en gallo-roman/ancien français.,yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,7,[maizjōn],[maizjõn],Nasalisation de ō en position finale devant n: ō > õ / _n final.,yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,8,[maizjõn],[maizjõ],Chute du -n final avec maintien de la nasalité de la voyelle précédente: õn > õ.,yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,9,[maizjõ],[maizõ],"Réduction de -zj- > -z- devant o: perte de la semi-consonne j dans la suite -zjo-, évolution populaire (les formes savantes conservent souvent -zj- dans -sion).",yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,10,[maizõ],[mèzõ],Monophthongaison de ai accentué > è en ancien français central: ai > è.,yes,yes,yes
+gpt5-v4,1,*ma(n)sionem,11,[mèzõ],[mèzò̃],Abaissement du timbre de la voyelle nasale postérieure: õ > ò̃ (timbre moderne [ɔ̃] noté ici ò̃).,yes,yes,yes
+gpt5-v4,1,ingenium,1,[ingénium],[engénium],Abaissement de ĭ prétonique en e en syllabe ouverte en gallo-roman (évolution populaire): in- > en-.,yes,yes,yes
+gpt5-v4,1,ingenium,2,[engénium],[enǧénium],"Palatalisation de g devant e, i > affriquée palatale ǧ en gallo-roman.",yes,yes,yes
+gpt5-v4,1,ingenium,3,[enǧénium],[enǧényo],Formation d’un yod à partir de -i- de -ium: -ium > -yo; chute de la finale -m: -yo(m) > -yo.,yes,yes,yes
+gpt5-v4,1,ingenium,4,[enǧényo],[enǧyén],Évolution de -yo > -ye; réagencement syllabique avec maintien de -n final: -nyo > -nyé > -yén. Forme correspondant à l’AF engien.,yes,yes,no
+gpt5-v4,1,ingenium,5,[enǧyén],[enžyén],Désaffrication de ǧ > ž en ancien français central: la suite palatale passe de [ǧ] à [ž].,yes,yes,yes
+gpt5-v4,1,ingenium,6,[enžyén],[enžén],Simplification de la suite žy > ž (chute du yod après la fricative palatale): -žyé- > -žé-.,no,,
+gpt5-v4,1,ingenium,7,[enžén],[enžẽ],"Nasalisation et chute de la consonne finale en position absolue: -en > -ẽ (avec ouverture du timbre e avant nasalisation). Orthographiquement, insertion graphique de i pour maintenir g doux devant n (engin), sans valeur phonétique.",yes,yes,yes
+gpt5-v4,1,ingenium,8,[enžẽ],[ãžẽ],Nasalisation de la voyelle initiale en- > ã- avec chute de n en position préconsonantique: en- > ã- devant ž.,yes,yes,yes
+gpt5-v4,1,canes,1,[kanḗs],[kjanēs],Palatalisation de /k/ devant a en contexte palatal (présence d’une voyelle antérieure tonique dans la syllabe suivante): ca- > kja-. Ce phénomène est régulier en gallo-roman (cf. carus > kj-...).,yes,yes,yes
+gpt5-v4,1,canes,2,[kjanēs],[čanēs],"Affrication de [kj] > [č] (palatale alvéolaire), évolution typique des vélaires palatalisées en gallo-roman.",yes,yes,yes
+gpt5-v4,1,canes,3,[čanēs],[čenēs],"A palatalisé > e: la voyelle a, palatalisée au contact de la consonne palatale, s’avance et se ferme: ca- > ce- (ici ča- > če-).",yes,yes,yes
+gpt5-v4,1,canes,4,[čenēs],[čjénes],Diphtongaison de Ē tonique en syllabe ouverte > jé (ie): -nēs > -njé(s). Phénomène régulier (cf. pedem > pjéd > pied). On obtient ici une suite [jé] dans la syllabe tonique.,no,,
+gpt5-v4,1,canes,5,[čjénes],[čjéns],Apocope de -e final dans -es > -s en position finale: -énes > -éns. On a désormais un groupe final -ns en ancien français.,yes,yes,yes
+gpt5-v4,1,canes,6,[čjéns],[šjéns],Déaffrication de [č] > [š] en ancien français: l’affriquée palatale aboutit à une fricative palatale. C’est la valeur phonétique du graphème ch: chiens ~ [šjéns].,yes,yes,yes
+gpt5-v4,1,canes,7,[šjéns],[šjén],Chute du -s final en position absolue (hors liaison) dans la langue parlée: -éns > -én. La base phonétique est désormais [šjén] (oralité de n maintenue).,yes,yes,yes
+gpt5-v4,1,canes,8,[šjén],[šjèn],Abaissement de é > è en syllabe fermée: la voyelle tonique antérieure se rouvre au contact de la consonne finale n: [šjén] > [šjèn].,no,,
+gpt5-v4,1,canes,9,[šjèn],[šjẽ],"Nasalisation de -en > -ẽ avec chute de n final: [šjèn] > [šjẽ]. C’est la valeur moderne (n consonantique disparaît, la voyelle porte le trait de nasalité).",yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,1,[mansiónem],[mansióne],Chute régulière du -m final en latin tardif/vulgaire.,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,2,[mansióne],[mansjóne],Yodisation de i devant voyelle: i de -sio- devient yod (j): -sio- > -sjo-.,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,3,[mansjóne],[mensjóne],Antétonique a > e par influence palatale (devant -sj- avec yod): antériorisation de a en contexte palatal.,no,,
+gpt5-v4,2,*ma(n)sionem,4,[mensjóne],[mesjóne],Simplification du groupe -nsj-: chute de n devant s + yod (réduction des groupes nasale + s + yod).,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,5,[mesjóne],[mezjóne],Voisement intervocalique de s > z : -s- entre voyelles devient -z-.,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,6,[mezjóne],[mezóne],Réduction du groupe -zj- > -z- (absorption du yod après fricative): -zj- se simplifie en -z-.,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,7,[mezóne],[mezón],Apocope du -e final atone: -óne > -ón. C’est la base de l’AF « maison/meson ». La finale -n est encore prononcée.,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,8,[mezón],[mezòn],Ouverture de ó en syllabe fermée par n en ancien français: ó > ò devant n (timbre plus ouvert).,no,,
+gpt5-v4,2,*ma(n)sionem,9,[mezòn],[mezõn],Nasalisation de o devant -n final en français central (préfiguration des voyelles nasales modernes).,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,10,[mezõn],[mezõ],Chute de la consonne nasale finale -n avec maintien de la nasalité: -õn > -õ.,yes,yes,yes
+gpt5-v4,2,*ma(n)sionem,11,[mezõ],[mèzõ],"Abaissement du e antérieur issu de a devant z (correspond à la valeur moderne de ai devant z: maison, chaise): e > è en syllabe (souvent) ouverte devant z.",no,,
+gpt5-v4,2,ingenium,1,[ingéniŭm],[engéniŭm],"Prétonique i > e dans le préfixe in-, et assimilation graphique/phonétique in- > en- en gallo-roman (cf. enfant < infans).",yes,yes,yes
+gpt5-v4,2,ingenium,2,[engéniŭm],[enǧéniŭm],"Palatalisation de g devant e,i > ǧ (affriquée), phénomène général du gallo-roman.",yes,yes,yes
+gpt5-v4,2,ingenium,3,[enǧéniŭm],[enǧién],"Évolution finale -ĭum > -jo puis -ie(n) avec chute de -m final: -ĭum > -jo > -ie; maintien de -n de la syllabe précédente, donnant -ien en ancien gallo-roman.",no,,
+gpt5-v4,2,ingenium,4,[enǧién],[enžién],"Désaffrication de ǧ > ž (de [ǧ] à [ž]) en ancien français; g devant e,i note alors le fricatif ž.",yes,yes,yes
+gpt5-v4,2,ingenium,5,[enžién],[ẽržién],"Nasalisation et assimilation du n de en- devant ž (comme dans ange < angelus): le n se résorbe et nasalise la voyelle antérieure, donnant ẽ- (préforme à la base d’OF engien).",no,,
+gpt5-v4,2,ingenium,6,[ẽržién],[ẽržén],Monophtongaison de ie > e en syllabe accentuée et simplification du groupe žj > ž; on passe de -žién à -žén.,no,,
+gpt5-v4,2,ingenium,7,[ẽržén],[ẽržẽ],"Nasalisation des finales en -n avec chute de la consonne: -en > -ẽ; la finale -n tombe en MF, donnant une voyelle nasale finale.",yes,yes,yes
+gpt5-v4,2,ingenium,8,[ẽržẽ],[ãržẽ],Recul et abaissement de ẽ initial > ã (évolution générale des nasales antérieures en français: ẽ > ã > ɑ̃ selon les aires; ici aboutissant à la valeur moderne de en-).,yes,yes,yes
+gpt5-v4,2,ingenium,9,[ãržẽ],[ãžẽ],Stabilisation des timbres nasaux modernes: en- > ã (≈ ɑ̃) et finale -ẽ correspondant à -in (graphie modernisée engin).,no,,
+gpt5-v4,2,canes,1,[kánēs],[kanes],Perte des distinctions de quantité vocalique en latin tardif: ē > e. L’accent reste sur la première syllabe.,yes,yes,yes
+gpt5-v4,2,canes,2,[kanes],[tſanes],"Palatalisation régressive de /k/ initial devant la voyelle antérieure de la syllabe suivante (k_a_ne-s, avec e en 2e syllabe) : k > tſ en contexte palatal.",yes,yes,yes
+gpt5-v4,2,canes,3,[tſanes],[tſenes],Antériorisation de a tonique en syllabe ouverte sous l’influence palatale (a > e).,yes,yes,yes
+gpt5-v4,2,canes,4,[tſenes],[tſjenes],Diphthongaison du e tonique en syllabe ouverte en ancien français: e > ie (noté j + e).,no,,
+gpt5-v4,2,canes,5,[tſjenes],[tſjens],"Chute du -e final atone: -es > -s; maintien de -s final, donnant -ns.",yes,yes,yes
+gpt5-v4,2,canes,6,[tſjens],[ſjens],Déaffrication de tſ > ſ en position initiale (tſ- > ſ-). C’est la valeur de ch en ancien français.,yes,yes,yes
+gpt5-v4,2,canes,7,[ſjens],[ſjen],Chute générale du -s final hors liaison en français central: -ns > -n. Le -s ne se maintient plus qu’en liaison (réalisé [z]).,yes,yes,yes
+gpt5-v4,2,canes,8,[ſjen],[ſjẽ],"Nasalisation de la voyelle devant -n final et chute du -n: -en > voyelle nasale (ici e > ẽ). En position de liaison, on réalise [ſjẽz].",yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,1,[mansiṓnem],[mansjōnem],Formation du yod dans -iō- > -jō- (coalescence de i + ō en jō).,yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,2,[mansjōnem],[mãsjōnem],Chute de n dans -ns- avec nasalisation compensatoire de la voyelle précédente (loi gallo-romane: -ns- > -s- avec nasalisation).,no,,
+gpt5-v4,3,*ma(n)sionem,3,[mãsjōnem],[mãzjōnem],Voisement de s intervocalique (entre une voyelle/nasale et un yod): s > z.,yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,4,[mãzjōnem],[mãizjōnem],Métaphonie/diphthongaison de a nasale au contact du yod: ã + j > ãi (écrit ici ai).,yes,no,
+gpt5-v4,3,*ma(n)sionem,5,[mãizjōnem],[maizjōnem],Dénasalisation de ãi après chute de n (évolution classique panem > pain): ãi > ai.,no,,
+gpt5-v4,3,*ma(n)sionem,6,[maizjōnem],[maizōnem],Simplification du groupe -zj- > -z- après action métaphonique du yod.,yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,7,[maizōnem],[maizōne],Perte de -m final en latin vulgaire: -em > -e.,yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,8,[maizōne],[maizōn],Apocope de -e final en gallo-roman/ancien français.,yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,9,[maizōn],[maizõn],Nasalisation de o devant n final: ōn > õn (timbre nasal antérieur de on).,yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,10,[maizõn],[mèzõn],Monophthongaison de ai > è en syllabe fermée (devant z): ai > è.,yes,yes,yes
+gpt5-v4,3,*ma(n)sionem,11,[mèzõn],[mèzõ],Chute du n final avec maintien de la nasalité de la voyelle: õn > õ.,yes,yes,yes
+gpt5-v4,3,ingenium,1,[in'génium],[in'géniu],"Perte de -m final en latin tardif (> -u), phénomène général.",yes,yes,yes
+gpt5-v4,3,ingenium,2,[in'géniu],[en'géniu],Abaissement des hautes atones en gallo-roman : i atone > e (préfixe in- > en-).,yes,yes,yes
+gpt5-v4,3,ingenium,3,[en'géniu],[en'ǰéniu],Palatalisation de g devant voyelle antérieure (e) > affriquée ǰ.,yes,yes,yes
+gpt5-v4,3,ingenium,4,[en'ǰéniu],[en'ǰienu],"Diphthongaison de e tonique ouvert en syllabe libre > ie (type pédem > pied). La syllabe gé est ouverte avant n, d’où ǰe > ǰie.",no,,
+gpt5-v4,3,ingenium,5,[en'ǰienu],[en'ǰien],Chute de -u final en gallo-roman.,yes,yes,yes
+gpt5-v4,3,ingenium,6,[en'ǰien],[en'žien],Désaffrication de ǰ > fricative ž. Forme d’ancien français engien correspond à cette étape.,yes,yes,yes
+gpt5-v4,3,ingenium,7,[en'žien],[en'žjẽ],"Nasalisation de la voyelle devant -n final et affaiblissement de n implosive : -ien > -jẽ (n non prononcée, simple marque de nasalité).",yes,yes,yes
+gpt5-v4,3,ingenium,8,[en'žjẽ],[en'žẽ],Chute du yod devant voyelle nasale : -jẽ > -ẽ (monophtongaison de ien > in).,no,,
+gpt5-v4,3,ingenium,9,[en'žẽ],[ẽ'žẽ],Nasalisation régulière de en- prétonique en français (n devenue purement nasalisante).,yes,yes,yes
+gpt5-v4,3,ingenium,10,[ẽ'žẽ],[ã'žẽ],Fusion des anciennes voyelles nasales ẽ et ã en français central standard : en-/an- > ã. On obtient la valeur moderne du premier timbre nasal de engin.,yes,yes,yes
+gpt5-v4,3,canes,1,[ká.nes],[ká.ne.s],"Latin vulgaire en Gaule: neutralisation des quantités vocaliques (ē > e), maintien de -s final de l’accusatif pluriel; structure syllabique inchangée.",yes,yes,no
+gpt5-v4,3,canes,2,[ká.ne.s],[tchá.ne.s],Première palatalisation gaulo-romane: c- devant a se palatalise > [tch-] (affriquée) en position initiale.,yes,yes,yes
+gpt5-v4,3,canes,3,[tchá.ne.s],[chá.ne.s],"Déaffrication de [tch-] > [ch-] (fricative palatale-alvéolaire), évolution régulière en gallo-roman.",yes,yes,yes
+gpt5-v4,3,canes,4,[chá.ne.s],[cháines],Évolution de -an- devant voyelle antérieure: -an(e)- > -ain(e)-; ici -a+n+e- (accentué) donne la diphtongue ai avec maintien de n: canes > chaines.,no,,
+gpt5-v4,3,canes,5,[cháines],[cháins],"Apocope de la voyelle finale atone -e dans -es: chaines > chains; le -s final de pluriel est conservé et sonore selon contexte, mais la voyelle finale chute.",yes,yes,yes
+gpt5-v4,3,canes,6,[cháins],[chjéns],Fermeture et palatalisation de a devant yod après consonne palatale: ai > ie (régression de la diphtongue vers [jé]) après ch-; c’est la forme d’ancien français chiens (pl.).,yes,no,
+gpt5-v4,3,canes,7,[chjéns],[chjèns],Abaissement de é > è en syllabe fermée (devant -ns): ajustement timbrique régulier dans l’ancien/moyen français.,no,,
+gpt5-v4,3,canes,8,[chjèns],[chjẽs],Nasalisation de la voyelle et chute de n devant s final: -ns > voyelle nasale + s; d’où [jè] > [jẽ] et perte de n segmental.,yes,yes,yes
+gpt5-v4,3,canes,9,[chjẽs],[chjẽ],Chute de -s final en position absolue (signe du pluriel devenu muet); maintien en liaison seulement. La voyelle nasale [jẽ] demeure: forme phonétique du pluriel moderne identique au singulier hors liaison.,yes,yes,yes
+rules,1,*ma(n)sionem,1,[mansĭṓnĕm],[masiónem],amuïssement de [n] devant [s] (amuis_n_s) : ns > s ; nf > f,yes,yes,yes
+rules,1,*ma(n)sionem,2,[masiónem],[masióne],amuïssement de la consonne finale (amuis_m_final) : m > Ø,yes,yes,yes
+rules,1,*ma(n)sionem,3,[masióne],[masyóne],"consonification (hiatus_y_w) : ĭ, ĕ > y ; ŭ > w",yes,yes,yes
+rules,1,*ma(n)sionem,4,[masyóne],[masyọ́nę],"bouleversement vocalique (boulev_voc_e_o) : ĕ > ę ; ŏ > ǫ ; ē > ẹ ; ō > ọ ; ā, ă > a",yes,yes,yes
+rules,1,*ma(n)sionem,5,[masyọ́nę],[mas̮ọ́nę],palatalisation (palat_sy) : s + y > s̮,yes,yes,yes
+rules,1,*ma(n)sionem,6,[mas̮ọ́nę],[mays̮ọ́nę],yod de transition (yod_transition) : V + C̮ > V y C̮,yes,yes,yes
+rules,1,*ma(n)sionem,7,[mays̮ọ́nę],[mays̮ọ́u̯nę],diphtongaison spontanée (diph_fr_o) : ọ́ > ọ́ọ > ọ́u̯,yes,yes,yes
+rules,1,*ma(n)sionem,8,[mays̮ọ́u̯nę],[mays̮ọ́u̯n],amuïssement de la voyelle finale (amuis_fin) : V > Ø,yes,yes,yes
+rules,1,*ma(n)sionem,9,[mays̮ọ́u̯n],[maysọ́u̯n],dépalatalisation (depal) : t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n,yes,yes,yes
+rules,1,*ma(n)sionem,10,[maysọ́u̯n],[mai̯sọ́u̯n],diphtongue par coalescence (coalesc_y) : V + y > V i̯,yes,yes,yes
+rules,1,*ma(n)sionem,11,[mai̯sọ́u̯n],[mai̯sẹ́u̯n],différenciation (ou_eu) : ọ́u̯ > ẹ́u̯,no,,
+rules,1,*ma(n)sionem,12,[mai̯sẹ́u̯n],[mai̯sœ̣́u̯n],labialisation (eu_oeu) : ẹ́u̯ > œ̣́u̯,no,,
+rules,1,*ma(n)sionem,13,[mai̯sœ̣́u̯n],[mẹi̯sœ̣́u̯n],monophtongaison (ai_e) : ai̯ > ẹi̯ > ę,yes,yes,yes
+rules,1,*ma(n)sionem,14,[mẹi̯sœ̣́u̯n],[męsœ̣́u̯n],monophtongaison (ai_e) : ai̯ > ẹi̯ > ę,yes,yes,yes
+rules,1,*ma(n)sionem,15,[męsœ̣́u̯n],[męsœ̣́n],monophtongaison (oeu_oe) : œ̣́u̯ > œ̣́,no,,
+rules,1,*ma(n)sionem,16,[męsœ̣́n],[męsœ̨́n],loi de position (loi_position) : œ̣ > œ̨ ; ẹ > ę (devant consonne articulée),no,,
+rules,1,ingenium,1,[ingĕ́nĭŭm],[iṅgéniu],amuïssement de la consonne finale (amuis_m_final) : m > Ø,yes,yes,yes
+rules,1,ingenium,2,[iṅgéniu],[iṅgényu],"consonification (hiatus_y_w) : ĭ, ĕ > y ; ŭ > w",yes,yes,yes
+rules,1,ingenium,3,[iṅgényu],[iṅgę́nyu],"bouleversement vocalique (boulev_voc_e_o) : ĕ > ę ; ŏ > ǫ ; ē > ẹ ; ō > ọ ; ā, ă > a",yes,yes,yes
+rules,1,ingenium,4,[iṅgę́nyu],[iṅgę́n̮u],palatalisation (palat_ny) : n + y > n̮,yes,yes,yes
+rules,1,ingenium,5,[iṅgę́n̮u],[ẹṅgę́n̮u],bouleversement vocalique (boulev_voc_i) : ĭ > ẹ,yes,yes,yes
+rules,1,ingenium,6,[ẹṅgę́n̮u],[ẹṅgíęn̮u],diphtongaison spontanée (diph_romane_e) : ę́ > ę́ę > íę,no,,
+rules,1,ingenium,7,[ẹṅgíęn̮u],[ẹṅgíęn̮ọ],bouleversement vocalique (boulev_voc_u_final) : ŭ > ọ,yes,yes,yes
+rules,1,ingenium,8,[ẹṅgíęn̮ọ],[ẹṅgíẹn̮ọ],assimilation (diph_ie_rappr) : íę > íẹ,yes,yes,yes
+rules,1,ingenium,9,[ẹṅgíẹn̮ọ],[ẹṅgíẹn̮],amuïssement de la voyelle finale (amuis_fin) : V > Ø,yes,yes,yes
+rules,1,ingenium,10,[ẹṅgíẹn̮],[ẹṅgíẹi̯n],dépalatalisation (depal) : t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n,yes,yes,yes
+rules,1,ingenium,11,[ẹṅgíẹi̯n],[ẹṅgíẹĩn],nasalisation (nasal_diph_2) : V i̯ + n > V ĩ,no,,
+rules,1,ingenium,12,[ẹṅgíẹĩn],[ẹ̃ṅgíẹĩn],"nasalisation (nasal_e) : ẹ, ę + n/m > ẹ̃, ę̃",yes,yes,yes
+rules,1,ingenium,13,[ẹ̃ṅgíẹĩn],[ãṅgíẹĩn],action ouvrante de la nasalisation (nasal_e_ouv) : ẹ̃ > ã (entravé ou initial) ; ẹ̃ tonique libre > ę̃,yes,yes,yes
+rules,1,ingenium,14,[ãṅgíẹĩn],[ãṅgíẹĩ],dénasalisation partielle (denasal) : Ṽ + n implosive > Ṽ ; Ṽ + n explosive > V + n,yes,yes,yes
+rules,1,canes,1,[kā́nēs],[kánẹs],"bouleversement vocalique (boulev_voc_e_o) : ĕ > ę ; ŏ > ǫ ; ē > ẹ ; ō > ọ ; ā, ă > a",yes,yes,yes
+rules,1,canes,2,[kánẹs],[k̮ánẹs],palatalisation (palat_ka) : k + a > k̮,yes,yes,yes
+rules,1,canes,3,[k̮ánẹs],[t̮ánẹs],dentalisation (dental_ka) : k̮ > t̮,yes,yes,yes
+rules,1,canes,4,[t̮ánẹs],[t͜šánẹs],assibilation (assib_ka) : t̮ > t͜š,yes,yes,yes
+rules,1,canes,5,[t͜šánẹs],[t͜šẹ́nẹs],loi de Bartsch (bartsch_1) : á > ẹ́ > íẹ,yes,yes,yes
+rules,1,canes,6,[t͜šẹ́nẹs],[t͜šíẹnẹs],loi de Bartsch (bartsch_1) : á > ẹ́ > íẹ,yes,yes,yes
+rules,1,canes,7,[t͜šíẹnẹs],[t͜šíẹns],amuïssement de la voyelle finale (amuis_fin) : V > Ø,yes,yes,yes
+rules,1,canes,8,[t͜šíẹns],[tšíẹns],dépalatalisation (depal) : t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n,yes,yes,yes
+rules,1,canes,9,[tšíẹns],[tšíẹ̃ns],"nasalisation (nasal_e) : ẹ, ę + n/m > ẹ̃, ę̃",yes,yes,yes
+rules,1,canes,10,[tšíẹ̃ns],[tšĩ́ẹ̃ns],nasalisation (nasal_diph_1) : premier élément de diphtongue + Ṽ > Ṽ,no,,
+rules,1,canes,11,[tšĩ́ẹ̃ns],[tšĩẹ̃́ns],monophtongaison (bascule) : V́V > VV́ (úẹ > uẹ́ ; íẹ > iẹ́ ; ṹẹ̃ > ũẹ̃́),yes,yes,yes
+rules,1,canes,12,[tšĩẹ̃́ns],[tšyẹ̃́ns],consonification (consonif) : u > w ; i > y ; ü > ẅ,yes,yes,yes
+rules,1,canes,13,[tšyẹ̃́ns],[šyẹ̃́ns],réduction de l’affriquée (reduc_affr) : tš > š ; ts > s ; dž > ž ; dz > z,yes,yes,yes
+rules,1,canes,14,[šyẹ̃́ns],[šyẹ̃́n],amuïssement de la consonne finale (s_final) : s > (z) > Ø,yes,yes,yes
+rules,1,canes,15,[šyẹ̃́n],[šẹ̃́n],amuïssement de [y] (y_amuis) : y > Ø,no,,
+rules,1,canes,16,[šẹ̃́n],[šẹ̃́],dénasalisation partielle (denasal) : Ṽ + n implosive > Ṽ ; Ṽ + n explosive > V + n,yes,yes,yes

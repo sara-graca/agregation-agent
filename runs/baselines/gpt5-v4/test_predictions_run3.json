@@ -1,0 +1,362 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "latin_form": "[mansiṓnem]",
+    "accent_justification": "Accent latin sur l’avant-dernière syllabe car la pénultième est lourde par la voyelle longue ō de -iō- : mansiōnem > mansiónem.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[mansyōnẹ́m]",
+        "explanation": "Formation du yod dans -iō- > -jō- (coalescence de i + ō en jō).",
+        "form_raw": "[mansjōnem]"
+      },
+      {
+        "step": 2,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[mãsyōnẹ́m]",
+        "explanation": "Chute de n dans -ns- avec nasalisation compensatoire de la voyelle précédente (loi gallo-romane: -ns- > -s- avec nasalisation).",
+        "form_raw": "[mãsjōnem]"
+      },
+      {
+        "step": 3,
+        "date": "IVe-Ve s.",
+        "period": {
+          "start": 300,
+          "end": 499
+        },
+        "form": "[mãzyōnẹ́m]",
+        "explanation": "Voisement de s intervocalique (entre une voyelle/nasale et un yod): s > z.",
+        "form_raw": "[mãzjōnem]"
+      },
+      {
+        "step": 4,
+        "date": "Ve-VIe s.",
+        "period": {
+          "start": 400,
+          "end": 599
+        },
+        "form": "[mãizyōnẹ́m]",
+        "explanation": "Métaphonie/diphthongaison de a nasale au contact du yod: ã + j > ãi (écrit ici ai).",
+        "form_raw": "[mãizjōnem]"
+      },
+      {
+        "step": 5,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[maizyōnẹ́m]",
+        "explanation": "Dénasalisation de ãi après chute de n (évolution classique panem > pain): ãi > ai.",
+        "form_raw": "[maizjōnem]"
+      },
+      {
+        "step": 6,
+        "date": "VIe-VIIe s.",
+        "period": {
+          "start": 500,
+          "end": 699
+        },
+        "form": "[maizōnem]",
+        "explanation": "Simplification du groupe -zj- > -z- après action métaphonique du yod.",
+        "form_raw": "[maizōnem]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[maizōne]",
+        "explanation": "Perte de -m final en latin vulgaire: -em > -e.",
+        "form_raw": "[maizōne]"
+      },
+      {
+        "step": 8,
+        "date": "IXe s.",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[maizōn]",
+        "explanation": "Apocope de -e final en gallo-roman/ancien français.",
+        "form_raw": "[maizōn]"
+      },
+      {
+        "step": 9,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[maizõn]",
+        "explanation": "Nasalisation de o devant n final: ōn > õn (timbre nasal antérieur de on).",
+        "form_raw": "[maizõn]"
+      },
+      {
+        "step": 10,
+        "date": "XVe-XVIe s.",
+        "period": {
+          "start": 1400,
+          "end": 1599
+        },
+        "form": "[mèzõn]",
+        "explanation": "Monophthongaison de ai > è en syllabe fermée (devant z): ai > è.",
+        "form_raw": "[mèzõn]"
+      },
+      {
+        "step": 11,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[mèzõ]",
+        "explanation": "Chute du n final avec maintien de la nasalité de la voyelle: õn > õ.",
+        "form_raw": "[mèzõ]"
+      }
+    ],
+    "final_form": "[mèzõ]",
+    "latin_form_raw": "[mansiṓnem]",
+    "final_form_raw": "[mèzõ]"
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "latin_form": "[in'génium]",
+    "accent_justification": "Le mot a quatre syllabes (in-ge-ni-um). La pénultième ni est légère (voyelle brève en syllabe ouverte), donc, selon la règle latine, l’accent recule sur l’antépénultième : gé.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[in'géniu]",
+        "explanation": "Perte de -m final en latin tardif (> -u), phénomène général.",
+        "form_raw": "[in'géniu]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[en'géniu]",
+        "explanation": "Abaissement des hautes atones en gallo-roman : i atone > e (préfixe in- > en-).",
+        "form_raw": "[en'géniu]"
+      },
+      {
+        "step": 3,
+        "date": "Ve‑VIe s.",
+        "period": {
+          "start": 400,
+          "end": 599
+        },
+        "form": "[en'y̌éniu]",
+        "explanation": "Palatalisation de g devant voyelle antérieure (e) > affriquée ǰ.",
+        "form_raw": "[en'ǰéniu]"
+      },
+      {
+        "step": 4,
+        "date": "IXe s.",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[en'y̌ienú]",
+        "explanation": "Diphthongaison de e tonique ouvert en syllabe libre > ie (type pédem > pied). La syllabe gé est ouverte avant n, d’où ǰe > ǰie.",
+        "form_raw": "[en'ǰienu]"
+      },
+      {
+        "step": 5,
+        "date": "VIIIe‑IXe s.",
+        "period": {
+          "start": 700,
+          "end": 899
+        },
+        "form": "[en'y̌iẹ́n]",
+        "explanation": "Chute de -u final en gallo-roman.",
+        "form_raw": "[en'ǰien]"
+      },
+      {
+        "step": 6,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[en'žien]",
+        "explanation": "Désaffrication de ǰ > fricative ž. Forme d’ancien français engien correspond à cette étape.",
+        "form_raw": "[en'žien]"
+      },
+      {
+        "step": 7,
+        "date": "XIIIe‑XIVe s.",
+        "period": {
+          "start": 1200,
+          "end": 1399
+        },
+        "form": "[en'žyẹ̃́]",
+        "explanation": "Nasalisation de la voyelle devant -n final et affaiblissement de n implosive : -ien > -jẽ (n non prononcée, simple marque de nasalité).",
+        "form_raw": "[en'žjẽ]"
+      },
+      {
+        "step": 8,
+        "date": "XVe‑XVIe s.",
+        "period": {
+          "start": 1400,
+          "end": 1599
+        },
+        "form": "[en'žẽ]",
+        "explanation": "Chute du yod devant voyelle nasale : -jẽ > -ẽ (monophtongaison de ien > in).",
+        "form_raw": "[en'žẽ]"
+      },
+      {
+        "step": 9,
+        "date": "XVIe‑XVIIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1699
+        },
+        "form": "[ẽ'žẽ]",
+        "explanation": "Nasalisation régulière de en- prétonique en français (n devenue purement nasalisante).",
+        "form_raw": "[ẽ'žẽ]"
+      },
+      {
+        "step": 10,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[ã'žẽ]",
+        "explanation": "Fusion des anciennes voyelles nasales ẽ et ã en français central standard : en-/an- > ã. On obtient la valeur moderne du premier timbre nasal de engin.",
+        "form_raw": "[ã'žẽ]"
+      }
+    ],
+    "final_form": "[ãžẽ]",
+    "latin_form_raw": "[in'génium]",
+    "final_form_raw": "[ãžẽ]"
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "latin_form": "[ká.nes]",
+    "accent_justification": "canēs est un dissyllabe latin; dans les dissyllabes, l’accent porte toujours sur la pénultième (qui est la première syllabe). D’où l’accent sur cá-.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[ká.ne.s]",
+        "explanation": "Latin vulgaire en Gaule: neutralisation des quantités vocaliques (ē > e), maintien de -s final de l’accusatif pluriel; structure syllabique inchangée.",
+        "form_raw": "[ká.ne.s]"
+      },
+      {
+        "step": 2,
+        "date": "Ve–VIe s.",
+        "period": {
+          "start": 400,
+          "end": 599
+        },
+        "form": "[tchá.ne.s]",
+        "explanation": "Première palatalisation gaulo-romane: c- devant a se palatalise > [tch-] (affriquée) en position initiale.",
+        "form_raw": "[tchá.ne.s]"
+      },
+      {
+        "step": 3,
+        "date": "VIIe–VIIIe s.",
+        "period": {
+          "start": 600,
+          "end": 799
+        },
+        "form": "[chá.ne.s]",
+        "explanation": "Déaffrication de [tch-] > [ch-] (fricative palatale-alvéolaire), évolution régulière en gallo-roman.",
+        "form_raw": "[chá.ne.s]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe–VIIIe s.",
+        "period": {
+          "start": 600,
+          "end": 799
+        },
+        "form": "[cháines]",
+        "explanation": "Évolution de -an- devant voyelle antérieure: -an(e)- > -ain(e)-; ici -a+n+e- (accentué) donne la diphtongue ai avec maintien de n: canes > chaines.",
+        "form_raw": "[cháines]"
+      },
+      {
+        "step": 5,
+        "date": "IXe–Xe s.",
+        "period": {
+          "start": 800,
+          "end": 999
+        },
+        "form": "[cháins]",
+        "explanation": "Apocope de la voyelle finale atone -e dans -es: chaines > chains; le -s final de pluriel est conservé et sonore selon contexte, mais la voyelle finale chute.",
+        "form_raw": "[cháins]"
+      },
+      {
+        "step": 6,
+        "date": "XIe–XIIe s. (AF)",
+        "period": {
+          "start": 1000,
+          "end": 1199
+        },
+        "form": "[chyéns]",
+        "explanation": "Fermeture et palatalisation de a devant yod après consonne palatale: ai > ie (régression de la diphtongue vers [jé]) après ch-; c’est la forme d’ancien français chiens (pl.).",
+        "form_raw": "[chjéns]"
+      },
+      {
+        "step": 7,
+        "date": "XIIe–XIIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1299
+        },
+        "form": "[chyẹ̀́ns]",
+        "explanation": "Abaissement de é > è en syllabe fermée (devant -ns): ajustement timbrique régulier dans l’ancien/moyen français.",
+        "form_raw": "[chjèns]"
+      },
+      {
+        "step": 8,
+        "date": "XIVe–XVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1499
+        },
+        "form": "[chyẹ̃́s]",
+        "explanation": "Nasalisation de la voyelle et chute de n devant s final: -ns > voyelle nasale + s; d’où [jè] > [jẽ] et perte de n segmental.",
+        "form_raw": "[chjẽs]"
+      },
+      {
+        "step": 9,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[chyẹ̃́]",
+        "explanation": "Chute de -s final en position absolue (signe du pluriel devenu muet); maintien en liaison seulement. La voyelle nasale [jẽ] demeure: forme phonétique du pluriel moderne identique au singulier hors liaison.",
+        "form_raw": "[chjẽ]"
+      }
+    ],
+    "final_form": "[chyẹ̃́]",
+    "latin_form_raw": "[ká.nes]",
+    "final_form_raw": "[chjẽ]"
+  }
+]
