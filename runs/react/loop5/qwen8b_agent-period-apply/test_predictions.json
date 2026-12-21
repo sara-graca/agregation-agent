@@ -1,0 +1,164 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "latin_form": "[mánsĭō]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[mánsĭọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle finale -ō de 'mansio' est transformée en -ọ sous l'effet du bouleversement vocalique, transformant [mánsĭō] en [mánsĭọ]",
+        "form_raw": "[mánsĭọ]"
+      }
+    ],
+    "final_form": "[mánsĭọ]",
+    "latin_form_raw": "[mánsĭō]",
+    "final_form_raw": "[mánsĭọ]"
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "latin_form": "[ingĕ́nĭŭm]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[iṅgĕ́nĭŭ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : La voyelle finale -m est supprimée car c'est un polysyllabe (ingĕ́nĭŭm → ingĕ́nĭŭ).",
+        "form_raw": "[iṅgĕ́nĭŭ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[iṅgę́nĭŭ]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle 'ĕ' est remplacée par 'ę' en raison du bouleversement vocalique (ĕ > ę) applicable à toutes les positions.",
+        "form_raw": "[iṅgę́nĭŭ]"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[ẹṅgę́nẹŭ]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle 'ĭ' est remplacée par 'ẹ' en raison du bouleversement vocalique (ĭ > ẹ) applicable à toutes les positions.",
+        "form_raw": "[ẹṅgę́nẹŭ]"
+      },
+      {
+        "step": 4,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[ẹ̃ṅgę̃́nẹŭ]",
+        "explanation": "nasalisation (nasal_e) : La voyelle 'ę' est nasalisée en 'ę̃' car elle est précédée d'une consonne nasale (n) dans [ẹṅgę́nẹŭ].",
+        "form_raw": "[ẹ̃ṅgę̃́nẹŭ]"
+      },
+      {
+        "step": 5,
+        "date": "fin XIe s.",
+        "period": {
+          "start": 1050,
+          "end": 1099
+        },
+        "form": "[ãṅgę̃́nẹŭ]",
+        "explanation": "action ouvrante de la nasalisation (nasal_e_ouv) : La voyelle nasalisée 'ę̃́' est ouverte en 'ę̃' car elle est entravée (condition de nasal_e_ouv).",
+        "form_raw": "[ãṅgę̃́nẹŭ]"
+      }
+    ],
+    "final_form": "[ãṅgę̃́nẹŭ]",
+    "latin_form_raw": "[ingĕ́nĭŭm]",
+    "final_form_raw": "[ãṅgę̃́nẹŭ]"
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "latin_form": "[kā́nēs]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kánẹs]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle [ē] (pénultième) subit un bouleversement vocalique et devient [ẹ], selon la règle boulev_voc_e_o.",
+        "form_raw": "[kánẹs]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮ánẹs]",
+        "explanation": "palatalisation (palat_ka) : La consonne [k] devant [a] subit une palatalisation et devient [k̮], selon la règle palat_ka.",
+        "form_raw": "[k̮ánẹs]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t̮ánẹs]",
+        "explanation": "dentalisation (dental_ka) : La consonne palatalisée [k̮] devant [a] subit une dentalisation et devient [t̮], selon la règle dental_ka.",
+        "form_raw": "[t̮ánẹs]"
+      },
+      {
+        "step": 4,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t͜šánẹs]",
+        "explanation": "assibilation (assib_ka) : La consonne palatalisée [t̮] devant [a] subit une assibilation et devient [t͜š], selon la règle assib_ka.",
+        "form_raw": "[t͜šánẹs]"
+      },
+      {
+        "step": 5,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 450,
+          "end": 599
+        },
+        "form": "[t͜šẹ́nẹs]",
+        "explanation": "loi de Bartsch (bartsch_1) : La voyelle [a] devant la consonne palatale [t͜š] subit une fermeture et devient [ẹ], selon la règle bartsch_1.",
+        "form_raw": "[t͜šẹ́nẹs]"
+      },
+      {
+        "step": 6,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 450,
+          "end": 599
+        },
+        "form": "[t͜šíẹnẹs]",
+        "explanation": "loi de Bartsch (bartsch_1) : La voyelle [a] devant la consonne palatale [t͜š] subit une fermeture et devient [ẹ], selon la règle bartsch_1.",
+        "form_raw": "[t͜šíẹnẹs]"
+      }
+    ],
+    "final_form": "[t͜šíẹnẹs]",
+    "latin_form_raw": "[kā́nēs]",
+    "final_form_raw": "[t͜šíẹnẹs]"
+  }
+]

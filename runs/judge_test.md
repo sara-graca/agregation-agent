@@ -8,5 +8,7 @@ All verdicts, step by step: `judge_test.csv`.
 | qwen8b_ipa-conversion (baseline) | 3 | 9 | 29 | 15 (52%) | 15 (52%) | **15 (52%)** | 1.7 |
 | gpt5-v4 (baseline) | 3 | 9 | 86 | 69 (80%) | 65 (76%) | **63 (73%)** | 7.0 |
 | rules (heuristic) | 1 | 3 | 46 | 38 (83%) | 38 (83%) | **38 (83%)** | 12.7 |
+| qwen8b_agent-period-apply (Loop 5) | 3 | 9 | 29 | 23 (79%) | 23 (79%) | **23 (79%)** | 2.6 |
+| gpt5_agent-period-apply (Loop 5) | 1 | 3 | 46 | 42 (91%) | 42 (91%) | **42 (91%)** | 14.0 |
 
-The heuristic and the Qwen3-8B baseline were not judged on dev. The other test runs will be added when they are finished.
+The heuristic and the Qwen3-8B baseline were not judged on dev.

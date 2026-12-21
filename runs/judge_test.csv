@@ -160,3 +160,78 @@ rules,1,canes,13,[tšyẹ̃́ns],[šyẹ̃́ns],réduction de l’affriquée (re
 rules,1,canes,14,[šyẹ̃́ns],[šyẹ̃́n],amuïssement de la consonne finale (s_final) : s > (z) > Ø,yes,yes,yes
 rules,1,canes,15,[šyẹ̃́n],[šẹ̃́n],amuïssement de [y] (y_amuis) : y > Ø,no,,
 rules,1,canes,16,[šẹ̃́n],[šẹ̃́],dénasalisation partielle (denasal) : Ṽ + n implosive > Ṽ ; Ṽ + n explosive > V + n,yes,yes,yes
+qwen8b_agent-period-apply,1,*ma(n)sionem,1,[mánsĭō],[mánsĭọ],"bouleversement vocalique (boulev_voc_e_o) : La voyelle finale -ō de 'mansio' est transformée en -ọ sous l'effet du bouleversement vocalique, transformant [mánsĭō] en [mánsĭọ]",yes,yes,yes
+qwen8b_agent-period-apply,1,ingenium,1,[ingĕ́nĭŭm],[iṅgĕ́nĭŭ],amuïssement de la consonne finale (amuis_m_final) : La voyelle finale -m est supprimée car c'est un polysyllabe (ingĕ́nĭŭm → ingĕ́nĭŭ).,yes,yes,yes
+qwen8b_agent-period-apply,1,ingenium,2,[iṅgĕ́nĭŭ],[iṅgę́nĭŭ],bouleversement vocalique (boulev_voc_e_o) : La voyelle 'ĕ' est remplacée par 'ę' en raison du bouleversement vocalique (ĕ > ę) applicable à toutes les positions.,yes,yes,yes
+qwen8b_agent-period-apply,1,ingenium,3,[iṅgę́nĭŭ],[ẹṅgę́nẹŭ],bouleversement vocalique (boulev_voc_i) : La voyelle 'ĭ' est remplacée par 'ẹ' en raison du bouleversement vocalique (ĭ > ẹ) applicable à toutes les positions.,no,,
+qwen8b_agent-period-apply,1,ingenium,4,[ẹṅgę́nẹŭ],[ẹ̃ṅgę̃́nẹŭ],nasalisation (nasal_e) : La voyelle 'ę' est nasalisée en 'ę̃' car elle est précédée d'une consonne nasale (n) dans [ẹṅgę́nẹŭ].,no,,
+qwen8b_agent-period-apply,1,ingenium,5,[ẹ̃ṅgę̃́nẹŭ],[ãṅgę̃́nẹŭ],action ouvrante de la nasalisation (nasal_e_ouv) : La voyelle nasalisée 'ę̃́' est ouverte en 'ę̃' car elle est entravée (condition de nasal_e_ouv).,yes,yes,yes
+qwen8b_agent-period-apply,1,canes,1,[kā́nēs],[kánẹs],"bouleversement vocalique (boulev_voc_e_o) : La voyelle [ē] (pénultième) subit un bouleversement vocalique et devient [ẹ], selon la règle boulev_voc_e_o.",yes,yes,yes
+qwen8b_agent-period-apply,1,canes,2,[kánẹs],[k̮ánẹs],"palatalisation (palat_ka) : La consonne [k] devant [a] subit une palatalisation et devient [k̮], selon la règle palat_ka.",yes,yes,yes
+qwen8b_agent-period-apply,1,canes,3,[k̮ánẹs],[t̮ánẹs],"dentalisation (dental_ka) : La consonne palatalisée [k̮] devant [a] subit une dentalisation et devient [t̮], selon la règle dental_ka.",yes,yes,yes
+qwen8b_agent-period-apply,1,canes,4,[t̮ánẹs],[t͜šánẹs],"assibilation (assib_ka) : La consonne palatalisée [t̮] devant [a] subit une assibilation et devient [t͜š], selon la règle assib_ka.",yes,yes,yes
+qwen8b_agent-period-apply,1,canes,5,[t͜šánẹs],[t͜šẹ́nẹs],"loi de Bartsch (bartsch_1) : La voyelle [a] devant la consonne palatale [t͜š] subit une fermeture et devient [ẹ], selon la règle bartsch_1.",yes,yes,yes
+qwen8b_agent-period-apply,1,canes,6,[t͜šẹ́nẹs],[t͜šíẹnẹs],"loi de Bartsch (bartsch_1) : La voyelle [a] devant la consonne palatale [t͜š] subit une fermeture et devient [ẹ], selon la règle bartsch_1.",yes,yes,yes
+qwen8b_agent-period-apply,2,*ma(n)sionem,1,[mánsĭō],[másĭō],"amuïssement de [n] devant [s] (amuis_n_s) : La consonne [n] devant [s] dans [mánsĭō] est amuïssee et disparaît, laissant [másĭō]",yes,yes,yes
+qwen8b_agent-period-apply,2,*ma(n)sionem,2,[másĭō],[másẹō],"bouleversement vocalique (boulev_voc_i) : La voyelle [ĭ] de [másĭō] est bouleversée en [ę], donnant [másęō]",no,,
+qwen8b_agent-period-apply,2,*ma(n)sionem,3,[másẹō],[mázẹō],"sonorisation (sonorisation) : La consonne sourde [s] intervocalique de [másẹō] est sonorisée en [z], donnant [mázẹō]",yes,yes,yes
+qwen8b_agent-period-apply,2,ingenium,1,[ingĕ́nĭŭm],[iṅgĕ́nĭŭ],amuïssement de la consonne finale (amuis_m_final) : La consonne finale '-m' est amuïse dans le polysyllabe [iṅgĕ́nĭŭm].,yes,yes,yes
+qwen8b_agent-period-apply,2,ingenium,2,[iṅgĕ́nĭŭ],[iṅgĕ́nyŭ],"consonification (hiatus_y_w) : La voyelle brève atone 'ĭ' en hiatus devant 'ŭ' devient 'y', et 'ŭ' devient 'w' dans [iṅgĕ́nĭŭ].",yes,yes,yes
+qwen8b_agent-period-apply,2,ingenium,3,[iṅgĕ́nyŭ],[iṅgę́nyŭ],bouleversement vocalique (boulev_voc_e_o) : La voyelle 'ĕ' (breve) devient 'ę' (fermée) et 'ŭ' (breve) devient 'ǫ' (ouverte) selon le bouleversement vocalique du IIe s. dans [iṅgĕ́nyŭ].,yes,yes,yes
+qwen8b_agent-period-apply,2,ingenium,4,[iṅgę́nyŭ],[iṅgę́ny],amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ŭ' atone est amuïse dans [iṅgę́nyŭ].,yes,yes,yes
+qwen8b_agent-period-apply,2,canes,1,[kā́nēs],[káęnēs],diphtongaison spontanée (diph_fr_a) : La voyelle tonique libre 'a' de la première syllabe subit une diphtongaison spontanée.,no,,
+qwen8b_agent-period-apply,2,canes,2,[káęnēs],[kái̯nēs],fermeture (nasal_prefermeture) : La voyelle nasale 'ę' précédant 'n' subit une fermeture en 'ẹ' sous l'influence du nasal.,no,,
+qwen8b_agent-period-apply,2,canes,3,[kái̯nēs],[kái̯ns],"amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ēs' subit l'amuïssement, devenant 's' sous l'influence de la consonne finale.",yes,yes,yes
+qwen8b_agent-period-apply,3,*ma(n)sionem,1,[mánsĭō],[mánsĭọ],bouleversement vocalique (boulev_voc_e_o) : La voyelle tonique 'a' en syllabe ouverte est bouleversée en ẹ (IIe s.).,yes,yes,yes
+qwen8b_agent-period-apply,3,*ma(n)sionem,2,[mánsĭọ],[másĭọ],amuïssement de [n] devant [s] (amuis_n_s) : La consonne 'n' devant 's' est amuïsse en 's' (Ier s.).,yes,yes,yes
+qwen8b_agent-period-apply,3,*ma(n)sionem,3,[másĭọ],[másẹọ],bouleversement vocalique (boulev_voc_i) : La voyelle 'ĭ' est bouleversée en 'ẹ' (IIIe s.).,no,,
+qwen8b_agent-period-apply,3,*ma(n)sionem,4,[másẹọ],[mázẹọ],sonorisation (sonorisation) : La consonne sourde 's' intervocalique devient sonore 'z' (fin IVe s.).,yes,yes,yes
+qwen8b_agent-period-apply,3,canes,1,[kā́nēs],[k̮ā́nēs],palatalisation (palat_ka) : Le 'k' devant 'a' dans la position forte est palatalisé en 't͜s' selon la règle palat_ka,yes,yes,yes
+qwen8b_agent-period-apply,3,canes,2,[k̮ā́nēs],[k̮ā́ns],"amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ē' est amuïsse en 'e̥', transformant [k̮ā́nēs] en [k̮ā́nē̥s]",yes,yes,yes
+qwen8b_agent-period-apply,3,canes,3,[k̮ā́ns],[k̮ā́n],"amuïssement de la consonne finale (s_final) : La consonne finale 's' est amuïsse en 'z', transformant [k̮ā́ns] en [k̮ānz]",yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,1,[mansĭṓnĕm],[masĭṓnĕm],"amuïssement de [n] devant [s] (amuis_n_s) : Le groupe ns est présent au début du mot (man[s]...), hors préfixe, donc n s’amuït devant s.",yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,2,[masĭṓnĕm],[masĭṓnĕ],amuïssement de la consonne finale (amuis_m_final) : La consonne finale -m est finale dans un polysyllabe et s’efface tôt en latin.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,3,[masĭṓnĕ],[masyṓnĕ],consonification (hiatus_y_w) : La voyelle brève atone ĭ se trouve en hiatus devant ṓ: elle se consonifie en y.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,4,[masyṓnĕ],[masyọ́nę],bouleversement vocalique (boulev_voc_e_o) : La voyelle finale ĕ s’ouvre en ę et la ō tonique passe à ọ selon le bouleversement vocalique du IIe s.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,5,[masyọ́nę],[mas̮ọ́nę],"palatalisation (palat_sy) : Après consonification de ĭ, s est immédiatement devant yod : s + y > s̮ selon la palatalisation du IIe s.",yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,6,[mas̮ọ́nę],[mays̮ọ́nę],"yod de transition (yod_transition) : La consonne s̮, palatale et intervocalique, déclenche l’insertion d’un yod de transition: V + C̮ > V y C̮.",yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,7,[mays̮ọ́nę],[maysọ́nę],dépalatalisation (depal) : La sifflante palatale s̮ intervocalique se dépalatalise au VIIe s. en s ordinaire selon la règle générale.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,8,[maysọ́nę],[mai̯sọ́nę],diphtongue par coalescence (coalesc_y) : Le yod placé devant la consonne s se vocalise et se soude à la voyelle précédente: a + y > ai̯ au IXe s.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,9,[mai̯sọ́nę],[mai̯sọ́n],amuïssement de la voyelle finale (amuis_fin) : La voyelle finale ę est atone (non a) et tombe au VIIe s. selon la règle générale d’amuïssement des finales.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,10,[mai̯sọ́n],[mẹi̯sọ́n],monophtongaison (ai_e) : La diphtongue ai̯ issue de la coalescence a+y passe à ę (via ẹi̯) au XIIe s. selon la règle générale.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,11,[mẹi̯sọ́n],[męsọ́n],monophtongaison (ai_e) : La diphtongue ai̯ issue de la coalescence a+y passe à ę (via ẹi̯) au XIIe s. selon la règle générale.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,12,[męsọ́n],[męzọ́n],sonorisation (sonorisation) : La sifflante s est intervocalique (entre ę et ọ) et se sonorise en z à la fin du IVe s.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,13,[męzọ́n],[męzọ̃́n],nasalisation (o_nasal) : La voyelle ọ est devant n finale: elle se nasalise en ọ̃ au XIIe s.,yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,14,[męzọ̃́n],[męzǫ̃́n],"action ouvrante de la nasalisation (o_nasal_ouv) : La voyelle o nasalisée en fin de mot s’ouvre: ọ̃ > ǫ̃ au XIIIe s., conformément à l’action ouvrante de la nasalisation.",yes,yes,yes
+gpt5_agent-period-apply,1,*ma(n)sionem,15,[męzǫ̃́n],[męzǫ̃́],dénasalisation partielle (denasal) : La voyelle ǫ̃ est suivie de n implosive finale : le n disparaît et la nasalité demeure sur la voyelle.,yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,1,[ingĕ́nĭŭm],[iṅgĕ́nyŭm],"consonification (hiatus_y_w) : La voyelle brève atone ĭ est en hiatus devant ŭ dans -nĭŭ-, elle se consonifie en yod.",yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,2,[iṅgĕ́nyŭm],[iṅgĕ́nyŭ],amuïssement de la consonne finale (amuis_m_final) : Mot polysyllabique avec -m final: amuïssement de la consonne finale latine.,yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,3,[iṅgĕ́nyŭ],[iṅgę́nyŭ],bouleversement vocalique (boulev_voc_e_o) : Le ĕ tonique passe à ę lors du bouleversement vocalique du IIe s.,yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,4,[iṅgę́nyŭ],[iṅgę́n̮ŭ],palatalisation (palat_ny) : Le groupe n + y issu de la consonification de ĭ est palatalisé en n̮ au IIe s.,yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,5,[iṅgę́n̮ŭ],[iṅgę́n̮ọ],"bouleversement vocalique (boulev_voc_u_final) : Le ŭ final passe à ọ au Ve s., comme en position finale.",yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,6,[iṅgę́n̮ọ],[ẹṅgę́n̮ọ],"bouleversement vocalique (boulev_voc_i) : La voyelle initiale ĭ prétonique passe à ẹ au IIIe s., selon le bouleversement vocalique.",yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,7,[ẹṅgę́n̮ọ],[ẹṅgíęn̮ọ],diphtongaison conditionnée (diph_cond_e) : La voyelle tonique ę́ est entravée par n̮; elle diphtongue conditionnée en íę dans la seconde moitié du IVe s.,yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,8,[ẹṅgíęn̮ọ],[ẹṅgíęn̮],"amuïssement de la voyelle finale (amuis_fin) : La voyelle finale ọ, atone, s’amuït au VIIe s. : fin de mot en -ọ.",yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,9,[ẹṅgíęn̮],[ẹṅgíẹn̮],assimilation (diph_ie_rappr) : La diphtongue issue de ę tonique s’assimile en íẹ au VIIe s.,yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,10,[ẹṅgíẹn̮],[ẹṅgiẹ́n̮],monophtongaison (bascule) : La diphtongue tonique íẹ subit la bascule: l’accent passe sur le second élément (íẹ > iẹ́).,no,,
+gpt5_agent-period-apply,1,ingenium,11,[ẹṅgiẹ́n̮],[ẹ̃ṅgiẹ̃́n̮],nasalisation (nasal_e) : La voyelle initiale ẹ est devant la nasale ṅ : elle se nasalise en ẹ̃ au XIe s.,no,,
+gpt5_agent-period-apply,1,ingenium,12,[ẹ̃ṅgiẹ̃́n̮],[ẹ̃ṅgiẹ̃́i̯n],"dépalatalisation (depal) : La nasale palatale n̮, en position implosive finale, se dépalatalise en i̯n (VIIe s.).",yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,13,[ẹ̃ṅgiẹ̃́i̯n],[ãṅgiẹ̃́i̯n],"action ouvrante de la nasalisation (nasal_e_ouv) : La voyelle initiale ẹ̃, en position initiale, s’ouvre en ã à la fin du XIe s.",yes,yes,yes
+gpt5_agent-period-apply,1,ingenium,14,[ãṅgiẹ̃́i̯n],[ãṅgiẹ̃́ĩn],nasalisation (nasal_diph_2) : Le second élément i̯ d’une diphtongue devant la nasale finale n se nasalise en ĩ au Xe s.,no,,
+gpt5_agent-period-apply,1,ingenium,15,[ãṅgiẹ̃́ĩn],[ãṅgĩẹ̃́ĩn],nasalisation (nasal_diph_1) : La diphtongue dont le second élément est déjà nasalisé (i + ẹ̃́) se réduit au seul timbre nasal: i + ẹ̃́ > ẹ̃́ (XIe s.).,no,,
+gpt5_agent-period-apply,1,ingenium,16,[ãṅgĩẹ̃́ĩn],[ãṅgĩẹ̃́ĩ],dénasalisation partielle (denasal) : La voyelle nasale devant n finale implosive se suffit: n finale s’amuït en français classique (fin XVIe‑XVIIe s.).,yes,yes,yes
+gpt5_agent-period-apply,1,canes,1,[kắnēs],[kánẹs],"bouleversement vocalique (boulev_voc_e_o) : La voyelle pénultième est ĕ dans [kắnēs] ; au IIe s., ĕ s’ouvre en ę selon le bouleversement vocalique.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,2,[kánẹs],[k̮ánẹs],palatalisation (palat_ka) : Initial k devant a en position forte dans [kánẹs] se palatalise au Ve siècle.,yes,yes,yes
+gpt5_agent-period-apply,1,canes,3,[k̮ánẹs],[t̮ánẹs],"dentalisation (dental_ka) : Après palatalisation initiale, k̮ issu de k + a se dentalise en t̮ au Ve siècle.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,4,[t̮ánẹs],[t͜šánẹs],assibilation (assib_ka) : Le t̮ issu de k + a s’assibilise en t͜š (ch) au Ve siècle : initial palatale affriquée.,yes,yes,yes
+gpt5_agent-period-apply,1,canes,5,[t͜šánẹs],[t͜šẹ́nẹs],"loi de Bartsch (bartsch_1) : Le á tonique libre est précédé d’une palatale (t͜š) en [t͜šánẹs] ; au Ve–VIe s., la loi de Bartsch ferme á en ẹ́ puis le diphtongue en íẹ.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,6,[t͜šẹ́nẹs],[t͜šíẹnẹs],"loi de Bartsch (bartsch_1) : Le á tonique libre est précédé d’une palatale (t͜š) en [t͜šánẹs] ; au Ve–VIe s., la loi de Bartsch ferme á en ẹ́ puis le diphtongue en íẹ.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,7,[t͜šíẹnẹs],[t͜šíẹns],amuïssement de la voyelle finale (amuis_fin) : La voyelle finale atone -e de [t͜šíẹnẹs] s’amuït au VIIe siècle selon la règle générale (non-a final).,yes,yes,yes
+gpt5_agent-period-apply,1,canes,8,[t͜šíẹns],[tšíẹns],"dépalatalisation (depal) : La palatale affriquée initiale t͜š dans [t͜šíẹns] se dépalatalise en tš au VIIe siècle, comme prévu par la règle générale.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,9,[tšíẹns],[tšíẹ̃ns],"nasalisation (nasal_e) : Dans [tšíẹns], la voyelle ẹ est suivie de n ; au XIe s., e devant n/m se nasalise en ẹ̃.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,10,[tšíẹ̃ns],[tšiẹ̃́ns],"monophtongaison (bascule) : La diphtongue íẹ de [tšíẹ̃ns] a son second élément plus ouvert que le premier ; au XIIe s., l’accent bascule sur le second: íẹ > iẹ́.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,11,[tšiẹ̃́ns],[tšyẹ̃́ns],"consonification (consonif) : Après la bascule de l’accent, le premier élément i de la diphtongue iẹ̃ devient y atone selon la consonification (vers 1200).",yes,yes,yes
+gpt5_agent-period-apply,1,canes,12,[tšyẹ̃́ns],[šyẹ̃́ns],"réduction de l’affriquée (reduc_affr) : Au XIIIe s., les affriquées se simplifient : tš > š, ce qui affecte l’initiale de [tšyẹ̃́ns].",yes,yes,yes
+gpt5_agent-period-apply,1,canes,13,[šyẹ̃́ns],[šyẹ̃́n],"amuïssement de la consonne finale (s_final) : Dans [šyẹ̃́ns], le s final s’amuït au XIIIe siècle (maintenu seulement en liaison).",yes,yes,yes
+gpt5_agent-period-apply,1,canes,14,[šyẹ̃́n],[šyẹ̃́],"dénasalisation partielle (denasal) : Après nasalisation ancienne, le n final est implosif après la voyelle nasale: Ṽ + n implosive > Ṽ; ici ẹ̃ + n > ẹ̃ au XVIe–XVIIe s.",yes,yes,yes
+gpt5_agent-period-apply,1,canes,15,[šyẹ̃́],[šyę̃́],"action ouvrante de la nasalisation (nasal_e_ouv) : La voyelle nasale ẹ̃ est tonique libre dans [šyẹ̃́] ; à la fin du XIe s., elle s’ouvre en ę̃ selon l’action ouvrante de la nasalisation.",yes,yes,yes

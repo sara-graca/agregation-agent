@@ -1,0 +1,352 @@
+{
+  "run": {
+    "name": "qwen8b_agent-period-apply",
+    "based_on": "react/loop2/qwen8b_agent-period",
+    "change": "Loop 5: new tools start_derivation, apply_rule and submit (tools/derivation.py). The model chooses the rules; the code of the heuristic checks their conditions and writes the forms (prompt react-period-apply); max_turns 15 -> 40 because each rule is one call",
+    "output": "react/loop5",
+    "provider": "kaggle",
+    "prompt": "react-period-apply",
+    "agent": true,
+    "tools": [
+      "latin_form",
+      "start_derivation",
+      "rules_in_period",
+      "apply_rule",
+      "submit"
+    ],
+    "max_turns": 40,
+    "convert_ipa": true,
+    "model": "qwen3:8b",
+    "sleep": 0,
+    "extra": {},
+    "last_run": "2026-12-21T02:50:52+00:00"
+  },
+  "split": "test",
+  "run_number": 3,
+  "summary": {
+    "entries_scored": 3,
+    "entries_total": 3,
+    "no_prediction": [],
+    "latin_form_correct": 2,
+    "final_form_correct": 0,
+    "exact_recall": 0.0,
+    "exact_precision": 0.0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "order": null,
+    "date_accuracy": null,
+    "etymon_score": 0.667,
+    "transformation_score": 0.0,
+    "tag_counts": {
+      "missing_chars": 4,
+      "stress": 3,
+      "substituted_chars": 3,
+      "unrelated": 2,
+      "diacritic": 2
+    }
+  },
+  "entries": [
+    {
+      "id": "2024_externe_phon_a",
+      "word": "*ma(n)sionem > maison",
+      "latin_form": {
+        "jury": "[mansĭṓnem]",
+        "model": "[mánsĭō]"
+      },
+      "jury_steps": [
+        "[ma(n)sĭṓnem]",
+        "[masyṓne(m)]",
+        "[masyọ́ne]",
+        "[maⁱs’ọ́ne]",
+        "[mai̯z’ọ́ne]",
+        "[mai̯z’ọ́ọne]",
+        "[mai̯z’ọ́une]",
+        "[mai̯zọ́un]",
+        "[mai̯zọ́ũn]",
+        "[męi̯zọ́ũn]",
+        "[męzọ̃́ũn]",
+        "[męzọ̃́ọ̃n]",
+        "[męzọ̃́n]",
+        "[męzǫ̃́n]",
+        "[męzǫ̃́]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "Segmental edits: 3 (-1.05)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [],
+        "segmental_edits": 3,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "stress",
+          "missing_chars:3"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[mánsĭọ]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[ma(n)sĭṓnem]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:3"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[másĭọ]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[masyọ́ne]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:2"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[másẹọ]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[masyọ́ne]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:2"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[mázẹọ]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[męzọ̃́n]",
+            "tags": [
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2025_externe_phon_a",
+      "word": "ingenium > engien",
+      "latin_form": {
+        "jury": "[ĭngĕ́nĭŭm]",
+        "model": "[ingĕ́nĭŭm]"
+      },
+      "jury_steps": [
+        "[ĭngĕ́nyŭ(m)]",
+        "[ĭngę́nyŭ]",
+        "[ĭngę́n̮ŭ]",
+        "[ẹngę́n̮ŭ]",
+        "[ẹng̮ę́n̮ŭ]",
+        "[ẹnd̮ę́n̮ŭ]",
+        "[ẹn̮d̮ž̮ę́n̮ŭ]",
+        "[ẹnd̮ž̮ę́n̮ọ]",
+        "[ẹnd̮ž̮ę́ęn̮ọ]",
+        "[ẹnd̮ž̮íęn̮ọ]",
+        "[ẹndžíęn̮ọ]",
+        "[ẹndžíẹn̮ọ]",
+        "[ẹndžíẹn̮(ọ)]",
+        "[ẹndžíẹi̯n̮]",
+        "[ẹndžín̮]",
+        "[ẹ̃ndžín̮]",
+        "[ę̃ndžín̮]",
+        "[ãndžín̮]",
+        "[ãndžín]",
+        "[ãnžín]",
+        "[ãnžĩ́n]",
+        "[ãnžẹ̃́n]",
+        "[ãnžę̃́n]",
+        "[ãžę̃́]"
+      ],
+      "etymon": {
+        "score": 1.0,
+        "deductions": [],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)"
+        ],
+        "segmental_edits": 0,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": []
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2026_externe_phon_a",
+      "word": "canes > chiens",
+      "latin_form": {
+        "jury": "[kánes]",
+        "model": "[kā́nēs]"
+      },
+      "jury_steps": [
+        "[kánes]",
+        "[t͜šánes]",
+        "[t͜šẹ́nes]",
+        "[t͜šíẹnes]",
+        "[t͜šíẹns]",
+        "[tšíẹns]",
+        "[tšíẹ̃ns]",
+        "[tšiẹ̃́ns]",
+        "[tšyẹ̃́ns]",
+        "[tšyę̃́ns]",
+        "[šyę̃́ns]",
+        "[šyę̃́n]",
+        "[šyę̃́]"
+      ],
+      "etymon": {
+        "score": 1.0,
+        "deductions": [],
+        "warnings": [],
+        "segmental_edits": 0,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": []
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[k̮ā́nēs]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "diacritic:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[k̮ā́ns]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "diacritic:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[k̮ā́n]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kánes]",
+            "tags": [
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "original_forms": {}
+    }
+  ]
+}

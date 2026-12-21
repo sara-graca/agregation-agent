@@ -1,0 +1,108 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "latin_form": "[mánsĭō]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[mánsĭọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle tonique 'a' en syllabe ouverte est bouleversée en ẹ (IIe s.).",
+        "form_raw": "[mánsĭọ]"
+      },
+      {
+        "step": 2,
+        "date": "époque archaïque, achevé avant le Ier s. ap. J.-C.",
+        "period": {
+          "start": -300,
+          "end": -1
+        },
+        "form": "[másĭọ]",
+        "explanation": "amuïssement de [n] devant [s] (amuis_n_s) : La consonne 'n' devant 's' est amuïsse en 's' (Ier s.).",
+        "form_raw": "[másĭọ]"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[másẹọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle 'ĭ' est bouleversée en 'ẹ' (IIIe s.).",
+        "form_raw": "[másẹọ]"
+      },
+      {
+        "step": 4,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[mázẹọ]",
+        "explanation": "sonorisation (sonorisation) : La consonne sourde 's' intervocalique devient sonore 'z' (fin IVe s.).",
+        "form_raw": "[mázẹọ]"
+      }
+    ],
+    "final_form": "[mázẹọ]",
+    "latin_form_raw": "[mánsĭō]",
+    "final_form_raw": "[mázẹọ]"
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "latin_form": "[ingĕ́nĭŭm]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [],
+    "final_form": "[ingĕ́nĭŭm]",
+    "latin_form_raw": "[ingĕ́nĭŭm]",
+    "final_form_raw": "[ingĕ́nĭŭm]"
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "latin_form": "[kā́nēs]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮ā́nēs]",
+        "explanation": "palatalisation (palat_ka) : Le 'k' devant 'a' dans la position forte est palatalisé en 't͜s' selon la règle palat_ka",
+        "form_raw": "[k̮ā́nēs]"
+      },
+      {
+        "step": 2,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[k̮ā́ns]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ē' est amuïsse en 'e̥', transformant [k̮ā́nēs] en [k̮ā́nē̥s]",
+        "form_raw": "[k̮ā́ns]"
+      },
+      {
+        "step": 3,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[k̮ā́n]",
+        "explanation": "amuïssement de la consonne finale (s_final) : La consonne finale 's' est amuïsse en 'z', transformant [k̮ā́ns] en [k̮ānz]",
+        "form_raw": "[k̮ā́n]"
+      }
+    ],
+    "final_form": "[k̮ā́n]",
+    "latin_form_raw": "[kā́nēs]",
+    "final_form_raw": "[k̮ā́n]"
+  }
+]

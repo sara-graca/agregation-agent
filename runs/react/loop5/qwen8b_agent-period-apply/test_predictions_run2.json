@@ -1,0 +1,142 @@
+[
+  {
+    "id": "2024_externe_phon_a",
+    "latin_form": "[mánsĭō]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "époque archaïque, achevé avant le Ier s. ap. J.-C.",
+        "period": {
+          "start": -300,
+          "end": -1
+        },
+        "form": "[másĭō]",
+        "explanation": "amuïssement de [n] devant [s] (amuis_n_s) : La consonne [n] devant [s] dans [mánsĭō] est amuïssee et disparaît, laissant [másĭō]",
+        "form_raw": "[másĭō]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[másẹō]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : La voyelle [ĭ] de [másĭō] est bouleversée en [ę], donnant [másęō]",
+        "form_raw": "[másẹō]"
+      },
+      {
+        "step": 3,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[mázẹō]",
+        "explanation": "sonorisation (sonorisation) : La consonne sourde [s] intervocalique de [másẹō] est sonorisée en [z], donnant [mázẹō]",
+        "form_raw": "[mázẹō]"
+      }
+    ],
+    "final_form": "[mázẹō]",
+    "latin_form_raw": "[mánsĭō]",
+    "final_form_raw": "[mázẹō]"
+  },
+  {
+    "id": "2025_externe_phon_a",
+    "latin_form": "[ingĕ́nĭŭm]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[iṅgĕ́nĭŭ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : La consonne finale '-m' est amuïse dans le polysyllabe [iṅgĕ́nĭŭm].",
+        "form_raw": "[iṅgĕ́nĭŭ]"
+      },
+      {
+        "step": 2,
+        "date": "fin du Ier s. av. J.-C.",
+        "period": {
+          "start": -50,
+          "end": -1
+        },
+        "form": "[iṅgĕ́nyŭ]",
+        "explanation": "consonification (hiatus_y_w) : La voyelle brève atone 'ĭ' en hiatus devant 'ŭ' devient 'y', et 'ŭ' devient 'w' dans [iṅgĕ́nĭŭ].",
+        "form_raw": "[iṅgĕ́nyŭ]"
+      },
+      {
+        "step": 3,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[iṅgę́nyŭ]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle 'ĕ' (breve) devient 'ę' (fermée) et 'ŭ' (breve) devient 'ǫ' (ouverte) selon le bouleversement vocalique du IIe s. dans [iṅgĕ́nyŭ].",
+        "form_raw": "[iṅgę́nyŭ]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[iṅgę́ny]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ŭ' atone est amuïse dans [iṅgę́nyŭ].",
+        "form_raw": "[iṅgę́ny]"
+      }
+    ],
+    "final_form": "[iṅgę́ny]",
+    "latin_form_raw": "[ingĕ́nĭŭm]",
+    "final_form_raw": "[iṅgę́ny]"
+  },
+  {
+    "id": "2026_externe_phon_a",
+    "latin_form": "[kā́nēs]",
+    "accent_justification": "accent sur la syllabe pénultième, selon la quantité de la pénultième (latin_form)",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[káęnēs]",
+        "explanation": "diphtongaison spontanée (diph_fr_a) : La voyelle tonique libre 'a' de la première syllabe subit une diphtongaison spontanée.",
+        "form_raw": "[káęnēs]"
+      },
+      {
+        "step": 2,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kái̯nēs]",
+        "explanation": "fermeture (nasal_prefermeture) : La voyelle nasale 'ę' précédant 'n' subit une fermeture en 'ẹ' sous l'influence du nasal.",
+        "form_raw": "[kái̯nēs]"
+      },
+      {
+        "step": 3,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kái̯ns]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ēs' subit l'amuïssement, devenant 's' sous l'influence de la consonne finale.",
+        "form_raw": "[kái̯ns]"
+      }
+    ],
+    "final_form": "[kái̯ns]",
+    "latin_form_raw": "[kā́nēs]",
+    "final_form_raw": "[kái̯ns]"
+  }
+]
