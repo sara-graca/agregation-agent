@@ -320,11 +320,24 @@ def build_graph(model: str, base_url: str, api_key: str, stream: bool, extra: di
     return graph.compile()
 
 
+def _join_results(entries: list) -> list:
+    """One entry per model call: the tool results go with the call that asked for them."""
+    trace = []
+    for entry in entries:
+        if "results" in entry and trace and trace[-1]["turn"] == entry["turn"]:
+            if entry["results"]:
+                trace[-1] = {**trace[-1], "results": entry["results"]}
+        else:
+            trace.append(entry)
+    return trace
+
+
 def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
           extra: dict, max_turns: int = 15, turn_sleep: float = 0,
           call_retries: int = 5, tool_names: list = None,
-          context: str = "full", table_path=None) -> dict:
+          context: str = "full", table_path=None, on_progress=None) -> dict:
     """Runs the graph for one word. Returns {prediction, trace, usage, turns, finish}.
+    on_progress(trace), if given, is called after each step of the graph (used by the web interface).
     Each model call is retried up to call_retries times (waits 30 s or turn_sleep,
     doubling each time); only then is the error raised (run.py retries the whole word)."""
     derivation = Derivation(rebuilt=context == "rebuilt") if "apply_rule" in (tool_names or []) else None
@@ -336,16 +349,11 @@ def solve(messages: list, model: str, base_url: str, api_key: str, stream: bool,
              "usage": {"prompt_tokens": 0, "completion_tokens": 0},
              "pending": [], "prediction": None}
     # each turn is at most 2 graph steps (model + tools or nudge)
-    final = graph.invoke(start, {"recursion_limit": 2 * max_turns + 5})
+    for final in graph.stream(start, {"recursion_limit": 2 * max_turns + 5}, stream_mode="values"):
+        if on_progress:
+            on_progress(_join_results(final["trace"]))
 
-    # same trace as before: the tool results go with the model call that asked for them
-    trace = []
-    for entry in final["trace"]:
-        if "results" in entry and trace and trace[-1]["turn"] == entry["turn"]:
-            if entry["results"]:
-                trace[-1]["results"] = entry["results"]
-        else:
-            trace.append(entry)
+    trace = _join_results(final["trace"])
     if final["prediction"] is not None:
         finish = "submitted"
     else:
